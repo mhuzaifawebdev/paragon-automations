@@ -6397,10 +6397,51 @@
    "indexed": 6,
    "finished": "2026-11-30T12:50:04Z",
    "reason": "15 institutes, 1 with a contact"
+  },
+  {
+   "batch": "social-media-report-original-09-dec",
+   "source": "Social Media Report ORIGINAL (09 Dec 12:23, unmodified)",
+   "file_id": "1fsoUUZID_K9ahTFRR5PJ50WqwdolPBx5TByY2A-e_i4",
+   "added": "2026-12-09T14:27:40Z",
+   "state": "running",
+   "rows": 28,
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-09T14:27:40Z",
+   "last_start": "2026-12-09T14:27:40Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
+  },
+  {
+   "batch": "social-media-report-original-08-dec",
+   "source": "Social Media Report ORIGINAL (08 Dec 23:20, unmodified)",
+   "file_id": "1BOFOhfxk5bSP5zh-_fP3UyPmMNY6uz2qF0wzBAmzzYo",
+   "added": "2026-12-09T14:27:40Z",
+   "state": "queued",
+   "rows": 28,
+   "note": "Read the sheet 'PGI Business Schools'. Sheets without institute rows were skipped: All products, PGT Manual Coaching Sales, PGT Sales Training Sales, PGT Manual Training Bus Admin, PGT Coaching Bus Admin, PGT Job Readiness, PGT Professional Readiness, PGO Manpower needs, PGO Business English, PGO PGP Turnkey, PGO PG AI Turnkey, PGI Long and Short, PGI Staff Mobility, PGI VET."
+  },
+  {
+   "batch": "job-posts-report-live",
+   "source": "Job Posts Report (live)",
+   "file_id": "1ysSoxyPSSX8DusMEyRiTpD-ZJ_X36uxH5nUDawVq_ro",
+   "added": "2026-12-09T14:27:40Z",
+   "state": "queued",
+   "rows": 25,
+   "note": "Read the sheet 'Daily'. Sheets without institute rows were skipped: By company, By product."
+  },
+  {
+   "batch": "social-media-posts-report-live",
+   "source": "Social Media Posts Report (live)",
+   "file_id": "1dR1_gtYMgkbJ1L-WuRXt3iBFMQVfIUwAEh4XIst7Ntg",
+   "added": "2026-12-09T14:27:40Z",
+   "state": "queued",
+   "rows": 143,
+   "note": "Read the sheet 'Daily'. Sheets without institute rows were skipped: By company, By product."
   }
  ],
  "paused": null,
- "updated": "2026-12-09T01:59:03Z",
+ "updated": "2026-12-09T14:27:40Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -6676,6 +6717,10 @@
   "18aY1PF32kizQDpkT77jLsMtTMpUQS5ConcgU63w2gfw",
   "1pIbQAUNHSWRbwG0bSJvvQ-KQIP4al0FERwmBp3O8RMw",
   "1ISlIKZl0ecAfr2QN9_Vcb5W5x3K2SFbfOcEqlil6A7I",
-  "1CzvgbGzICi-UwzcT7_kK0pFObUbgHr2MgIQDo5IuoJc"
+  "1CzvgbGzICi-UwzcT7_kK0pFObUbgHr2MgIQDo5IuoJc",
+  "1fsoUUZID_K9ahTFRR5PJ50WqwdolPBx5TByY2A-e_i4",
+  "1BOFOhfxk5bSP5zh-_fP3UyPmMNY6uz2qF0wzBAmzzYo",
+  "1ysSoxyPSSX8DusMEyRiTpD-ZJ_X36uxH5nUDawVq_ro",
+  "1dR1_gtYMgkbJ1L-WuRXt3iBFMQVfIUwAEh4XIst7Ntg"
  ]
 }
