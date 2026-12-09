@@ -6425,23 +6425,36 @@
    "source": "Social Media Report ORIGINAL (08 Dec 23:20, unmodified)",
    "file_id": "1BOFOhfxk5bSP5zh-_fP3UyPmMNY6uz2qF0wzBAmzzYo",
    "added": "2026-12-09T14:27:40Z",
-   "state": "running",
+   "state": "done",
    "rows": 28,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-09T14:29:53Z",
    "last_start": "2026-12-09T14:29:53Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 0,
+   "no_number": 28,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1l23Lyv89nElpt_nDMu3XEnXvoLEqXPMs/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 7,
+   "finished": "2026-12-09T14:32:29Z",
+   "reason": "15 institutes, 2 with a contact"
   },
   {
    "batch": "job-posts-report-live",
    "source": "Job Posts Report (live)",
    "file_id": "1ysSoxyPSSX8DusMEyRiTpD-ZJ_X36uxH5nUDawVq_ro",
    "added": "2026-12-09T14:27:40Z",
-   "state": "queued",
+   "state": "running",
    "rows": 25,
-   "note": "Read the sheet 'Daily'. Sheets without institute rows were skipped: By company, By product."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-09T14:32:29Z",
+   "last_start": "2026-12-09T14:32:29Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "social-media-posts-report-live",
@@ -6454,7 +6467,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-09T14:29:53Z",
+ "updated": "2026-12-09T14:32:29Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
