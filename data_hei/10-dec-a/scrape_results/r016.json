@@ -1,0 +1,83 @@
+{
+ "row_id": "r016",
+ "scraped_at": "2026-12-10T21:16:40Z",
+ "contacts": {
+  "row_id": "r016",
+  "institution_name": "MFR de la Saintonge et de l'Aunis",
+  "institution_type": "college",
+  "official_website": "https://www.mfr-stgenis.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Chloé PUBLIE",
+   "designation": "Mobility Referent",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "05 46 49 84 62",
+   "source_url": "https://www.mfr-stgenis.fr/etablissement/erasmus/",
+   "evidence_quote": "Chloé PUBLIE ... Référente Mobilité de l’établissement"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. Chloé PUBLIE is explicitly identified as the Mobility Referent for the institution and is the primary contact for Erasmus+ matters.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 6,
+  "notes": "site found via: website column in the sheet. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Fédération Régionale des MFR Nouvelle-Aquitaine",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mfr-stgenis.fr/etablissement/erasmus/",
+    "evidence_quote": "Nous faisons partis d’un consortium de 40 établissements pilotés par la Fédération Régionale des MFR Nouvelle-Aquitaine.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "MFR & CFA de la Saintonge et de l'Aunis",
+    "city": "Saint-Genis-de-Saintonge",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.mfr-stgenis.fr/",
+    "evidence_quote": "17240 SAINT GENIS DE SAINTONGE"
+   },
+   {
+    "campus_name": "Site d'Aytré",
+    "city": "Aytré",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.mfr-stgenis.fr/",
+    "evidence_quote": "ATTENTION pour visiter le site d’Aytré veuillez prendre rendez-vous au 05 46 31 68 77."
+   }
+  ],
+  "stated_total": 40,
+  "stated_total_quote": "Nous faisons partis d’un consortium de 40 établissements pilotés par la Fédération Régionale des MFR Nouvelle-Aquitaine.",
+  "stated_total_url": "https://www.mfr-stgenis.fr/etablissement/erasmus/",
+  "truncated": true,
+  "total_seen": 40,
+  "pages_read": 6,
+  "coverage_note": "The institution is part of a regional MFR consortium, but a specific list of individual international partner institutions is not provided in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 8.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.7,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 16.8
+ }
+}
