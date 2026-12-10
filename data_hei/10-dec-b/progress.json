@@ -1,14 +1,14 @@
 {
  "batch": "10-dec-b",
  "status": "running",
- "generated_at": "2026-12-10T21:11:25.267383+00:00",
+ "generated_at": "2026-12-10T21:11:44.900324+00:00",
  "chunk": 2,
  "total_chunks": 2,
  "total_rows": 50,
- "done": 17,
- "pending": 33,
- "elapsed_seconds": 56,
- "eta_seconds": 37,
+ "done": 21,
+ "pending": 29,
+ "elapsed_seconds": 76,
+ "eta_seconds": 59,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 3,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 12,
+ "ai_calls": 23,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,18 +38,19 @@
   }
  ],
  "confidence": {
-  "high": 2,
+  "high": 3,
   "medium": 1,
-  "low": 14,
-  "none": 0
+  "low": 15,
+  "none": 2
  },
- "partners_found": 607,
- "campuses_found": 25,
+ "partners_found": 700,
+ "campuses_found": 35,
  "recent": [
   "r002",
   "r003",
   "r004",
   "r006",
+  "r007",
   "r008",
   "r009",
   "r010",
@@ -62,6 +63,7 @@
   "r018",
   "r019",
   "r020",
-  "r022"
+  "r022",
+  "r023"
  ]
 }
