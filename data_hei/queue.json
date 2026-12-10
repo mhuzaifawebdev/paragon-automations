@@ -6535,23 +6535,36 @@
    "source": "10 Dec B",
    "file_id": "1kag4TF_8JxxmeUCkenXSHAYHUrPsb7aLZr9uQ-XzBzU",
    "added": "2026-12-10T21:08:57Z",
-   "state": "running",
+   "state": "done",
    "rows": 16,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-10T21:20:30Z",
    "last_start": "2026-12-10T21:20:30Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 25,
+   "no_number": 0,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1tdOunNp5GsK3pYsFKMt5DRLd3xaScDWZ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 16,
+   "finished": "2026-12-10T21:22:27Z",
+   "reason": "16 institutes, 16 with a contact"
   },
   {
    "batch": "10-dec-a-2",
    "source": "10 Dec A",
    "file_id": "1grH05INLhWGMuyeRDxJHjbD0PD0oMyDY98H8bkFLoKM",
    "added": "2026-12-10T21:08:57Z",
-   "state": "queued",
+   "state": "running",
    "rows": 50,
-   "note": "Read the sheet '10 Dec A'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-10T21:22:27Z",
+   "last_start": "2026-12-10T21:22:27Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "10-dec-b-3",
@@ -6636,7 +6649,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-10T21:20:30Z",
+ "updated": "2026-12-10T21:22:27Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
