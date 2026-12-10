@@ -1,0 +1,92 @@
+{
+ "row_id": "r044",
+ "scraped_at": "2026-12-10T21:53:45Z",
+ "contacts": {
+  "row_id": "r044",
+  "institution_name": "ATP-FORMATION ANNETTE DOUAY",
+  "institution_type": "college",
+  "official_website": "https://www.atpformation.com/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.atpformation.com/",
+   "evidence_quote": "75012 Paris, France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "formation.atp@gmail.com",
+  "generic_email_url": "https://www.atpformation.com/",
+  "contact": {
+   "name": "Éric Parmentier",
+   "designation": "Educational Coordinator and Erasmus+ Referent",
+   "designation_local": "",
+   "email": "atp.eparmentier@gmail.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.atpformation.com/mobilits",
+   "evidence_quote": "Pour toute information, contactez : Éric Parmentier, coordinateur pédagogique et référent Erasmus+"
+  },
+  "alternates": [
+   {
+    "name": "Annette Douay",
+    "designation": "Academic Director and Founder",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.atpformation.com/fr/lequipe-pedagogique",
+    "evidence_quote": "Annette Douay ... Directrice pédagogique et fondatrice d'ATP-Formation",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the academic director and founder of the institution."
+   },
+   {
+    "name": "Ilhame Sihami",
+    "designation": "Administrative, Commercial and Financial Management Officer - Disability Referent",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.atpformation.com/fr/lequipe-pedagogique",
+    "evidence_quote": "Ilhame Sihami ... Chargée de gestion administrative, commerciale & financière - Référente Handicap",
+    "why_chosen": "Secretary / administration (last resort). She handles administrative, commercial, and financial management for the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. He is explicitly stated as the Erasmus+ referent and educational coordinator, making him the direct contact for mobility programs.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: website column in the sheet. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "ATP-Formation",
+    "city": "Paris",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.atpformation.com/",
+    "evidence_quote": "ATP-Formation s’est développé grâce à la rencontre et à l’expérience de plusieurs restaurateurs-conservateurs de tableaux et d’objets d’art. Située au cœur de Paris, au sein du prestigieux Viaduc des Arts, la formation s’adresse tant aux jeunes étudiants qu’aux personnes en reconversion à la recherche d’un enseignement solide, théorique et pratique, aboutissant à une certification professionnelle obtenue en 3 ans."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 7,
+  "coverage_note": "The evidence mentions partner structures in a general description of Erasmus+ mobilities, but does not provide a specific list of partner institution names.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.7,
+  "crawl_s": 9.7,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.0,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 15.4
+ }
+}
