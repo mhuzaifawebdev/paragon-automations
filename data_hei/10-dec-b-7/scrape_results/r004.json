@@ -1,0 +1,85 @@
+{
+ "row_id": "r004",
+ "scraped_at": "2026-12-10T21:52:06Z",
+ "contacts": {
+  "row_id": "r004",
+  "institution_name": "MUDANYA UNIVERSITY",
+  "institution_type": "university",
+  "official_website": "https://mudanya.edu.tr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "bilgi@mudanya.edu.tr",
+  "generic_email_url": "https://mudanya.edu.tr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: website column in the sheet. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "BEBKA",
+    "partner_country": "Turkey",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://mudanya.edu.tr/",
+    "evidence_quote": "[Projemize BEBKA Desteği]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Mudanya Üniversitesi",
+    "city": "Mudanya/Bursa",
+    "country": "Turkey",
+    "role": "main",
+    "source_url": "https://mudanya.edu.tr/",
+    "evidence_quote": "Kampüs: Çağrışan Mah. 2029 Sk. No:2 16940 Mudanya/Bursa"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 9,
+  "coverage_note": "The evidence mentions an Erasmus+ office and a list of partner departments, but no specific names of staff members or a list of partner institutions are provided in the text. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.9,
+  "crawl_s": 18.4,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 5,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 33.1
+ }
+}
