@@ -1,0 +1,106 @@
+{
+ "row_id": "r042",
+ "scraped_at": "2026-12-10T21:53:38Z",
+ "contacts": {
+  "row_id": "r042",
+  "institution_name": "Evangelisches Gymnasium Kleinmachnow der Hoffbauer gGmbH anerkannte Ersatzschule",
+  "institution_type": "school",
+  "official_website": "https://www.ev-gymnasium-kleinmachnow.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Janet Walach",
+   "designation": "Erasmus Coordinator",
+   "designation_local": "",
+   "email": "janet.walach@hoffbauer-bildung.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ev-gymnasium-kleinmachnow.de/schulgemeinschaft/erasmus/",
+   "evidence_quote": "Janet Walach ... Englisch, Spanisch, Tutorin 12, Erasmuskoordination"
+  },
+  "alternates": [
+   {
+    "name": "Birgit Steinbach",
+    "designation": "Head of School",
+    "designation_local": "",
+    "email": "birgit.steinbach@hoffbauer-bildung.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.ev-gymnasium-kleinmachnow.de/ueber-uns/team/",
+    "evidence_quote": "Birgit Steinbach ... Schulleiterin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Birgit Steinbach is the head of the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. Janet Walach is explicitly listed as the Erasmus coordinator.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: website column in the sheet. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "collège/lycée St. Dominique",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ev-gymnasium-kleinmachnow.de/schulgemeinschaft/schulpartnerschaft/",
+    "evidence_quote": "Seit 2016 stehen wir im engen Austausch mit unserer Partnerschule in Nantes, Frankreich – Pays de la Loire, dem collège/lycée St. Dominique in St. Herblain.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Cubelles",
+    "partner_country": "Spanien",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.ev-gymnasium-kleinmachnow.de/",
+    "evidence_quote": "Im Rahmen unseres Erasmus+-Projekts reisten Schülerinnen und Schüler der 9. Klasse zu unserer Partnerschule nach Cubelles in Katalonien.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Evangelisches Gymnasium Kleinmachnow",
+    "city": "Kleinmachnow",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.ev-gymnasium-kleinmachnow.de/",
+    "evidence_quote": "Evangelisches Gymnasium Kleinmachnow"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 8,
+  "coverage_note": "The evidence provides information on a partner school in France and an Erasmus+ project in Spain or France, but does not contain a comprehensive list of all institutional partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.2,
+  "crawl_s": 10.6,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 12.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 24.7
+ }
+}
