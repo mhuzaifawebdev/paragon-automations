@@ -6821,23 +6821,36 @@
    "source": "VA batch 4 - 500 verified contacts 14-12-2026",
    "file_id": "1QB8dOfazNtY4R--iikRSRUVNjcSHEnM46DOshSKC8hs",
    "added": "2026-12-15T10:28:40Z",
-   "state": "running",
+   "state": "done",
    "rows": 10,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-15T10:33:51Z",
    "last_start": "2026-12-15T10:33:51Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 0,
+   "no_number": 10,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1XHPHFjlZ7u8mXlE_Ee8Z-U-duUKomBOe/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 2,
+   "finished": "2026-12-15T10:35:43Z",
+   "reason": "6 institutes, 2 with a contact"
   },
   {
    "batch": "va-batch-3-500-verified-contacts-14",
    "source": "VA batch 3 - 500 verified contacts 14-12-2026",
    "file_id": "1mwha8cHrP3qbj8fi-UHcH7OeVEs-KZdUxQP9HEcpp3w",
    "added": "2026-12-15T10:28:40Z",
-   "state": "queued",
+   "state": "running",
    "rows": 11,
-   "note": "Read the sheet 'About'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-15T10:35:43Z",
+   "last_start": "2026-12-15T10:35:43Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "va-batch-2-500-verified-contacts-14",
@@ -6886,7 +6899,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-15T10:33:51Z",
+ "updated": "2026-12-15T10:35:43Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
