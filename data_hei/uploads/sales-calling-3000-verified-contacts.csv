@@ -1,0 +1,19 @@
+Sales calling batch: cross-verified contacts (Legacy DB + Erasmus DB),2026-12-14
+Tier,Contacts,Meaning
+A,341.0,Same person confirmed by 2+ independent sources AND a number that reaches the person (direct line / mobile)
+B,1208.0,Same person confirmed by 2+ independent sources; number is the institute's main line: ask for the person by name
+C,552.0,"Person read on the institute's own website (quoted) or in the Erasmus scrape, with a direct line / mobile"
+D,899.0,Person read on the institute's own website (quoted) or in the Erasmus scrape (page kept); main line: ask for the person by name
+Total,3000.0
+Checked today,Contacts,Meaning
+Confirmed today,3000.0,Evidence page re-opened today: the person's name is still on it
+Page not reachable today,0.0,The page did not open today (site down / moved); confirmed earlier
+Not rechecked,0.0,No page link kept to recheck; confirmed earlier
+(dropped),740.0,"People whose page opens today WITHOUT their name: left out of the list, replaced by the next confirmed contact"
+Phone type,Contacts,What the caller should expect
+Direct line of this person,473.0,Found next to this person's name on the institute's own website: should reach them directly
+Mobile (owner not confirmed),420.0,"A mobile number listed for the institute: often a person, but not proven to be this contact"
+Main line / reception - ask for the person,2107.0,The institute's main number: reception / switchboard answers; ask for the contact by name and role
+No phone,0.0,No usable number: email first
+Every number is checked as a valid number for its country (libphonenumber). No number is guessed or invented.
+"Sources: Legacy list = the original legacy sheet; Website (quote) = read on the institute's own site, quote kept; Erasmus DB = Erasmus scrape (own site / ministry directory)."
