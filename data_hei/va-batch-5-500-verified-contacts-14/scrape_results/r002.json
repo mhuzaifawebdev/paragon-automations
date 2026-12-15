@@ -1,0 +1,69 @@
+{
+ "row_id": "r002",
+ "scraped_at": "2026-12-15T10:33:13Z",
+ "contacts": {
+  "row_id": "r002",
+  "institution_name": "Tier",
+  "institution_type": "unknown",
+  "official_website": "https://www.tierp.se/",
+  "country": {
+   "value": "Sweden",
+   "source_url": "https://www.tierp.se/",
+   "evidence_quote": "Den 7 december klockan 15.00 testas varningslarmet SE-Alert i hela Sverige. Ett meddelande om Faran över skickas klockan..."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "medborgarservice@tierp.se",
+  "generic_email_url": "https://www.tierp.se/tierp.se/kommun-och-politik/kontakta-oss.html",
+  "contact": {
+   "name": "Mathiaz Boström",
+   "designation": "Contact for crisis team",
+   "designation_local": "",
+   "email": "mathiaz.bostrom@tierp.se",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.tierp.se/tierp.se/kommun-och-politik/trygghet-och-sakerhet/kristeam.html",
+   "evidence_quote": "Vid frågor som rör kristeam, kris och stöd kontakta: ... Mathiaz Boström"
+  },
+  "alternates": [],
+  "rung": "Other role. He is the only named individual with a specific contact role listed in the evidence.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Tierps kommun",
+    "city": "Tierp",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://www.tierp.se/",
+    "evidence_quote": "Centralgatan 7, 815 80 Tierp"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The institution is a municipality (Tierps kommun) rather than an educational institution. No international mobility or Erasmus+ partnerships are mentioned in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.7,
+  "crawl_s": 12.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.6,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 25.2
+ }
+}
