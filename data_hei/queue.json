@@ -6998,7 +6998,7 @@
    "source": "GHL - PGT - Sales Rep Training (1500)",
    "file_id": "1NYvKfKdtcq94YdBJKNSpL5fco9Gs6e6VRh6TqvD0IyQ",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7006,17 +7006,30 @@
    "last_start": "2026-12-16T05:32:28Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 56,
+   "no_number": 478,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1ZoZsFMPWjCVD_l35B7p29xI7uWHUHTf6/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 341,
+   "finished": "2026-12-16T06:21:03Z",
+   "reason": "347 institutes, 263 with a contact"
   },
   {
    "batch": "ghl-pgt-sales-rep-coaching-mentoring-p1",
    "source": "GHL - PGT - Sales Rep Coaching-Mentoring (1500)",
    "file_id": "1Puo83FNlP8mMbgozXojkM3PdfNkneNiNvMCkmI7J-Rw",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGT - Sales Rep Coaching-'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-16T06:21:03Z",
+   "last_start": "2026-12-16T06:21:03Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-sales-rep-coaching-mentoring-p2",
@@ -7649,7 +7662,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-16T05:32:28Z",
+ "updated": "2026-12-16T06:21:03Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
