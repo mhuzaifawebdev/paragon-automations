@@ -1,0 +1,107 @@
+{
+ "row_id": "r698",
+ "scraped_at": "2026-12-16T05:28:56Z",
+ "contacts": {
+  "row_id": "r698",
+  "institution_name": "Sophos",
+  "institution_type": "unknown",
+  "official_website": "https://www.sophos.com/en-us",
+  "country": {
+   "value": "United States",
+   "source_url": "https://docs.sophos.com/support/help/en-us/contact/index.html",
+   "evidence_quote": "United States | +1(833) 886-6005 <tel 8338866005> | Toll-Free |"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sales@sophos.com",
+  "generic_email_url": "https://assets.sophos.com/X24WTUEQ/at/fzvvx5rvch37kvvh2m7pttsg/sophos-ztna-ds.pdf",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Secureworks",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sophos.com/en-us",
+    "evidence_quote": "Secureworks",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Microsoft AD",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://assets.sophos.com/X24WTUEQ/at/fzvvx5rvch37kvvh2m7pttsg/sophos-ztna-ds.pdf",
+    "evidence_quote": "solutions, including Microsoft AD, Entra ID, and Okta. Of course, you",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Entra ID",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://assets.sophos.com/X24WTUEQ/at/fzvvx5rvch37kvvh2m7pttsg/sophos-ztna-ds.pdf",
+    "evidence_quote": "solutions, including Microsoft AD, Entra ID, and Okta. Of course, you",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Okta",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://assets.sophos.com/X24WTUEQ/at/fzvvx5rvch37kvvh2m7pttsg/sophos-ztna-ds.pdf",
+    "evidence_quote": "solutions, including Microsoft AD, Entra ID, and Okta. Of course, you",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Adnitor",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sophos.com/en-us/partners",
+    "evidence_quote": "RBG Holdings PLC trusts its partner Adnitor and Sophos MDR to manage their IT security which gives them peace of mind and benefits in terms of cost.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sophos Ltd.",
+    "city": "Abingdon",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://assets.sophos.com/X24WTUEQ/at/fzvvx5rvch37kvvh2m7pttsg/sophos-ztna-ds.pdf",
+    "evidence_quote": "© Copyright 2026. Sophos Ltd. All rights reserved. Registered in England and Wales No. 2096520, The Pentagon, Abingdon Science Park, Abingdon, OX14 3YP, UK."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "Sophos is a cybersecurity company, not an educational institution, so it does not have Erasmus+ partnerships or academic campuses. The evidence provided focuses on product documentation and partner programs for resellers and managed service providers.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.7,
+  "crawl_s": 10.1,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 3,
+  "total_seconds": 28.9
+ }
+}
