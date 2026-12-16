@@ -7021,7 +7021,7 @@
    "source": "GHL - PGT - Sales Rep Coaching-Mentoring (1500)",
    "file_id": "1Puo83FNlP8mMbgozXojkM3PdfNkneNiNvMCkmI7J-Rw",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 999,
    "part": "1/2",
    "note": "Today's free AI allowance is used up.",
@@ -7029,17 +7029,30 @@
    "last_start": "2026-12-16T06:21:03Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 23,
+   "no_number": 991,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1BilYNUbaCrtOykf0DFW1z8_vyp3Wd8bQ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 242,
+   "finished": "2026-12-16T18:31:48Z",
+   "reason": "253 institutes, 187 with a contact"
   },
   {
    "batch": "ghl-pgt-sales-rep-coaching-mentoring-p2",
    "source": "GHL - PGT - Sales Rep Coaching-Mentoring (1500)",
    "file_id": "1Puo83FNlP8mMbgozXojkM3PdfNkneNiNvMCkmI7J-Rw",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 499,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGT - Sales Rep Coaching-'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-16T18:31:48Z",
+   "last_start": "2026-12-16T18:31:48Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-professional-readiness-1500-p1",
@@ -7682,7 +7695,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-16T15:44:13Z",
+ "updated": "2026-12-16T18:31:48Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8053,6 +8066,7 @@
   "1AY2XZJ33t4d9A5Huk3SKvvzmyrSGFAzXk-I2B_11pWM",
   "1LOcNd6exAK5zg9x_blBubNxHtA6ZmPqi_1cDISX54dM",
   "1OPyJAH45ZztjhCkdLP759Pn5bS2fUdSyUz3nLVz0DYI",
-  "1-bw2BhJgvyhss8w-divhdP2jH0uuZNM7aGzFFjOUYIc"
+  "1-bw2BhJgvyhss8w-divhdP2jH0uuZNM7aGzFFjOUYIc",
+  "1KwcC5Ppxq35r_qKycucGQw52_9mmg-IwkHsXAXG7E7Y"
  ]
 }
