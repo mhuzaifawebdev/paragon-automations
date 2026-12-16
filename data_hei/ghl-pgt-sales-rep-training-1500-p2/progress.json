@@ -1,23 +1,23 @@
 {
  "batch": "ghl-pgt-sales-rep-training-1500-p2",
- "status": "running",
- "generated_at": "2026-12-16T06:19:26.686339+00:00",
- "chunk": 15,
+ "status": "done",
+ "generated_at": "2026-12-16T06:20:24.319239+00:00",
+ "chunk": 16,
  "total_chunks": 20,
  "total_rows": 500,
- "done": 498,
- "pending": 2,
- "elapsed_seconds": 2310,
- "eta_seconds": 14,
+ "done": 500,
+ "pending": 0,
+ "elapsed_seconds": 2342,
+ "eta_seconds": null,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 199,
+ "search_failures": 200,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 444,
+ "ai_calls": 446,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -39,15 +39,13 @@
  ],
  "confidence": {
   "high": 46,
-  "medium": 279,
+  "medium": 280,
   "low": 50,
-  "none": 123
+  "none": 124
  },
  "partners_found": 4042,
- "campuses_found": 1535,
+ "campuses_found": 1550,
  "recent": [
-  "r479",
-  "r480",
   "r481",
   "r482",
   "r483",
@@ -65,7 +63,9 @@
   "r495",
   "r496",
   "r497",
-  "r498"
+  "r498",
+  "r499",
+  "r500"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/1ZoZsFMPWjCVD_l35B7p29xI7uWHUHTf6/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
