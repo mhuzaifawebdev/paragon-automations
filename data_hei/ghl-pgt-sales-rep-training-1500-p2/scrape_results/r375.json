@@ -1,0 +1,76 @@
+{
+ "row_id": "r375",
+ "scraped_at": "2026-12-16T06:08:43Z",
+ "contacts": {
+  "row_id": "r375",
+  "institution_name": "EXFO",
+  "institution_type": "unknown",
+  "official_website": "https://www.exfo.com/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.exfo.com/en/contact/corporate-locations/",
+   "evidence_quote": "400 Godin Avenue, Quebec, Quebec G1M 2K2, CANADA"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "EXFO corporate headquarters",
+    "city": "Quebec",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.exfo.com/en/contact/corporate-locations/",
+    "evidence_quote": "400 Godin Avenue, Quebec, Quebec G1M 2K2, CANADA"
+   },
+   {
+    "campus_name": "EXFO protocol",
+    "city": "Saint-Laurent",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://www.exfo.com/en/contact/corporate-locations/",
+    "evidence_quote": "2500 Boul. Alfred-Nobel, Saint-Laurent, Quebec H4S 0A9, CANADA"
+   },
+   {
+    "campus_name": "EXFO Finland",
+    "city": "Oulu",
+    "country": "Finland",
+    "role": "international",
+    "source_url": "https://www.exfo.com/en/contact/corporate-locations/",
+    "evidence_quote": "Elektroniikkatie 2, FI-90590 Oulu, FINLAND"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "EXFO is a technology company, not an educational institution, and does not have Erasmus+ or international mobility programs. No specific contact persons are named in the provided evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 11.7,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.6,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 27.5
+ }
+}
