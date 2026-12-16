@@ -7067,7 +7067,7 @@
    "source": "GHL - PGT - Professional Readiness (1500)",
    "file_id": "1zPSeR2WsWKDAhj2YH-Z-C-I3RcqmUoWtYrOW-iKz05I",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 998,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7075,17 +7075,30 @@
    "last_start": "2026-12-16T19:12:11Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 90,
+   "no_number": 960,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1MvDUJFZgpyayLZALyqbFbkKePWige6CS/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 453,
+   "finished": "2026-12-16T19:56:00Z",
+   "reason": "474 institutes, 341 with a contact"
   },
   {
    "batch": "ghl-pgt-professional-readiness-1500-p2",
    "source": "GHL - PGT - Professional Readiness (1500)",
    "file_id": "1zPSeR2WsWKDAhj2YH-Z-C-I3RcqmUoWtYrOW-iKz05I",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGT - Professional Readin'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-16T19:56:00Z",
+   "last_start": "2026-12-16T19:56:00Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-main-page-1500-p1",
@@ -7708,7 +7721,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-16T19:12:11Z",
+ "updated": "2026-12-16T19:56:00Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
