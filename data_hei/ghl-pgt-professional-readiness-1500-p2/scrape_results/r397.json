@@ -1,0 +1,89 @@
+{
+ "row_id": "r397",
+ "scraped_at": "2026-12-16T20:20:19Z",
+ "contacts": {
+  "row_id": "r397",
+  "institution_name": "GoodCorporation Ltd.",
+  "institution_type": "unknown",
+  "official_website": "https://www.goodcorporation.com/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.goodcorporation.com/contact-us/",
+   "evidence_quote": "Paris | France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@goodcorporation.com",
+  "generic_email_url": "https://www.goodcorporation.com/",
+  "contact": {
+   "name": "Chloé Blais",
+   "designation": "Co-leader of GoodCorporation’s operations in France",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.goodcorporation.com/about-us/people/",
+   "evidence_quote": "Chloé Blais ... Chloé co-leads GoodCorporation’s operations in France and specialises in the design and measurement of compliance and anti-corruption programmes. She also has considerable expertise in the management of human rights across a wide range of industry sectors."
+  },
+  "alternates": [
+   {
+    "name": "Leo Martin",
+    "designation": "Managing Director and Co-founder",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.goodcorporation.com/about-us/people/",
+    "evidence_quote": "Leo Martin ... Managing Director and co-founder",
+    "why_chosen": "Principal / director (no Erasmus contact found). Leo Martin is the co-founder and Managing Director of GoodCorporation."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. Chloé Blais is the contact currently on file and co-leads GoodCorporation's operations in France.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "London Headquarters",
+    "city": "London",
+    "country": "England",
+    "role": "main",
+    "source_url": "https://www.goodcorporation.com/contact-us/",
+    "evidence_quote": "London | England"
+   },
+   {
+    "campus_name": "Paris Office",
+    "city": "Paris",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.goodcorporation.com/contact-us/",
+    "evidence_quote": "Paris | France"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "GoodCorporation Ltd is a business ethics consultancy rather than an educational institution, so no Erasmus or academic partner lists are present in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.1,
+  "crawl_s": 14.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 28.3
+ }
+}
