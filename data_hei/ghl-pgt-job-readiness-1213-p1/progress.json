@@ -1,14 +1,14 @@
 {
  "batch": "ghl-pgt-job-readiness-1213-p1",
  "status": "running",
- "generated_at": "2026-12-17T15:32:00.082922+00:00",
+ "generated_at": "2026-12-17T15:32:34.856869+00:00",
  "chunk": 10,
  "total_chunks": 40,
  "total_rows": 996,
- "done": 797,
- "pending": 199,
- "elapsed_seconds": 1494,
- "eta_seconds": 43,
+ "done": 798,
+ "pending": 198,
+ "elapsed_seconds": 1529,
+ "eta_seconds": 128,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 22,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 40,
+ "ai_calls": 43,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,12 +38,12 @@
   }
  ],
  "confidence": {
-  "high": 2,
+  "high": 3,
   "medium": 47,
   "low": 388,
   "none": 360
  },
- "partners_found": 7023,
+ "partners_found": 7026,
  "campuses_found": 1614,
  "recent": [
   "r695",
