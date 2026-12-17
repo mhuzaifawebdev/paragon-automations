@@ -7136,7 +7136,7 @@
    "source": "GHL - PGT - Main Page (1500)",
    "file_id": "1SJu2GkYZ3bhe3zFcLxf47780zNGs63VLWO0uKlR0l3A",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7144,17 +7144,28 @@
    "last_start": "2026-12-17T14:34:38Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1n3cF4DIt2yx6ODc34VvbGySXHpui3cze/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 291,
+   "finished": "2026-12-17T15:01:33Z",
+   "reason": "298 institutes, 225 with a contact"
   },
   {
    "batch": "ghl-pgt-job-readiness-1213-p1",
    "source": "GHL - PGT - Job Readiness (1213)",
    "file_id": "1zdLjyQknG8QOeoQM3IqBhGrLjLcg51Oz4KQ-PwWu3i4",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 996,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGT - Job Readiness (1213'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-17T15:01:33Z",
+   "last_start": "2026-12-17T15:01:33Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-job-readiness-1213-p2",
@@ -7796,7 +7807,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-17T14:34:38Z",
+ "updated": "2026-12-17T15:01:33Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
