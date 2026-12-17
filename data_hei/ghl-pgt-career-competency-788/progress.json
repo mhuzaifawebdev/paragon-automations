@@ -1,23 +1,23 @@
 {
  "batch": "ghl-pgt-career-competency-788",
- "status": "running",
- "generated_at": "2026-12-17T19:13:18.515609+00:00",
- "chunk": 11,
+ "status": "waiting",
+ "generated_at": "2026-12-17T19:14:52.547201+00:00",
+ "chunk": 12,
  "total_chunks": 32,
  "total_rows": 788,
- "done": 518,
- "pending": 270,
- "elapsed_seconds": 741,
- "eta_seconds": 258,
+ "done": 542,
+ "pending": 246,
+ "elapsed_seconds": 799,
+ "eta_seconds": 418,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 36,
+ "search_failures": 40,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 116,
+ "ai_calls": 129,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,13 +38,13 @@
   }
  ],
  "confidence": {
-  "high": 25,
-  "medium": 94,
-  "low": 258,
-  "none": 141
+  "high": 30,
+  "medium": 98,
+  "low": 271,
+  "none": 143
  },
- "partners_found": 3234,
- "campuses_found": 1511,
+ "partners_found": 3492,
+ "campuses_found": 1611,
  "recent": [
   "r639",
   "r642",
@@ -67,5 +67,8 @@
   "r692",
   "r695"
  ],
- "drive_link": "https://docs.google.com/spreadsheets/d/1uDV1AmNZXEM7x4gcfJ3Eov906uX6KGB2/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
+ "drive_link": "https://docs.google.com/spreadsheets/d/1uDV1AmNZXEM7x4gcfJ3Eov906uX6KGB2/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+ "waiting_kind": "daily",
+ "resume_at": "2026-12-18T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
