@@ -1,0 +1,80 @@
+{
+ "row_id": "r034",
+ "scraped_at": "2026-12-17T14:36:59Z",
+ "contacts": {
+  "row_id": "r034",
+  "institution_name": "Ledcor Industries",
+  "institution_type": "unknown",
+  "official_website": "https://www.ledcor.com/us",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.ledcor.com/contact-us",
+   "evidence_quote": "Canada"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "media@ledcor.com",
+  "generic_email_url": "https://www.ledcor.com/contact-us",
+  "contact": {
+   "name": "Media Relations",
+   "designation": "Media and public relations inquiries",
+   "designation_local": "",
+   "email": "media@ledcor.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ledcor.com/contact-us",
+   "evidence_quote": "Media Relations ... Media and public relations inquiries."
+  },
+  "alternates": [],
+  "rung": "Other role. This contact is designated for media and public relations inquiries.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Scorpio Gold Corporation",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ledcor.com/us",
+    "evidence_quote": "Scorpio Gold Corporation",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Edmonton Campus",
+    "city": "Edmonton",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.ledcor.com/contact-us",
+    "evidence_quote": "Edmonton Campus"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The institution is a private company, not an educational institution, and does not have Erasmus+ or international mobility programs. No specific partner list is provided, only project-based client references.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.3,
+  "crawl_s": 15.9,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.1,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 0.0,
+  "total_seconds": 18.1
+ }
+}
