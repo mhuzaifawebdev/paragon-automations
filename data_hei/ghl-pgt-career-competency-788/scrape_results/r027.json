@@ -1,0 +1,112 @@
+{
+ "row_id": "r027",
+ "scraped_at": "2026-12-17T18:58:50Z",
+ "contacts": {
+  "row_id": "r027",
+  "institution_name": "Ballast Nedam International Projects",
+  "institution_type": "unknown",
+  "official_website": "https://www.ballast-nedam.nl/",
+  "country": {
+   "value": "Nederland",
+   "source_url": "https://www.ballast-nedam.nl/contact",
+   "evidence_quote": "3584 BS Utrecht, Nederland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "compliance@ballast-nedam.nl",
+  "generic_email_url": "https://www.ballast-nedam.nl/contact",
+  "contact": {
+   "name": "Marieke van der Spruit",
+   "designation": "Spokesperson",
+   "designation_local": "",
+   "email": "m.vd.spruit@ballast-nedam.nl",
+   "office_email": "",
+   "phone": "+31 634 12 01 81",
+   "source_url": "https://www.ballast-nedam.nl/contact/media-en-pers/beeldbank",
+   "evidence_quote": "Marieke van der Spruit ... Woordvoerder"
+  },
+  "alternates": [
+   {
+    "name": "Anneke den Haan",
+    "designation": "Interim Recruiter",
+    "designation_local": "",
+    "email": "a.den.haan@ballast-nedam.nl",
+    "office_email": "",
+    "phone": "+31634914168",
+    "source_url": "https://werkenbij.ballast-nedam.nl/contact-recruitment",
+    "evidence_quote": "Anneke den Haan ... Interim Recruiter | Ballast Nedam Corporate",
+    "why_chosen": "Other role. Anneke den Haan is an interim recruiter for Ballast Nedam Corporate who can be contacted for job opportunities."
+   },
+   {
+    "name": "Claartje van der Linden",
+    "designation": "Recruiter",
+    "designation_local": "",
+    "email": "claartje.vd.linden@ballast-nedam.nl",
+    "office_email": "",
+    "phone": "+31628949718",
+    "source_url": "https://werkenbij.ballast-nedam.nl/contact-recruitment",
+    "evidence_quote": "Claartje van der Linden ... Recruiter | Ballast Nedam Infra Regionaal en Ballast Nedam Technical Services",
+    "why_chosen": "Other role. Claartje van der Linden is a recruiter for Ballast Nedam Infra Regionaal and Ballast Nedam Technical Services."
+   }
+  ],
+  "rung": "Other role. Marieke van der Spruit is the spokesperson for Ballast Nedam and handles media and press inquiries.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Rönesans Holding",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ballast-nedam.nl/",
+    "evidence_quote": "Rönesans Holding",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "DEME Group",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ballast-nedam.nl/wat-we-doen/expertises/mobiliteit-en-infrastructuur",
+    "evidence_quote": "Dit plan zette ons aan het denken. Was er een manier waarop we deze afgezonken tunnel nog slimmer en efficiënter konden realiseren? Samen met DEME Group ontwikkelden we een werkwijze waarbij de bouwkuipen verder de waterweg in komen. Daardoor bestaat de tunnel uit slechts twee afzinkelementen. Dit zorgt voor minder hinder voor de scheepvaart.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hoofdkantoor",
+    "city": "Utrecht",
+    "country": "Nederland",
+    "role": "main",
+    "source_url": "https://www.ballast-nedam.nl/",
+    "evidence_quote": "Euclideslaan 201"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "Ballast Nedam is a Dutch construction and development company, not an educational institution. No explicit academic partner lists or Erasmus mobility programs are mentioned.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 12.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.4,
+  "mode": "gemini",
+  "contact_pass": 5,
+  "email_search_s": 0.0,
+  "total_seconds": 29.5
+ }
+}
