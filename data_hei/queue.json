@@ -7113,7 +7113,7 @@
    "source": "GHL - PGT - Main Page (1500)",
    "file_id": "1SJu2GkYZ3bhe3zFcLxf47780zNGs63VLWO0uKlR0l3A",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7121,17 +7121,30 @@
    "last_start": "2026-12-17T13:42:10Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 117,
+   "no_number": 954,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1899193MYyrpZRBvCQ_y_ohHxuPkvfOSr/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 497,
+   "finished": "2026-12-17T14:34:38Z",
+   "reason": "508 institutes, 382 with a contact"
   },
   {
    "batch": "ghl-pgt-main-page-1500-p2",
    "source": "GHL - PGT - Main Page (1500)",
    "file_id": "1SJu2GkYZ3bhe3zFcLxf47780zNGs63VLWO0uKlR0l3A",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGT - Main Page (1500)'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-17T14:34:38Z",
+   "last_start": "2026-12-17T14:34:38Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-job-readiness-1213-p1",
@@ -7783,7 +7796,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-17T13:42:10Z",
+ "updated": "2026-12-17T14:34:38Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8160,6 +8173,7 @@
   "1nPBqef3WuqSkVY6lG7cV4NZrDefBj-bxkq5lUFaPyLY",
   "1qponX4RYnev07QNHq2D3s5tkmZZ99O3PtIR6-v5ThBI",
   "1fOJQlRKIjG6N_ecTGwvZNHgI5ADeclEBh4kHr8wka2o",
-  "12qHPsqSnGePKEhnOihUCk64hf4qAdsB6GYUceP5Cyd8"
+  "12qHPsqSnGePKEhnOihUCk64hf4qAdsB6GYUceP5Cyd8",
+  "19jL-eCUR1ssY2Ct3hKPSfLtR9rQ3Z5Sd74-sp3EIcpA"
  ]
 }
