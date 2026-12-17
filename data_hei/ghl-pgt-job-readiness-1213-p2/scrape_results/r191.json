@@ -1,0 +1,70 @@
+{
+ "row_id": "r191",
+ "scraped_at": "2026-12-17T18:52:18Z",
+ "contacts": {
+  "row_id": "r191",
+  "institution_name": "Felyx",
+  "institution_type": "unknown",
+  "official_website": "https://www.felyx.com/",
+  "country": {
+   "value": "Netherlands",
+   "source_url": "https://www.felyx.com/en/products/our-locations.html",
+   "evidence_quote": "Netherlands"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "felyxforbusiness@felyx.com",
+  "generic_email_url": "https://www.felyx.com/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Mobility Mixx",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.felyx.com/en/company/partners.html",
+    "evidence_quote": "We collectively create accounts for each employee and send one invoice per month. Your employees ride at our regular rate without minimum usage. For inquiries below 100 accounts, please contact our partner Mobility Mixx.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "felyx main operations",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "role": "main",
+    "source_url": "https://www.felyx.com/",
+    "evidence_quote": "Amsterdam • Delft • The Hague • Eindhoven • Haarlem • Nijmegen • Rotterdam • Antwerp • Brussels • Amsterdam • Delft • The Hague • Eindhoven • Haarlem • Nijmegen • Rotterdam • Antwerp • Brussels •"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The institution is a commercial company, not an educational institution, and does not participate in Erasmus+ programs. No formal list of academic partners is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.2,
+  "crawl_s": 5.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.4,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 23.8
+ }
+}
