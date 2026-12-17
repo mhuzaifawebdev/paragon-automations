@@ -7157,7 +7157,7 @@
    "source": "GHL - PGT - Job Readiness (1213)",
    "file_id": "1zdLjyQknG8QOeoQM3IqBhGrLjLcg51Oz4KQ-PwWu3i4",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 996,
    "part": "1/2",
    "note": "Nothing could be read in the last run; trying again shortly.",
@@ -7165,17 +7165,30 @@
    "last_start": "2026-12-17T15:01:33Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 72,
+   "no_number": 966,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1_TW1CLxwTIfw3Jjc5YiXT66GuoIlqSKt/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 400,
+   "finished": "2026-12-17T18:39:45Z",
+   "reason": "418 institutes, 296 with a contact"
   },
   {
    "batch": "ghl-pgt-job-readiness-1213-p2",
    "source": "GHL - PGT - Job Readiness (1213)",
    "file_id": "1zdLjyQknG8QOeoQM3IqBhGrLjLcg51Oz4KQ-PwWu3i4",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 213,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGT - Job Readiness (1213'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-17T18:39:45Z",
+   "last_start": "2026-12-17T18:39:45Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-career-competency-788",
@@ -7807,7 +7820,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-17T15:56:08Z",
+ "updated": "2026-12-17T18:39:45Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8185,6 +8198,8 @@
   "1qponX4RYnev07QNHq2D3s5tkmZZ99O3PtIR6-v5ThBI",
   "1fOJQlRKIjG6N_ecTGwvZNHgI5ADeclEBh4kHr8wka2o",
   "12qHPsqSnGePKEhnOihUCk64hf4qAdsB6GYUceP5Cyd8",
-  "19jL-eCUR1ssY2Ct3hKPSfLtR9rQ3Z5Sd74-sp3EIcpA"
+  "19jL-eCUR1ssY2Ct3hKPSfLtR9rQ3Z5Sd74-sp3EIcpA",
+  "17hjtXzTwlmhc35mBzVOtwBj_LkDRr7E4ukC_p1xFyTA",
+  "1g1k2TeVVRLBvgwDhD_SSmFsUQMeMhi97Ex0Fsgt8k9w"
  ]
 }
