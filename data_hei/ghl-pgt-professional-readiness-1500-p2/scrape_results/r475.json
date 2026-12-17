@@ -1,0 +1,121 @@
+{
+ "row_id": "r475",
+ "scraped_at": "2026-12-17T13:39:48Z",
+ "contacts": {
+  "row_id": "r475",
+  "institution_name": "Collegiate AC",
+  "institution_type": "unknown",
+  "official_website": "https://www.collegiate-ac.com/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://www.collegiate-ac.com/",
+   "evidence_quote": "United Kingdom"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Neil Burton",
+   "designation": "Managing Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.collegiate-ac.com/senior-team-at-collegiate-uk/",
+   "evidence_quote": "Neil Burton ... Chief Operating Officer"
+  },
+  "alternates": [
+   {
+    "name": "Shaan Clarke",
+    "designation": "Director of Sales, Marketing & Resident Experience",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.collegiate-ac.com/senior-team-at-collegiate-uk/",
+    "evidence_quote": "Shaan Clarke ... Director of Sales, Marketing & Resident Experience",
+    "why_chosen": "Other role. Shaan Clarke leads international, national, and regional campaigns and resident experience initiatives, making them a key contact for institutional partnerships."
+   },
+   {
+    "name": "Peter Burns",
+    "designation": "Commercial Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.collegiate-ac.com/senior-team-at-collegiate-uk/",
+    "evidence_quote": "Peter Burns ... Commercial Director",
+    "why_chosen": "Other role. Peter Burns oversees operations and commercial strategy, including supporting new business growth and partnerships."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). As the Managing Director, Neil Burton is the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "British Heart Foundation",
+    "partner_country": "United Kingdom",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.collegiate-ac.com/bhf-partnership/",
+    "evidence_quote": "British Heart Foundation – Charity Partnership",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "MHFAE",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.collegiate-ac.com/",
+    "evidence_quote": "Our accommodation teams are here to support you fully and help you to settle into your new home. Our site teams are Mental Health First Aid trained by MHFAE and we have strong links with all universities in all our cities. There will always be somebody on hand to support you.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Collegiate UK",
+    "city": "Birmingham",
+    "country": "United Kingdom",
+    "role": "branch",
+    "source_url": "https://www.collegiate-ac.com/",
+    "evidence_quote": "Birmingham"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "Collegiate AC is a student accommodation provider, not a university. While they mention having partnerships with universities, they do not list specific names of these partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.4,
+  "crawl_s": 10.4,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 16.0
+ }
+}
