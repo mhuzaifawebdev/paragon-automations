@@ -1,0 +1,108 @@
+{
+ "row_id": "r155",
+ "scraped_at": "2026-12-17T18:49:36Z",
+ "contacts": {
+  "row_id": "r155",
+  "institution_name": "CELUM",
+  "institution_type": "unknown",
+  "official_website": "https://www.celum.com/en",
+  "country": {
+   "value": "Austria",
+   "source_url": "https://www.celum.com/en/contact-us/",
+   "evidence_quote": "Austria"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "partners@celum.com",
+  "generic_email_url": "https://www.celum.com/en/partner/",
+  "contact": {
+   "name": "Mia Rasmussen",
+   "designation": "Senior Product Owner, DAM",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.celum.com/en",
+   "evidence_quote": "Mia Rasmussen ... Senior Product Owner, DAM"
+  },
+  "alternates": [
+   {
+    "name": "Joris Gruber",
+    "designation": "IT Manager",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.celum.com/en",
+    "evidence_quote": "Joris Gruber ... IT Manager",
+    "why_chosen": "Other role. Joris Gruber is the IT Manager working with CELUM."
+   }
+  ],
+  "rung": "Other role. Mia Rasmussen is a Senior Product Owner for DAM at CELUM.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "team neusta",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.celum.com/en/partner/team-neusta/",
+    "evidence_quote": "team neusta",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "CELUM GmbH",
+    "city": "Linz",
+    "country": "Austria",
+    "role": "main",
+    "source_url": "https://www.celum.com/en/contact-us/",
+    "evidence_quote": "CELUM GmbH"
+   },
+   {
+    "campus_name": "CELUM Vienna",
+    "city": "Vienna",
+    "country": "Austria",
+    "role": "branch",
+    "source_url": "https://www.celum.com/en/contact-us/",
+    "evidence_quote": "CELUM Vienna"
+   },
+   {
+    "campus_name": "CELUM Deutschland GmbH",
+    "city": "München",
+    "country": "Germany",
+    "role": "international",
+    "source_url": "https://www.celum.com/en/contact-us/",
+    "evidence_quote": "CELUM Deutschland GmbH"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The institution is a corporate software company rather than an educational university or school, so no academic exchange or Erasmus mobility partners are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 19.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.2,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 1.2,
+  "total_seconds": 33.1
+ }
+}
