@@ -7180,7 +7180,7 @@
    "source": "GHL - PGT - Job Readiness (1213)",
    "file_id": "1zdLjyQknG8QOeoQM3IqBhGrLjLcg51Oz4KQ-PwWu3i4",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 213,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7188,16 +7188,29 @@
    "last_start": "2026-12-17T18:39:45Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 39,
+   "no_number": 190,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1Y0HeZ7BVTARTqUVT-pisVj96A1rbkoy9/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 149,
+   "finished": "2026-12-17T18:54:26Z",
+   "reason": "155 institutes, 119 with a contact"
   },
   {
    "batch": "ghl-pgt-career-competency-788",
    "source": "GHL - PGT - Career Competency (788)",
    "file_id": "1wBUKAcGlrN-8ZmxjIyPyAyFVDSenhavEdEtd_b37ZpE",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 788,
-   "note": "Read the sheet 'GHL - PGT - Career Competency ('."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-17T18:54:26Z",
+   "last_start": "2026-12-17T18:54:26Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-business-admin-training-1500-p1",
@@ -7820,7 +7833,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-17T18:39:45Z",
+ "updated": "2026-12-17T18:54:26Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
