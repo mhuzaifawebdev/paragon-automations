@@ -1,0 +1,74 @@
+{
+ "row_id": "r738",
+ "scraped_at": "2026-12-18T14:08:59Z",
+ "contacts": {
+  "row_id": "r738",
+  "institution_name": "Carpedia International",
+  "institution_type": "unknown",
+  "official_website": "https://carpedia.com/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@carpedia.com",
+  "generic_email_url": "https://carpedia.com/",
+  "contact": {
+   "name": "Peter Follows",
+   "designation": "CEO",
+   "designation_local": "",
+   "email": "pfollows@carpedia.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://carpedia.com/overview/leadership/",
+   "evidence_quote": "Peter Follows ... CEO",
+   "email_source_url": "https://carpedia.com/employee/peter-follows/"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Peter Follows is the CEO of Carpedia and is the primary contact for the institution. Own work email found on a page naming them.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Carpedia Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://carpedia.com/contact/",
+    "evidence_quote": "[Toronto, Ontario]"
+   },
+   {
+    "campus_name": "Carpedia New York",
+    "city": "New York",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://carpedia.com/contact/",
+    "evidence_quote": "[New York, New York]"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "Carpedia is a consulting firm, not an educational institution, and therefore does not have Erasmus+ partners or mobility programs. The evidence provided focuses on their operational consulting services.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.7,
+  "crawl_s": 13.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.3,
+  "mode": "gemini",
+  "email_search_s": 0.3,
+  "total_seconds": 15.5
+ }
+}
