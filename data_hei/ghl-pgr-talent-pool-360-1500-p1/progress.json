@@ -1,14 +1,14 @@
 {
  "batch": "ghl-pgr-talent-pool-360-1500-p1",
  "status": "running",
- "generated_at": "2026-12-18T16:39:11.774801+00:00",
- "chunk": 2,
+ "generated_at": "2026-12-18T16:40:28.793053+00:00",
+ "chunk": 3,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 214,
- "pending": 786,
- "elapsed_seconds": 151,
- "eta_seconds": 908,
+ "done": 225,
+ "pending": 775,
+ "elapsed_seconds": 191,
+ "eta_seconds": 851,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 1,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 5,
+ "ai_calls": 7,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,18 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 0,
+  "high": 1,
   "medium": 1,
-  "low": 26,
-  "none": 187
+  "low": 31,
+  "none": 192
  },
- "partners_found": 257,
- "campuses_found": 156,
+ "partners_found": 393,
+ "campuses_found": 178,
  "recent": [
-  "r229",
-  "r236",
-  "r246",
-  "r250",
   "r255",
   "r256",
   "r275",
@@ -61,10 +57,14 @@
   "r401",
   "r403",
   "r413",
+  "r425",
+  "r759",
+  "r854",
   "r890",
   "r894",
   "r898",
   "r942",
-  "r975"
+  "r975",
+  "r991"
  ]
 }
