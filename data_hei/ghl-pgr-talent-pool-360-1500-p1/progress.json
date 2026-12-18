@@ -1,14 +1,14 @@
 {
  "batch": "ghl-pgr-talent-pool-360-1500-p1",
- "status": "running",
- "generated_at": "2026-12-18T17:03:59.726158+00:00",
+ "status": "waiting",
+ "generated_at": "2026-12-18T17:04:35.167496+00:00",
  "chunk": 10,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 372,
- "pending": 628,
- "elapsed_seconds": 1279,
- "eta_seconds": 160,
+ "done": 378,
+ "pending": 622,
+ "elapsed_seconds": 1314,
+ "eta_seconds": 106,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -38,17 +38,17 @@
   }
  ],
  "confidence": {
-  "high": 10,
+  "high": 12,
   "medium": 33,
-  "low": 155,
-  "none": 174
+  "low": 157,
+  "none": 176
  },
- "partners_found": 1950,
- "campuses_found": 926,
+ "partners_found": 1984,
+ "campuses_found": 932,
  "recent": [
-  "r877",
-  "r878",
   "r879",
+  "r880",
+  "r881",
   "r890",
   "r894",
   "r897",
@@ -67,5 +67,8 @@
   "r975",
   "r991"
  ],
- "drive_link": "https://docs.google.com/spreadsheets/d/1zQjv6vUMm0FFedx-j7tLgKy6FZ9eF9UY/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
+ "drive_link": "https://docs.google.com/spreadsheets/d/1zQjv6vUMm0FFedx-j7tLgKy6FZ9eF9UY/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+ "waiting_kind": "daily",
+ "resume_at": "2026-12-19T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
