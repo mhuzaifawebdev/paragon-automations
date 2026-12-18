@@ -1,0 +1,103 @@
+{
+ "row_id": "r150",
+ "scraped_at": "2026-12-18T17:03:29Z",
+ "contacts": {
+  "row_id": "r150",
+  "institution_name": "D-Orbit",
+  "institution_type": "unknown",
+  "official_website": "https://dorbit.space/",
+  "country": {
+   "value": "Italy",
+   "source_url": "https://dorbit.space/contact/",
+   "evidence_quote": "Como, Italy"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@dorbit.space",
+  "generic_email_url": "https://dorbit.space/contact/",
+  "contact": {
+   "name": "Luca Rossettini",
+   "designation": "Founder & Chief Executive Officer",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://dorbit.space/about-us/",
+   "evidence_quote": "Luca Rossettini ... Founder & Chief Executive Officer"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). He is the Founder and CEO of D-Orbit and serves as the head of the organization.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Planetek group",
+    "partner_country": "Italy",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://dorbit.space/about-us/",
+    "evidence_quote": "In April 2025, we announced a strategic business combination with the Planetek group to integrate new capabilities in cloud-based space applications, AI-powered data processing in orbit, and near real-time data services.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "D-Orbit SPA",
+    "city": "Fino Mornasco",
+    "country": "Italy",
+    "role": "main",
+    "source_url": "https://dorbit.space/contact/",
+    "evidence_quote": "D-Orbit SPA (HQ)"
+   },
+   {
+    "campus_name": "D-ORBIT PORTUGAL",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "role": "branch",
+    "source_url": "https://dorbit.space/contact/",
+    "evidence_quote": "D-ORBIT PORTUGAL"
+   },
+   {
+    "campus_name": "D-ORBIT UK Ltd",
+    "city": "London",
+    "country": "United Kingdom",
+    "role": "branch",
+    "source_url": "https://dorbit.space/contact/",
+    "evidence_quote": "D-ORBIT UK Ltd"
+   },
+   {
+    "campus_name": "D-Orbit Space, Inc.",
+    "city": "Boulder",
+    "country": "USA",
+    "role": "branch",
+    "source_url": "https://dorbit.space/contact/",
+    "evidence_quote": "D-Orbit Space, Inc."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "D-Orbit is a space logistics enterprise rather than an educational institution, so no academic exchange or Erasmus partner list exists.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 7.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 18.3
+ }
+}
