@@ -1,0 +1,68 @@
+{
+ "row_id": "r124",
+ "scraped_at": "2026-12-18T16:04:32Z",
+ "contacts": {
+  "row_id": "r124",
+  "institution_name": "Price Industries",
+  "institution_type": "unknown",
+  "official_website": "https://priceindustries.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://priceindustries.com/",
+   "evidence_quote": "United States"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@priceindustries.com",
+  "generic_email_url": "https://priceindustries.com/contact-us/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Price Industries Limited",
+    "city": "Winnipeg",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://priceindustries.com/contact-us/",
+    "evidence_quote": "Price Industries Limited"
+   },
+   {
+    "campus_name": "Price Industries Inc.",
+    "city": "Suwanee",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://priceindustries.com/contact-us/",
+    "evidence_quote": "Price Industries Inc."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 8,
+  "coverage_note": "The institution is a manufacturing company rather than an educational establishment. No named personal contacts with a job title or partner lists are present in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.4,
+  "crawl_s": 22.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 379.8
+ }
+}
