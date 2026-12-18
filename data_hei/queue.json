@@ -7248,7 +7248,7 @@
    "source": "GHL - PGT - Business Admin Training (1500)",
    "file_id": "18NXqJTS6J593DgewhBlyHFocZ-uAzgAdwvKyBl-_uNk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 499,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7256,17 +7256,30 @@
    "last_start": "2026-12-18T14:48:43Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 60,
+   "no_number": 472,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1pMT92ifhjqFH608MIS7Ys5FYBY5rHBNW/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 301,
+   "finished": "2026-12-18T15:14:17Z",
+   "reason": "315 institutes, 227 with a contact"
   },
   {
    "batch": "ghl-pgt-business-admin-coaching-ment-p1",
    "source": "GHL - PGT - Business Admin Coaching-Mentoring (1500)",
    "file_id": "1aZLl30P1K548PvZ1Cul4q8E9JeezvZvoRh1U6drnezk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGT - Business Admin Coac'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-18T15:14:17Z",
+   "last_start": "2026-12-18T15:14:17Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-business-admin-coaching-ment-p2",
@@ -7859,7 +7872,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-18T14:48:43Z",
+ "updated": "2026-12-18T15:14:17Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
