@@ -1,0 +1,118 @@
+{
+ "row_id": "r765",
+ "scraped_at": "2026-12-18T14:12:00Z",
+ "contacts": {
+  "row_id": "r765",
+  "institution_name": "Darcy Construction Ltd",
+  "institution_type": "unknown",
+  "official_website": "https://darcyconstruction.co.uk/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://darcyconstruction.co.uk/",
+   "evidence_quote": "© 2026 Darcy Construction Limited · Registered in England and Wales · Company no. 03808940"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "enquiries@darcyconstruction.co.uk",
+  "generic_email_url": "https://darcyconstruction.co.uk/",
+  "contact": {
+   "name": "Rob Mew",
+   "designation": "Operations Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://darcyconstruction.co.uk/management-services/",
+   "evidence_quote": "[Rob Mew, Operations Director]Rob Mew ... Operations Director"
+  },
+  "alternates": [
+   {
+    "name": "Peter Oliver",
+    "designation": "Commercial & Finance Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://darcyconstruction.co.uk/management-services/",
+    "evidence_quote": "[Peter Oliver, Commercial & Finance Director]Peter Oliver ... Commercial & Finance Director",
+    "why_chosen": "Other role. Peter Oliver is the Commercial & Finance Director."
+   }
+  ],
+  "rung": "Other role. Rob Mew is the Operations Director overseeing project delivery.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Newlands Primary School",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://darcyconstruction.co.uk/management-services/",
+    "evidence_quote": "[Refurbished classroom at Newlands Primary School]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Farleigh School",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://darcyconstruction.co.uk/portfolio-item/farleigh-staff-room/",
+    "evidence_quote": "Farleigh School Staff & Vanity Rooms | Darcy Construction",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Darcy Construction Limited",
+    "city": "Romsey",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://darcyconstruction.co.uk/",
+    "evidence_quote": "Registered office: 13 Westlink, Belbins Business Park, Cupernham Lane, Romsey, Hampshire, SO51 7JFPrivacy · Cookies · Legal"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 9,
+  "coverage_note": "The institution is a construction company rather than a school or university, so no Erasmus partners or academic campuses are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.3,
+  "crawl_s": 16.7,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 16.1,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     275
+    ],
+    "returned": 7,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 41.3
+ }
+}
