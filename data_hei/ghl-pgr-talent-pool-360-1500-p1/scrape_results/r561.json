@@ -1,0 +1,88 @@
+{
+ "row_id": "r561",
+ "scraped_at": "2026-12-19T13:19:00Z",
+ "contacts": {
+  "row_id": "r561",
+  "institution_name": "Higher Ed Partners",
+  "institution_type": "unknown",
+  "official_website": "https://higheredpartners.co.uk/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://higheredpartners.co.uk/",
+   "evidence_quote": "Higher Ed Partners UK | Online Degrees with Leading UK Universities"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@higheredpartners.co.uk",
+  "generic_email_url": "https://higheredpartners.co.uk/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 1,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Quality Matters",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://higheredpartners.co.uk/",
+    "evidence_quote": "Higher Ed Partners (HEP) is a Member of Quality Matters (QM), the international leader for quality assurance in online and innovative digital teaching and learning environments.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Queensberry House",
+    "city": "Brighton",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://higheredpartners.co.uk/",
+    "evidence_quote": "Brighton, UK4th Floor, Queensberry House"
+   },
+   {
+    "campus_name": "1 St Pancras Square",
+    "city": "London",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://higheredpartners.co.uk/",
+    "evidence_quote": "London, UK1 St Pancras Square"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 1,
+  "coverage_note": "The evidence does not list any specific staff members or partner institutions. Higher Ed Partners is a service provider for universities rather than an educational institution itself.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 27.5,
+  "crawl_s": 3.8,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     27
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 60.5
+ }
+}
