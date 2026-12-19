@@ -7409,7 +7409,7 @@
    "source": "GHL - PGP - Turnkey Services (1500)",
    "file_id": "1YlpGcPKHNovNp3ue-GkLq4dKOA6I9RVv4axWq_TyQ9w",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7417,17 +7417,30 @@
    "last_start": "2026-12-19T14:53:37Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 64,
+   "no_number": 977,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1xEH6OrX1nMRv_ibAgOT-vnozioXJHIca/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 370,
+   "finished": "2026-12-19T15:22:53Z",
+   "reason": "383 institutes, 287 with a contact"
   },
   {
    "batch": "ghl-pgp-turnkey-services-1500-p2",
    "source": "GHL - PGP - Turnkey Services (1500)",
    "file_id": "1YlpGcPKHNovNp3ue-GkLq4dKOA6I9RVv4axWq_TyQ9w",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGP - Turnkey Services (1'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-19T15:22:53Z",
+   "last_start": "2026-12-19T15:22:53Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgi-vet-networks-244",
@@ -7950,7 +7963,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-19T14:53:37Z",
+ "updated": "2026-12-19T15:22:53Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
