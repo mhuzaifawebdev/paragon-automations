@@ -1,0 +1,116 @@
+{
+ "row_id": "r030",
+ "scraped_at": "2026-12-19T15:43:33Z",
+ "contacts": {
+  "row_id": "r030",
+  "institution_name": "Liceul Tehnologic C.A. Rosetti",
+  "institution_type": "school",
+  "official_website": "https://www.carosetti.ro/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "liccarosetti@yahoo.com",
+  "generic_email_url": "https://www.carosetti.ro/",
+  "contact": {
+   "name": "Mînea Carmen",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.carosetti.ro/management.html",
+   "evidence_quote": "Prof. Mînea Carmen ... Director"
+  },
+  "alternates": [
+   {
+    "name": "Anton Irina Anca",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.carosetti.ro/management.html",
+    "evidence_quote": "Prof. Anton Irina Anca ... Director adjunct",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the deputy director involved in the school's management team."
+   },
+   {
+    "name": "Munteanu Mihaela",
+    "designation": "Chief Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.carosetti.ro/management.html",
+    "evidence_quote": "Munteanu Mihaela ... Secretar șef",
+    "why_chosen": "Secretary / administration (last resort). She serves as the chief secretary handling administrative and contact operations."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). She is the director of the institution, overseeing management and international collaborations.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "INHOGA – Institut hotelnictví a gastronomie",
+    "partner_country": "Prague",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.carosetti.ro/erasmuska210.html",
+    "evidence_quote": "INHOGA – Institut hotelnictví a gastronomie, Prague",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ankara Turizm Mesleki ve Teknik Anadolu Lisesi",
+    "partner_country": "Turkey",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.carosetti.ro/erasmuska210.html",
+    "evidence_quote": "Ankara Turizm Mesleki ve Teknik Anadolu Lisesi",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Le Palais Art Hotel",
+    "partner_country": "Prague",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.carosetti.ro/erasmuska210.html",
+    "evidence_quote": "Observarea operațiunilor hoteliere premium: Învățarea la locul de muncă prin observare directă la Le Palais Art Hotel din Praga.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Liceul Tehnologic C.A. Rosetti",
+    "city": "Constanța",
+    "country": "România",
+    "role": "main",
+    "source_url": "https://www.carosetti.ro/",
+    "evidence_quote": "Liceul Tehnologic C.A. Rosetti – Constanța"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence details numerous Erasmus+ projects and a couple of project partners, but a complete comprehensive list of all institutional partner universities or networks is not provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.3,
+  "crawl_s": 13.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.5,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 27.5
+ }
+}
