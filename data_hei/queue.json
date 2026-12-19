@@ -7317,7 +7317,7 @@
    "source": "GHL - PGR - Talent Pool 360 (1500)",
    "file_id": "1Uq5ZjocKdtUSyxvwApDahJkmga3ovVbkuEp3HNWRlZI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Today's free AI allowance is used up.",
@@ -7325,17 +7325,30 @@
    "last_start": "2026-12-18T16:34:57Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 253,
+   "no_number": 886,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1zQjv6vUMm0FFedx-j7tLgKy6FZ9eF9UY/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 789,
+   "finished": "2026-12-19T13:45:52Z",
+   "reason": "811 institutes, 599 with a contact"
   },
   {
    "batch": "ghl-pgr-talent-pool-360-1500-p2",
    "source": "GHL - PGR - Talent Pool 360 (1500)",
    "file_id": "1Uq5ZjocKdtUSyxvwApDahJkmga3ovVbkuEp3HNWRlZI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 499,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGR - Talent Pool 360 (15'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-19T13:45:52Z",
+   "last_start": "2026-12-19T13:45:52Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgr-man-power-needs-1500-p1",
@@ -7898,7 +7911,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-19T11:18:37Z",
+ "updated": "2026-12-19T13:45:52Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
