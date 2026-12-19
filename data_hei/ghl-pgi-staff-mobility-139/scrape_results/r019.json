@@ -1,0 +1,76 @@
+{
+ "row_id": "r019",
+ "scraped_at": "2026-12-19T15:58:44Z",
+ "contacts": {
+  "row_id": "r019",
+  "institution_name": "Escuela Oficial de Idiomas de Fuenlabrada",
+  "institution_type": "school",
+  "official_website": "https://www.educa2.madrid.org/educamadrid/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 1,
+  "notes": "site found via: email domain. mode: gemini. 6 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Google",
+    "partner_country": "Spain",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.educa2.madrid.org/educamadrid/",
+    "evidence_quote": "Convenio con Google.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "British Council",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.educa2.madrid.org/educamadrid/",
+    "evidence_quote": "Este servicio ofrece la posibilidad de realizar búsquedas por tipo de enseñanza, zona geográfica, Dirección de Área Territorial, municipio, tipo de centro (público, concertado o privado), opciones lingüísticas (bilingüe español-inglés, convenio British Council...), comedor, transporte escolar, tipo de jornada escolar, centro adaptado y otras características.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 1,
+  "coverage_note": "The evidence only contains general portal information for EducaMadrid and does not provide specific contact persons, campuses, or partner lists for Escuela Oficial de Idiomas de Fuenlabrada. 6 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.4,
+  "crawl_s": 1.5,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     281,
+     408
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 14.4
+ }
+}
