@@ -1,0 +1,140 @@
+{
+ "row_id": "r646",
+ "scraped_at": "2026-12-19T14:29:25Z",
+ "contacts": {
+  "row_id": "r646",
+  "institution_name": "Klepierre Turkiye",
+  "institution_type": "unknown",
+  "official_website": "https://www.klepierre.com/",
+  "country": {
+   "value": "FRANCE",
+   "source_url": "https://www.klepierre.com/contactez-nous",
+   "evidence_quote": "FRANCE"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "alertefraude@klepierre.com",
+  "generic_email_url": "https://www.klepierre.com/",
+  "contact": {
+   "name": "Mehmet Kozlu",
+   "designation": "Contact person",
+   "designation_local": "",
+   "email": "mehmet.kozlu@klepierre.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.klepierre.com/notre-offre/votre-marque-au-coeur-de-nos-centres",
+   "evidence_quote": "Contactez-nous <mehmet.kozlu@klepierre.com>"
+  },
+  "alternates": [
+   {
+    "name": "Mathilde Bernard",
+    "designation": "Contact person",
+    "designation_local": "",
+    "email": "mathilde.bernard@klepierre.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.klepierre.com/notre-offre/votre-marque-au-coeur-de-nos-centres",
+    "evidence_quote": "Contactez-nous < mathilde.bernard@klepierre.com>",
+    "why_chosen": "Other role. Mathilde Bernard is listed as a contact person with an email address on the company's website."
+   }
+  ],
+  "rung": "Other role. Mehmet Kozlu is listed as a contact person with an email address on the company's website.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Too Good To Go",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Klépierre lutte contre le gaspillage alimentaire avec Too Good To Go",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Val d'Europe",
+    "city": "Serris",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Val d'Europe, Serris, France"
+   },
+   {
+    "campus_name": "Plenilunio",
+    "city": "Madrid",
+    "country": "Espagne",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Plenilunio, Madrid, Espagne"
+   },
+   {
+    "campus_name": "Field's",
+    "city": "Copenhague",
+    "country": "Danemark",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Field's, Copenhague, Danemark"
+   },
+   {
+    "campus_name": "Porta di Roma",
+    "city": "Rome",
+    "country": "Italie",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Porta di Roma, Rome, Italie"
+   },
+   {
+    "campus_name": "Emporia",
+    "city": "Malmö",
+    "country": "Suède",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Emporia, Malmö, Suède"
+   },
+   {
+    "campus_name": "Maremagnum",
+    "city": "Barcelone",
+    "country": "Espagne",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Maremagnum, Barcelone, Espagne"
+   },
+   {
+    "campus_name": "Hoog Catharijne",
+    "city": "Utrecht",
+    "country": "Pays-Bas",
+    "role": "branch",
+    "source_url": "https://www.klepierre.com/",
+    "evidence_quote": "Hoog Catharijne, Utrecht, Pays-Bas"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence describes a corporate real estate and shopping center management company rather than an educational institution, so no academic partners or formal university contacts are present.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 12.1,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 0.0,
+  "total_seconds": 23.0
+ }
+}
