@@ -7386,7 +7386,7 @@
    "source": "GHL - PGR - Man Power Needs (1500)",
    "file_id": "1_BLokUJm_7jlmSbJRVg4j4IcZERSw8nnoYkAFKkug7c",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7394,17 +7394,30 @@
    "last_start": "2026-12-19T14:36:09Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 94,
+   "no_number": 459,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1Lrc94LRodliXky7fIkY9ZJGL2HgrRqZD/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 284,
+   "finished": "2026-12-19T14:53:37Z",
+   "reason": "294 institutes, 225 with a contact"
   },
   {
    "batch": "ghl-pgp-turnkey-services-1500-p1",
    "source": "GHL - PGP - Turnkey Services (1500)",
    "file_id": "1YlpGcPKHNovNp3ue-GkLq4dKOA6I9RVv4axWq_TyQ9w",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1000,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGP - Turnkey Services (1'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-19T14:53:37Z",
+   "last_start": "2026-12-19T14:53:37Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgp-turnkey-services-1500-p2",
@@ -7937,7 +7950,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-19T14:36:09Z",
+ "updated": "2026-12-19T14:53:37Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
