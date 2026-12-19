@@ -1,0 +1,75 @@
+{
+ "row_id": "r085",
+ "scraped_at": "2026-12-19T16:04:05Z",
+ "contacts": {
+  "row_id": "r085",
+  "institution_name": "Place au Jeu",
+  "institution_type": "school",
+  "official_website": "https://www.place-au-jeu.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "asso@place-au-jeu.fr",
+  "generic_email_url": "https://www.place-au-jeu.fr/",
+  "contact": {
+   "name": "Jean Anot",
+   "designation": "trainer",
+   "designation_local": "",
+   "email": "jean.anot@place-au-jeu.fr",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.place-au-jeu.fr/ateliers.html",
+   "evidence_quote": "Le formateur ... Jean Anot est comédien-chanteur. Il se forme d'abord en comédie musicale dans une structure d’éducation populaire (le CREA d'Aulnay) puis en chant et en direction de chœur. Il dirige un chœur pop-rock depuis 3 ans à Valence. Il découvre le théâtre Playback en 2022 et se forme depuis lors en France et à l'étranger. Il appartient à la troupe valentinoise de théâtre Playback Comme un lundi."
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). Jean Anot is listed as a trainer and contact person for the playback theatre workshops.",
+  "source": "web",
+  "confidence": 0.55,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Center for Playback Theatre",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.place-au-jeu.fr/stage-intro.html",
+    "evidence_quote": "La formation est ouverte à toustes. Elle est l'équivalent du \"Core Training\" dans le parcours d’apprentissage du Center for Playback Theatre.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Place au Jeu",
+    "city": "Valence",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.place-au-jeu.fr/",
+    "evidence_quote": "Elle est basée à Valence (Drôme) ☼."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions European funding and partnerships with European collectives, but specific partner names are not listed other than the Center for Playback Theatre network.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 6.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 9.5
+ }
+}
