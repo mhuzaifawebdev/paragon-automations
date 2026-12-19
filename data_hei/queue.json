@@ -7432,7 +7432,7 @@
    "source": "GHL - PGP - Turnkey Services (1500)",
    "file_id": "1YlpGcPKHNovNp3ue-GkLq4dKOA6I9RVv4axWq_TyQ9w",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7440,16 +7440,29 @@
    "last_start": "2026-12-19T15:22:53Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 51,
+   "no_number": 478,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1yQXS-lMHxpbw-j5qc_3OMOqKCe_-pj8g/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 286,
+   "finished": "2026-12-19T15:40:25Z",
+   "reason": "293 institutes, 207 with a contact"
   },
   {
    "batch": "ghl-pgi-vet-networks-244",
    "source": "GHL - PGI - VET Networks (244)",
    "file_id": "1fkj0-hhuMPi9oMxp5s35CjTGmjXoXVygGU9baAVOkh0",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 244,
-   "note": "Read the sheet 'GHL - PGI - VET Networks (244)'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-19T15:40:25Z",
+   "last_start": "2026-12-19T15:40:25Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgi-staff-mobility-139",
@@ -7963,7 +7976,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-19T15:22:53Z",
+ "updated": "2026-12-19T15:40:25Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
