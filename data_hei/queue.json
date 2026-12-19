@@ -7340,7 +7340,7 @@
    "source": "GHL - PGR - Talent Pool 360 (1500)",
    "file_id": "1Uq5ZjocKdtUSyxvwApDahJkmga3ovVbkuEp3HNWRlZI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 499,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7348,17 +7348,30 @@
    "last_start": "2026-12-19T13:45:52Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 89,
+   "no_number": 458,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1iunWpgmwiERYNQjX9W_1IGjeUsBqf1k_/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 399,
+   "finished": "2026-12-19T14:15:30Z",
+   "reason": "408 institutes, 289 with a contact"
   },
   {
    "batch": "ghl-pgr-man-power-needs-1500-p1",
    "source": "GHL - PGR - Man Power Needs (1500)",
    "file_id": "1_BLokUJm_7jlmSbJRVg4j4IcZERSw8nnoYkAFKkug7c",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGR - Man Power Needs (15'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-19T14:15:30Z",
+   "last_start": "2026-12-19T14:15:30Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgr-man-power-needs-1500-p2",
@@ -7911,7 +7924,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-19T13:45:52Z",
+ "updated": "2026-12-19T14:15:30Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8298,6 +8311,7 @@
   "1e3s2gdKjkKXv0y2zCSZB8CFWyhDXGHswMuh8Dc-892A",
   "1_dgQU1IirXZ8csOQO4kTP_mPAOTeshuGhwDcqDdwkiU",
   "13ZBAr6qxM52ulJ6hwXWYIKhSFISAGv0gyWKIvUJiGDU",
-  "1pej2JScvUqkDngbJCYOusz6616Xkr3YN7xWFoNlpjho"
+  "1pej2JScvUqkDngbJCYOusz6616Xkr3YN7xWFoNlpjho",
+  "1WjKdiUotHFph3DgLl-P1JgoPd22ik0UtK3P8QRiB5_8"
  ]
 }
