@@ -1,0 +1,77 @@
+{
+ "row_id": "r184",
+ "scraped_at": "2026-12-19T14:59:06Z",
+ "contacts": {
+  "row_id": "r184",
+  "institution_name": "Poka Inc.",
+  "institution_type": "unknown",
+  "official_website": "https://www.poka.io/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.poka.io/en/contact/",
+   "evidence_quote": "Quebec City, Quebec G1N 3X6, Canada"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "James Gardner",
+   "designation": "Director Of Global Pre-Sales",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.poka.io/en/resource/webinar/the-future-of-continuous-improvement/",
+   "evidence_quote": "James Gardner ... Director Of Global Pre-Sales"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). James Gardner is a manufacturing technology leader and speaker holding a director-level role at the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Quebec City Office",
+    "city": "Quebec City",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.poka.io/en/contact/",
+    "evidence_quote": "Quebec City Office"
+   },
+   {
+    "campus_name": "Montreal Office",
+    "city": "Montreal",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://www.poka.io/en/contact/",
+    "evidence_quote": "Montreal Office"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence describes a corporate software platform (Poka Inc.) rather than an educational institution, so no academic partners or mobility programs are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.7,
+  "crawl_s": 14.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 23.9
+ }
+}
