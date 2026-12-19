@@ -1,0 +1,80 @@
+{
+ "row_id": "r930",
+ "scraped_at": "2026-12-19T13:42:11Z",
+ "contacts": {
+  "row_id": "r930",
+  "institution_name": "Genium Selection",
+  "institution_type": "unknown",
+  "official_website": "https://www.genium.biz/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://www.genium.biz/contact-us",
+   "evidence_quote": "Company Registration Number: 4884706 (registered in England and Wales)"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@genium.biz",
+  "generic_email_url": "https://www.genium.biz/contact-us",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Jobcentre Plus",
+    "partner_country": "United Kingdom",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genium.biz/about-us/partnerships-and-charities",
+    "evidence_quote": "Genium were delighted to be consulted by the Department of Work & Pensions to advise and help professionals and executives referred by Jobcentre Plus.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "REC",
+    "partner_country": "United Kingdom",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genium.biz/about-us",
+    "evidence_quote": "As a member of REC, we adhere to the REC Code of Professional Practice which has been developed to ensure clients and candidates receive the highest principles of ethics, equity, integrity, professional conduct and fair practice.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Genium Selection Ltd",
+    "city": "Mark",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://www.genium.biz/contact-us",
+    "evidence_quote": "Genium Selection Ltd"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 6,
+  "coverage_note": "Genium Selection is a recruitment consultancy, not an educational institution, so it does not have Erasmus+ partnerships or academic mobility programs. The evidence provided lists professional partnerships with government departments and industry bodies.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 9.1,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "total_seconds": 20.0
+ }
+}
