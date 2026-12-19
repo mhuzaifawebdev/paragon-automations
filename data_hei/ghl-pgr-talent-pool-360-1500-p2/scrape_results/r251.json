@@ -1,0 +1,111 @@
+{
+ "row_id": "r251",
+ "scraped_at": "2026-12-19T14:02:32Z",
+ "contacts": {
+  "row_id": "r251",
+  "institution_name": "Jazz Aviation LP",
+  "institution_type": "unknown",
+  "official_website": "https://flyjazz.com/en/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://flyjazz.com/en/contacts/",
+   "evidence_quote": "Canada"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "media@flyjazz.ca",
+  "generic_email_url": "https://flyjazz.com/en/contacts/",
+  "contact": {
+   "name": "Doug Clarke",
+   "designation": "President",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://flyjazz.com/en/about/",
+   "evidence_quote": "Doug Clarke ... President"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the President of the company, he is the most senior executive contact.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Air Canada",
+    "partner_country": "Canada",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://flyjazz.com/en/about/",
+    "evidence_quote": "Jazz and Air Canada renew commercial agreement with extension to 2025.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Head Office and Operations Centre",
+    "city": "Enfield",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://flyjazz.com/en/contacts/",
+    "evidence_quote": "Head Office and Operations Centre"
+   },
+   {
+    "campus_name": "Vancouver",
+    "city": "Richmond",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://flyjazz.com/en/contacts/",
+    "evidence_quote": "Vancouver"
+   },
+   {
+    "campus_name": "Calgary",
+    "city": "Calgary",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://flyjazz.com/en/contacts/",
+    "evidence_quote": "Calgary"
+   },
+   {
+    "campus_name": "Toronto",
+    "city": "Mississauga",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://flyjazz.com/en/contacts/",
+    "evidence_quote": "Toronto"
+   },
+   {
+    "campus_name": "Montreal",
+    "city": "Montreal",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://flyjazz.com/en/contacts/",
+    "evidence_quote": "Montreal"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "Jazz Aviation LP is a commercial airline company, not an educational institution, and therefore does not have Erasmus+ partnerships or international mobility programs. No specific list of corporate partners is provided beyond their commercial agreement with Air Canada.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.2,
+  "crawl_s": 10.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "email_search_s": 1.3,
+  "total_seconds": 16.5
+ }
+}
