@@ -1,0 +1,96 @@
+{
+ "row_id": "r607",
+ "scraped_at": "2026-12-19T13:20:19Z",
+ "contacts": {
+  "row_id": "r607",
+  "institution_name": "Air Bank a.s.",
+  "institution_type": "unknown",
+  "official_website": "https://www.airbank.cz/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@airbank.cz",
+  "generic_email_url": "https://www.airbank.cz/kontakty/",
+  "contact": {
+   "name": "Michal Strcula",
+   "designation": "General Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.airbank.cz/o-air-bank/",
+   "evidence_quote": "Michal Strcula ... Generální ředitel"
+  },
+  "alternates": [
+   {
+    "name": "Karel Horák",
+    "designation": "Director of Client Care",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.airbank.cz/o-air-bank/",
+    "evidence_quote": "Karel Horák ... Ředitel Péče o klienty",
+    "why_chosen": "Other role. Karel Horák is the Director of Client Care at Air Bank a.s."
+   },
+   {
+    "name": "Pavel Pfauser",
+    "designation": "Financial Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.airbank.cz/o-air-bank/",
+    "evidence_quote": "Pavel Pfauser ... Finanční ředitel",
+    "why_chosen": "Other role. Pavel Pfauser is the Financial Director at Air Bank a.s."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Michal Strcula is the General Director of Air Bank a.s.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sídlo společnosti",
+    "city": "Praha",
+    "country": "Czechia",
+    "role": "main",
+    "source_url": "https://www.airbank.cz/kontakty/",
+    "evidence_quote": "Sídlo společnosti Praha"
+   },
+   {
+    "campus_name": "Kanceláře Brno",
+    "city": "Brno",
+    "country": "Czechia",
+    "role": "branch",
+    "source_url": "https://www.airbank.cz/kontakty/",
+    "evidence_quote": "Kanceláře Brno"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "Air Bank a.s. is a commercial bank, not an educational institution, therefore no Erasmus+ or academic mobility information is available. The evidence provides corporate management and contact details.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 26.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 39.1
+ }
+}
