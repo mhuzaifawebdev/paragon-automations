@@ -1,1 +1,70 @@
-{"batch": "ghl-pgp-turnkey-services-1500-p1", "status": "running", "generated_at": "2026-12-19T14:54:55.959016+00:00", "total_rows": 1000, "done": 0, "pending": 1000, "chunk": 1, "total_chunks": 40, "confidence": {"high": 0, "medium": 0, "low": 0, "none": 0}, "recent": []}
+{
+ "batch": "ghl-pgp-turnkey-services-1500-p1",
+ "status": "running",
+ "generated_at": "2026-12-19T14:55:44.887147+00:00",
+ "chunk": 2,
+ "total_chunks": 40,
+ "total_rows": 1000,
+ "done": 642,
+ "pending": 358,
+ "elapsed_seconds": 47,
+ "eta_seconds": 342,
+ "cost_usd_so_far": 0.0,
+ "paid_search_usd": 0.0,
+ "paid_search_limit_usd": 0.0,
+ "paid_search_limit_reached": true,
+ "paid_searches": 0,
+ "search_failures": 3,
+ "haiku_fallback_calls": 0,
+ "cost_usd_projected_total": 0.0,
+ "ai_calls": 9,
+ "reader_mode": "free",
+ "fast_limit_usd": 15.0,
+ "provider": "gemini",
+ "chunk_size": 25,
+ "fast_reader": "paid Gemini",
+ "fast_reader_id": "gemini",
+ "fast_usd_per_institute": 0.015,
+ "fast_readers": [
+  {
+   "id": "gemini",
+   "name": "paid Gemini",
+   "usd_per_institute": 0.015
+  },
+  {
+   "id": "haiku",
+   "name": "Claude Haiku",
+   "usd_per_institute": 0.05
+  }
+ ],
+ "confidence": {
+  "high": 0,
+  "medium": 4,
+  "low": 27,
+  "none": 611
+ },
+ "partners_found": 510,
+ "campuses_found": 168,
+ "recent": [
+  "r029",
+  "r030",
+  "r037",
+  "r039",
+  "r040",
+  "r042",
+  "r053",
+  "r056",
+  "r059",
+  "r277",
+  "r286",
+  "r323",
+  "r389",
+  "r401",
+  "r402",
+  "r449",
+  "r457",
+  "r475",
+  "r541",
+  "r647"
+ ]
+}
