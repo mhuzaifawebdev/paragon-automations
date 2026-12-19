@@ -1,1 +1,70 @@
-{"batch": "ghl-pgr-talent-pool-360-1500-p2", "status": "running", "generated_at": "2026-12-19T13:47:03.375151+00:00", "total_rows": 499, "done": 0, "pending": 499, "chunk": 1, "total_chunks": 20, "confidence": {"high": 0, "medium": 0, "low": 0, "none": 0}, "recent": []}
+{
+ "batch": "ghl-pgr-talent-pool-360-1500-p2",
+ "status": "running",
+ "generated_at": "2026-12-19T13:47:52.778911+00:00",
+ "chunk": 2,
+ "total_chunks": 20,
+ "total_rows": 499,
+ "done": 116,
+ "pending": 383,
+ "elapsed_seconds": 47,
+ "eta_seconds": 458,
+ "cost_usd_so_far": 0.0,
+ "paid_search_usd": 0.0,
+ "paid_search_limit_usd": 0.0,
+ "paid_search_limit_reached": true,
+ "paid_searches": 0,
+ "search_failures": 8,
+ "haiku_fallback_calls": 0,
+ "cost_usd_projected_total": 0.0,
+ "ai_calls": 13,
+ "reader_mode": "free",
+ "fast_limit_usd": 15.0,
+ "provider": "gemini",
+ "chunk_size": 25,
+ "fast_reader": "paid Gemini",
+ "fast_reader_id": "gemini",
+ "fast_usd_per_institute": 0.015,
+ "fast_readers": [
+  {
+   "id": "gemini",
+   "name": "paid Gemini",
+   "usd_per_institute": 0.015
+  },
+  {
+   "id": "haiku",
+   "name": "Claude Haiku",
+   "usd_per_institute": 0.05
+  }
+ ],
+ "confidence": {
+  "high": 1,
+  "medium": 12,
+  "low": 29,
+  "none": 74
+ },
+ "partners_found": 671,
+ "campuses_found": 87,
+ "recent": [
+  "r030",
+  "r033",
+  "r035",
+  "r038",
+  "r043",
+  "r048",
+  "r055",
+  "r131",
+  "r286",
+  "r288",
+  "r296",
+  "r297",
+  "r299",
+  "r306",
+  "r310",
+  "r321",
+  "r323",
+  "r332",
+  "r352",
+  "r367"
+ ]
+}
