@@ -1,0 +1,90 @@
+{
+ "row_id": "r343",
+ "scraped_at": "2026-12-17T14:50:27Z",
+ "contacts": {
+  "row_id": "r343",
+  "institution_name": "Potens_UK",
+  "institution_type": "unknown",
+  "official_website": "https://potens-uk.com/",
+  "country": {
+   "value": "UK",
+   "source_url": "https://potens-uk.com/",
+   "evidence_quote": "{\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[-2.6889056,53.777878800000003]},\"properties\":{\"title\":\"185 Watling Street\",\"url\":\"https:\\/\\/potens-uk.com\\/location\\/185-watling-street\\/\",\"address\":\"185 Watling Street Road, Fulwood, Preston, UK\",\"phone\":\"07866 841102\",\"website\":\"\"}},{\"type\":\"Feature\",\"geometry\":{\"type\":\"Point\",\"coordinates\":[-3.0403359000000001,53.390348499999988]},\"properties\":{\"title\":\"60 Park Road South\",\"url\":\"https:\\/\\/pote"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@potens-uk.com",
+  "generic_email_url": "https://potens-uk.com/",
+  "contact": {
+   "name": "Glenn Barnett",
+   "designation": "Operations Director - Wales",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://potens-uk.com/about/meet-the-team/",
+   "evidence_quote": "Glenn Barnett ... Operations Director - Wales"
+  },
+  "alternates": [
+   {
+    "name": "John Farragher",
+    "designation": "Executive Chairman",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://potens-uk.com/about/meet-the-team/",
+    "evidence_quote": "John Farragher ... Executive Chairman",
+    "why_chosen": "Principal / director (no Erasmus contact found). John Farragher is the founder, owner and Chairman of Potens."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. Glenn Barnett appears in the evidence as the Operations Director - Wales and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "Reused from batch ghl-pgr-talent-pool-360-1500-p1 (scraped 2026-12-17). Reused from batch ghl-pgt-career-competency-788 (scraped 2026-12-17). Reused from batch ghl-pgt-main-page-1500-p2 (scraped 2026-12-17). site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Barclays Bank",
+    "partner_country": "UK",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://potens-uk.com/barclays-bank-becomes-valued-partner-of-potens/",
+    "evidence_quote": "Barclays Bank becomes valued partner of Potens",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Head Office",
+    "city": "Birkenhead",
+    "country": "UK",
+    "role": "main",
+    "source_url": "https://potens-uk.com/",
+    "evidence_quote": "Registered Office: 68 Grange Road West, Birkenhead, Merseyside, CH41 4DB"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists various residential and care service locations across the UK and mentions Barclays Bank as a financial partner, but does not provide an explicit list of academic or international mobility partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "total_seconds": 0,
+  "cost_usd_estimate": 0,
+  "ai_calls": 0,
+  "mode": "reused"
+ },
+ "reused_from": {
+  "batch": "ghl-pgr-talent-pool-360-1500-p1",
+  "row_id": "r837"
+ }
+}
