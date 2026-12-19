@@ -1,0 +1,64 @@
+{
+ "row_id": "r455",
+ "scraped_at": "2026-12-19T14:51:10Z",
+ "contacts": {
+  "row_id": "r455",
+  "institution_name": "Tesco Bank",
+  "institution_type": "unknown",
+  "official_website": "https://www.tescobank.com/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "phishing@tescobank.com",
+  "generic_email_url": "https://www.tescobank.com/help/contact-us/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Tesco Bank Credit Card Operations",
+    "city": "Newcastle Upon Tyne",
+    "country": "united kingdom",
+    "role": "main",
+    "source_url": "https://www.tescobank.com/help/contact-us/",
+    "evidence_quote": "Newcastle Upon Tyne"
+   },
+   {
+    "campus_name": "Tesco Bank, Loans Decision Review Team",
+    "city": "Glasgow",
+    "country": "united kingdom",
+    "role": "branch",
+    "source_url": "https://www.tescobank.com/help/contact-us/",
+    "evidence_quote": "Send your appeal to: Tesco Bank, Loans Decision Review Team, 1-4 Clyde Place Lane, Glasgow, G5 8DP."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 8,
+  "coverage_note": "The provided text is from a banking and financial services website and contains no information about Erasmus+ mobility, partner educational institutions, or specific executive staff members.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.9,
+  "crawl_s": 10.4,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 26.8
+ }
+}
