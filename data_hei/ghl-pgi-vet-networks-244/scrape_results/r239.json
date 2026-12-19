@@ -1,0 +1,125 @@
+{
+ "row_id": "r239",
+ "scraped_at": "2026-12-19T15:55:41Z",
+ "contacts": {
+  "row_id": "r239",
+  "institution_name": "Prazska konzervator, Praha 1, Na Rejdisti 1",
+  "institution_type": "college",
+  "official_website": "https://prazskakonzervator.cz/",
+  "country": {
+   "value": "Praha 1",
+   "source_url": "https://prazskakonzervator.cz/",
+   "evidence_quote": "Na Rejdišti 1, 110 00 Praha 1"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "nemcova.miri@gmail.com",
+  "generic_email_url": "https://prazskakonzervator.cz/kontakty/",
+  "contact": {
+   "name": "Markéta Lajnerová",
+   "designation": "Project Coordinator (Erasmus+)",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://prazskakonzervator.cz/aktivita-skoly/erasmus/",
+   "evidence_quote": "Koordinátorka projektu: Markéta Lajnerová"
+  },
+  "alternates": [
+   {
+    "name": "doc. MgA. Ivo Kahánek, Ph.D.",
+    "designation": "Director",
+    "designation_local": "",
+    "email": "ivo.kahanek@prgcons.cz",
+    "office_email": "",
+    "phone": "222 327 206",
+    "source_url": "https://prazskakonzervator.cz/kontakty/",
+    "evidence_quote": "doc. MgA. Ivo Kahánek, Ph.D. ... ředitel",
+    "why_chosen": "Principal / director (no Erasmus contact found). doc. MgA. Ivo Kahánek, Ph.D. is the director of the institution."
+   }
+  ],
+  "rung": "Mobility coordinator. Markéta Lajnerová is explicitly listed as the Erasmus+ project coordinator.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "New York University Steinhardt",
+    "partner_country": "United States",
+    "partner_type": "university",
+    "mobility_type": "study",
+    "source_url": "https://prazskakonzervator.cz/kontakty/",
+    "evidence_quote": "Bývá členkou porot houslových soutěží a každoročně vede houslové kurzy doma i v zahraničí. Pedagogicky též spolupracuje s New York University Steinhardt, která umožňuje svým studentům po dobu jednoho semestru studovat v Praze.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Kolumbijský orchestr mladých",
+    "partner_country": "Colombia",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://prazskakonzervator.cz/akce/koncert-barokniho-orchestru-pk-ve-spolupraci-s-kolumbijskym-orchestrem-mladych-a-zus-pardubice/",
+    "evidence_quote": "Koncert Barokního orchestru PK ve spolupráci s Kolumbijským orchestrem mladých a ZUŠ Pardubice – Pražská konzervatoř",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ZUŠ Pardubice",
+    "partner_country": "Czech Republic",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://prazskakonzervator.cz/akce/koncert-barokniho-orchestru-pk-ve-spolupraci-s-kolumbijskym-orchestrem-mladych-a-zus-pardubice/",
+    "evidence_quote": "Koncert Barokního orchestru PK ve spolupráci s Kolumbijským orchestrem mladých a ZUŠ Pardubice – Pražská konzervatoř",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hlavní budova",
+    "city": "Praha 1",
+    "country": "Czech Republic",
+    "role": "main",
+    "source_url": "https://prazskakonzervator.cz/",
+    "evidence_quote": "HLAVNÍ BUDOVA"
+   },
+   {
+    "campus_name": "Pálffyovský palác",
+    "city": "Praha 1",
+    "country": "Czech Republic",
+    "role": "branch",
+    "source_url": "https://prazskakonzervator.cz/",
+    "evidence_quote": "Valdštejnská 14, 118 00 Praha 1"
+   },
+   {
+    "campus_name": "Divadlo Na Rejdišti",
+    "city": "Praha 1",
+    "country": "Czech Republic",
+    "role": "branch",
+    "source_url": "https://prazskakonzervator.cz/divadlo-kontakty/",
+    "evidence_quote": "Divadlo Na Rejdišti"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 7,
+  "coverage_note": "The website provides general contact details and staff listings, but lacks a dedicated partner university overview page.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.5,
+  "crawl_s": 14.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 24.5
+ }
+}
