@@ -1,0 +1,81 @@
+{
+ "row_id": "r501",
+ "scraped_at": "2026-12-19T15:07:56Z",
+ "contacts": {
+  "row_id": "r501",
+  "institution_name": "Morguard",
+  "institution_type": "unknown",
+  "official_website": "https://www.morguard.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://www.morguard.com/contact/",
+   "evidence_quote": "United States"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@morguard.com",
+  "generic_email_url": "https://www.morguard.com/contact/",
+  "contact": {
+   "name": "Tom Johnston",
+   "designation": "Office and Industrial – Western Region",
+   "designation_local": "",
+   "email": "tjohnston@morguard.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.morguard.com/services/real-estate/property-management-and-leasing/",
+   "evidence_quote": "Tom Johnston ... Office and Industrial – Western Region"
+  },
+  "alternates": [
+   {
+    "name": "Todd Febbo",
+    "designation": "Office and Industrial – Central Canada",
+    "designation_local": "",
+    "email": "tfebbo@morguard.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.morguard.com/services/real-estate/property-management-and-leasing/",
+    "evidence_quote": "Todd Febbo ... Office and Industrial – Central Canada",
+    "why_chosen": "Other role. Todd Febbo is a named staff member with a stated role and direct email address."
+   }
+  ],
+  "rung": "Other role. Tom Johnston is a named staff member with a stated role and direct email address.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Head Office",
+    "city": "Mississauga",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.morguard.com/contact/",
+    "evidence_quote": "55 City Centre Drive"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 9,
+  "coverage_note": "The institution is a real estate corporation rather than an educational establishment, so no academic partner or Erasmus mobility details exist in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.2,
+  "crawl_s": 12.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 21.3
+ }
+}
