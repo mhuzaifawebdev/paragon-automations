@@ -1,0 +1,102 @@
+{
+ "row_id": "r470",
+ "scraped_at": "2026-12-20T15:01:14Z",
+ "contacts": {
+  "row_id": "r470",
+  "institution_name": "Maria Elementarskola",
+  "institution_type": "school",
+  "official_website": "https://www.mariaelementarskola.se/",
+  "country": {
+   "value": "Sverige",
+   "source_url": "https://www.mariaelementarskola.se/",
+   "evidence_quote": "Maria Elementarskola | undervisning | Kvarngatan 18, 118 47 Stockholm, Sverige"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "expeditionen@mariaelementarskola.se",
+  "generic_email_url": "https://www.mariaelementarskola.se/",
+  "contact": {
+   "name": "Johan Engström Albertsson",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.mariaelementarskola.se/",
+   "evidence_quote": "Johan Engström Albertsson ... Rektor​​​"
+  },
+  "alternates": [
+   {
+    "name": "Malin Rosén",
+    "designation": "School Administrator",
+    "designation_local": "",
+    "email": "expeditionen@mariaelementarskola.se",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.mariaelementarskola.se/kontaktaoss",
+    "evidence_quote": "EXPEDITIONEN & SKOLADMINISTRATÖRER ... Malin Rosén",
+    "why_chosen": "Secretary / administration (last resort). Malin Rosén is listed as a school administrator handling general inquiries."
+   },
+   {
+    "name": "Alma Winkler",
+    "designation": "School Administrator",
+    "designation_local": "",
+    "email": "expeditionen@mariaelementarskola.se",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.mariaelementarskola.se/kontaktaoss",
+    "evidence_quote": "EXPEDITIONEN & SKOLADMINISTRATÖRER ... Alma Winkler",
+    "why_chosen": "Secretary / administration (last resort). Alma Winkler is listed as a school administrator handling general inquiries."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Johan Engström Albertsson is the principal of Maria Elementarskola.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "partnerskola i Polen",
+    "partner_country": "Polen",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.mariaelementarskola.se/",
+    "evidence_quote": "För att ge våra elever erfarenheter för livet och främja deras bildning satsar vi på internationella samarbeten och utbytesresor. 2025 beviljades vi medel från EU och en första Erasmus-resa genomförs under hösten med hela åk 9 till vår partnerskola i Polen. Skolan deltar aktivt i programmet Erasmus+ och planerar fler utbyten och internationella kontakter som berikar undervisningen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Maria Elementarskola",
+    "city": "Stockholm",
+    "country": "Sverige",
+    "role": "main",
+    "source_url": "https://www.mariaelementarskola.se/",
+    "evidence_quote": "Maria Elementarskola | undervisning | Kvarngatan 18, 118 47 Stockholm, Sverige"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions a partner school in Poland for Erasmus mobility, but does not provide its specific name or a complete partner list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.3,
+  "crawl_s": 9.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 20.1
+ }
+}
