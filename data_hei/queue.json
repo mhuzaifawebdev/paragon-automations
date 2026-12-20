@@ -7565,24 +7565,37 @@
    "source": "GHL - PG Real Estate (22)",
    "file_id": "1LVD_9FAgLQ05T8Sjk4QvvmBAifC4e3uym5L3sBUrs6U",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 22,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-20T15:38:51Z",
    "last_start": "2026-12-20T15:38:51Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 1,
+   "no_number": 21,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1FxT7xWg9hzYc9E8wZ0rTuC8cHYyGIg6J/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 16,
+   "finished": "2026-12-20T15:41:25Z",
+   "reason": "16 institutes, 11 with a contact"
   },
   {
    "batch": "ghl-pg-ai-solutions-turnkey-services-p1",
    "source": "GHL - PG AI Solutions - Turnkey Services (1500)",
    "file_id": "1SAHwELx8qJUIrCkN-cX8XhvJOFJhMoLfQDiFXace5Zk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PG AI Solutions - Turnkey'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-20T15:41:25Z",
+   "last_start": "2026-12-20T15:41:25Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pg-ai-solutions-turnkey-services-p2",
@@ -8041,7 +8054,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-20T15:38:51Z",
+ "updated": "2026-12-20T15:41:25Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
