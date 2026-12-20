@@ -1,0 +1,118 @@
+{
+ "row_id": "r221",
+ "scraped_at": "2026-12-20T14:20:18Z",
+ "contacts": {
+  "row_id": "r221",
+  "institution_name": "Zakladna skola A. Sladkovica",
+  "institution_type": "school",
+  "official_website": "https://zssliac.edupage.org/",
+  "country": {
+   "value": "Slovakia",
+   "source_url": "https://zssliac.edupage.org/",
+   "evidence_quote": "Slovakia"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "zssliac@zssliac.sk",
+  "generic_email_url": "https://zssliac.edupage.org/",
+  "contact": {
+   "name": "Mgr. Alžbeta Krúpová",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "0904 484 583",
+   "source_url": "https://zssliac.edupage.org/contact/",
+   "evidence_quote": "RIADITEĽKA ŠKOLY: ... Mgr. Alžbeta Krúpová 0904 484 583"
+  },
+  "alternates": [
+   {
+    "name": "Mgr. Danica Pajtášová",
+    "designation": "Teacher",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://zssliac.edupage.org/teachers/",
+    "evidence_quote": "[Mgr. Danica Pajtášová] ... Mgr. Danica PajtášováUčiteľka",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is a teacher who has actively participated in Erasmus+ mobility projects."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). She is the principal of the school and the primary contact for institutional matters.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "SAAIC",
+    "partner_country": "Slovakia",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://zssliac.edupage.org/",
+    "evidence_quote": "[Odkaz: http://www.saaic.sk/_main.php?prog=SAAIC&str=saaic_o_nas.html]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "eTwinning",
+    "partner_country": "Slovakia",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://zssliac.edupage.org/",
+    "evidence_quote": "[Odkaz: https://www.etwinning.sk/]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erasmus+",
+    "partner_country": "Slovakia",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://zssliac.edupage.org/",
+    "evidence_quote": "[Odkaz: http://www.erasmusplus.sk/index.php?sw=62]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Živica",
+    "partner_country": "Slovakia",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://zssliac.edupage.org/",
+    "evidence_quote": "[Odkaz: https://www.zivica.sk/?gclid=EAIaIQobChMIpYG4povd3AIVFKmaCh2HywQeEAAYASAAEgLfY_D_BwE]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Základná škola A. Sládkoviča Sliač",
+    "city": "Sliač",
+    "country": "Slovakia",
+    "role": "main",
+    "source_url": "https://zssliac.edupage.org/contact/",
+    "evidence_quote": "Meno školy: Základná škola A. Sládkoviča Sliač"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides information about Erasmus+ projects and activities but does not contain a formal list of partner schools or institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.0,
+  "crawl_s": 12.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 21.0
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "row_id": "r223",
+ "scraped_at": "2026-12-20T14:20:18Z",
+ "contacts": {
+  "row_id": "r223",
+  "institution_name": "Hvide Sande Skole",
+  "institution_type": "school",
+  "official_website": "https://hvidesandeskole.aula.dk",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Klaus Degn",
+   "designation": "Vice Principal",
+   "designation_local": "",
+   "email": "klaus.degn@rksk.dk",
+   "office_email": "",
+   "phone": "9974 2662",
+   "source_url": "https://hvidesandeskole.aula.dk/kontakt/skolens-kontor",
+   "evidence_quote": "Skoleleder Viceskoleleder Sekretær ... Tom Arnt Thorup Klaus Degn Else Kolle"
+  },
+  "alternates": [
+   {
+    "name": "Else Kolle",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "else.kolle@rksk.dk",
+    "office_email": "",
+    "phone": "9974 2662",
+    "source_url": "https://hvidesandeskole.aula.dk/kontakt/skolens-kontor",
+    "evidence_quote": "Skoleleder Viceskoleleder Sekretær ... Tom Arnt Thorup Klaus Degn Else Kolle",
+    "why_chosen": "Secretary / administration (last resort). She is the school secretary and a primary contact point for the school office."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the vice principal of the school and part of the administrative leadership team.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Partnerskole i Blankenburg",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://hvidesandeskole.aula.dk/hvide-sande",
+    "evidence_quote": "Hvide Sande Skole samarbejder med en partnerskole i Blankenburg i Tyskland.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hvide Sande Skole / afd. Fjordskolen",
+    "city": "Hvide Sande",
+    "country": "Denmark",
+    "role": "main",
+    "source_url": "https://hvidesandeskole.aula.dk",
+    "evidence_quote": "På Hvide Sande Skole / afd. Fjordskolen er det muligt at bestille skolemælk til jeres børn."
+   },
+   {
+    "campus_name": "Afd. Skolevej",
+    "city": "Hvide Sande",
+    "country": "Denmark",
+    "role": "branch",
+    "source_url": "https://hvidesandeskole.aula.dk/kontakt/skolens-kontor",
+    "evidence_quote": "Afd. Skolevej"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 8,
+  "coverage_note": "The evidence confirms a specific Erasmus+ partnership with a school in Blankenburg, Germany, but does not provide a comprehensive list of all international partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.9,
+  "crawl_s": 9.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 19.6
+ }
+}
