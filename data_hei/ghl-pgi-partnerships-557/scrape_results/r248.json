@@ -1,0 +1,97 @@
+{
+ "row_id": "r248",
+ "scraped_at": "2026-12-20T14:28:22Z",
+ "contacts": {
+  "row_id": "r248",
+  "institution_name": "Lemvig Kommune, Skole og Dagtilbudsafdelingen",
+  "institution_type": "unknown",
+  "official_website": "https://lemvig.dk/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "lemvig@lemvig.dk",
+  "generic_email_url": "https://lemvig.dk/om-kommunen/kontakt-og-aabningstider",
+  "contact": {
+   "name": "Kim Sandahl",
+   "designation": "Business contact",
+   "designation_local": "",
+   "email": "kim.sandahl@lemvig.dk",
+   "office_email": "",
+   "phone": "96 63 11 33",
+   "source_url": "https://lemvig.dk/selvbetjening-og-service/erhverv/erhvervskontakten",
+   "evidence_quote": "Erhvervskontakten ... Kim Sandahl"
+  },
+  "alternates": [
+   {
+    "name": "Lene Bast Larsen",
+    "designation": "Business contact",
+    "designation_local": "",
+    "email": "lene.bast@lemvig.dk",
+    "office_email": "",
+    "phone": "96 63 11 18",
+    "source_url": "https://lemvig.dk/selvbetjening-og-service/erhverv/erhvervskontakten",
+    "evidence_quote": "Erhvervskontakten ... Lene Bast Larsen",
+    "why_chosen": "Other role. Lene Bast Larsen works as a business contact person for Lemvig Kommune."
+   }
+  ],
+  "rung": "Other role. Kim Sandahl works as a business contact person for Lemvig Kommune.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Holstebro Kommune",
+    "partner_country": "Denmark",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lemvig.dk/om-kommunen/kontakt-og-aabningstider/tandplejen",
+    "evidence_quote": "Tandplejen Nordvestjylland er et tværkommunalt samarbejde mellem Holstebro, Struer og Lemvig Kommuner omkring tandpleje til børn og unge",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Struer Kommune",
+    "partner_country": "Denmark",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lemvig.dk/om-kommunen/kontakt-og-aabningstider/tandplejen",
+    "evidence_quote": "Tandplejen Nordvestjylland er et tværkommunalt samarbejde mellem Holstebro, Struer og Lemvig Kommuner omkring tandpleje til børn og unge",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Rådhuset",
+    "city": "Lemvig",
+    "country": "Denmark",
+    "role": "main",
+    "source_url": "https://lemvig.dk/",
+    "evidence_quote": "Rådhusgade 2"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution is a municipality (Kommune) rather than a school or university, and no specific Erasmus+ or international mobility office is listed. Partner information is limited to a local inter-municipal cooperation on dental care.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.8,
+  "crawl_s": 12.1,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 37.1,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 0.0,
+  "total_seconds": 72.1
+ }
+}
