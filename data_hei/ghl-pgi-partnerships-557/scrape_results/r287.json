@@ -1,0 +1,112 @@
+{
+ "row_id": "r287",
+ "scraped_at": "2026-12-20T14:33:55Z",
+ "contacts": {
+  "row_id": "r287",
+  "institution_name": "Gymnázium Jakuba Škody, Přerov, Komenského 29",
+  "institution_type": "school",
+  "official_website": "https://www.gjs.cz/",
+  "country": {
+   "value": "Česká republika",
+   "source_url": "https://www.gjs.cz/projekty-erasmus-plus",
+   "evidence_quote": "Gymnázium Jakuba Škody, Přerov, Česká republika:"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "raska@gjs.cz",
+  "generic_email_url": "https://www.gjs.cz/kontakt/raska-jan",
+  "contact": {
+   "name": "Mgr. Jan Raška",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "raska@gjs.cz",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.gjs.cz/o-skole-kontakty",
+   "evidence_quote": "Mgr. Jan Raška - ředitel školy",
+   "email_source_url": "https://www.gjs.cz/kontakt/raska-jan"
+  },
+  "alternates": [
+   {
+    "name": "Mgr. Lenka Ticháčková",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.gjs.cz/o-skole-kontakty",
+    "evidence_quote": "Mgr. Lenka Ticháčková - zástupkyně ředitele školy",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is a deputy principal and is listed as a contact."
+   },
+   {
+    "name": "Mgr. Michaela Staňková",
+    "designation": "Project Coordinator",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.gjs.cz/projekty-erasmus-plus",
+    "evidence_quote": "Mgr. Michaela Staňková ... koordinátorka projektu",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is explicitly named as the coordinator of the Erasmus+ project."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the principal of the school and is listed as a contact. Own work email found on a page naming them.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Gimnazija Poljane",
+    "partner_country": "Slovinsko",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.gjs.cz/projekty-erasmus-plus",
+    "evidence_quote": "Gimnazija Poljane, Ljubljana, Slovinsko:",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "I.E.S. Martín Rivero",
+    "partner_country": "Španělsko",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.gjs.cz/projekty-erasmus-plus",
+    "evidence_quote": "I.E.S. Martín Rivero, Ronda, Španělsko:",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnázium Jakuba Škody",
+    "city": "Přerov",
+    "country": "Česká republika",
+    "role": "main",
+    "source_url": "https://www.gjs.cz/",
+    "evidence_quote": "Gymnázium Jakuba Škody Komenského 29, Přerov 750 11"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution lists several Erasmus+ project partners in the text, but does not provide a comprehensive list of all institutional agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.6,
+  "crawl_s": 13.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.0,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 18.3
+ }
+}
