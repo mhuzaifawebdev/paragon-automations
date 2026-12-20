@@ -7610,7 +7610,7 @@
    "source": "GHL - PG AI Solutions - Turnkey Services (1500)",
    "file_id": "1SAHwELx8qJUIrCkN-cX8XhvJOFJhMoLfQDiFXace5Zk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7618,17 +7618,30 @@
    "last_start": "2026-12-20T16:07:43Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 76,
+   "no_number": 467,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1Ax7CXxV3UuMwei5nKKI4qQU_m8ETZ56S/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 310,
+   "finished": "2026-12-20T16:25:56Z",
+   "reason": "319 institutes, 236 with a contact"
   },
   {
    "batch": "ghl-ets-business-english-1500-p1",
    "source": "GHL - ETS - Business English (1500)",
    "file_id": "1s0uX0plETtqxDkq7G6IVt9uCqlfDVxzCC5VWQAsrm88",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - ETS - Business English (1'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-20T16:25:56Z",
+   "last_start": "2026-12-20T16:25:56Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-ets-business-english-1500-p2",
@@ -8067,7 +8080,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-20T16:07:43Z",
+ "updated": "2026-12-20T16:25:56Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
