@@ -1,0 +1,92 @@
+{
+ "row_id": "r118",
+ "scraped_at": "2026-12-20T13:54:31Z",
+ "contacts": {
+  "row_id": "r118",
+  "institution_name": "Stichting NVC-Journey",
+  "institution_type": "unknown",
+  "official_website": "https://www.nvc.nl/",
+  "country": {
+   "value": "The Netherlands",
+   "source_url": "https://www.en.nvc.nl/contact/",
+   "evidence_quote": "The Netherlands"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@nvc.nl",
+  "generic_email_url": "https://www.nvc.nl/",
+  "contact": {
+   "name": "Oscar Faber",
+   "designation": "Manager Education and Training",
+   "designation_local": "",
+   "email": "o.faber@nvc.nl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.nvc.nl/de-medewerkers-van-het-verenigingsbureau/",
+   "evidence_quote": "Oscar Faber ... Manager Opleidingen en Trainingen"
+  },
+  "alternates": [
+   {
+    "name": "Matthijs Jansen",
+    "designation": "Directeur",
+    "designation_local": "",
+    "email": "m.jansen@nvc.nl",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.nvc.nl/de-medewerkers-van-het-verenigingsbureau/",
+    "evidence_quote": "Matthijs Jansen ... Directeur",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the Managing Director of the NVC Packaging Centre."
+   },
+   {
+    "name": "Irma Walstra",
+    "designation": "Planner Opleidingen en Projectassistent",
+    "designation_local": "",
+    "email": "i.walstra@nvc.nl",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.nvc.nl/de-medewerkers-van-het-verenigingsbureau/",
+    "evidence_quote": "Irma Walstra ... Planner Opleidingen en Projectassistent",
+    "why_chosen": "Secretary / administration (last resort). She is responsible for the planning of the education offer and registrations."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is responsible for the NVC packaging course programmes, courses and workshops.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "NVC Packaging Centre",
+    "city": "Gouda",
+    "country": "The Netherlands",
+    "role": "main",
+    "source_url": "https://www.nvc.nl/",
+    "evidence_quote": "2801 AK, Gouda"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The institution is an association of companies rather than a traditional educational institution. No specific list of Erasmus+ or international academic partners is provided in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.7,
+  "crawl_s": 9.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 13.6
+ }
+}
