@@ -1,0 +1,61 @@
+{
+ "row_id": "r481",
+ "scraped_at": "2026-12-20T16:25:10Z",
+ "contacts": {
+  "row_id": "r481",
+  "institution_name": "Parasoft",
+  "institution_type": "unknown",
+  "official_website": "https://www.parasoft.com/",
+  "country": {
+   "value": "USA",
+   "source_url": "https://www.parasoft.com/contact/",
+   "evidence_quote": "Monrovia, CA 91016 USA"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@parasoft.com",
+  "generic_email_url": "https://www.parasoft.com/contact/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Parasoft Corporation Headquarters",
+    "city": "Monrovia, CA",
+    "country": "USA",
+    "role": "main",
+    "source_url": "https://www.parasoft.com/contact/",
+    "evidence_quote": "USA (PARASOFT HEADQUARTERS)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "Parasoft is a software testing company rather than an educational institution, and the evidence does not contain contact names with explicit roles or specific institutional partner lists.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.2,
+  "crawl_s": 13.0,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "total_seconds": 26.6
+ }
+}
