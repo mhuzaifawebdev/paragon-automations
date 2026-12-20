@@ -1,0 +1,71 @@
+{
+ "row_id": "r389",
+ "scraped_at": "2026-12-20T16:51:49Z",
+ "contacts": {
+  "row_id": "r389",
+  "institution_name": "Homegate AG",
+  "institution_type": "unknown",
+  "official_website": "https://www.homegate.ch/en",
+  "country": {
+   "value": "Switzerland",
+   "source_url": "https://www.homegate.ch/en",
+   "evidence_quote": "Switzerland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "ImmoScout24",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.homegate.ch/en",
+    "evidence_quote": "SMG Swiss Marketplace GroupImmoScout24Alle Immobilienhome.chimmostreet.ch",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "immostreet.ch",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.homegate.ch/en",
+    "evidence_quote": "SMG Swiss Marketplace GroupImmoScout24Alle Immobilienhome.chimmostreet.ch",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "Homegate AG is a real estate marketplace and business organization rather than an educational institution, so no academic campuses or Erasmus mobility partners are listed. No named contact personnel with explicit job titles were found in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.8,
+  "crawl_s": 11.9,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.0,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "total_seconds": 36.6
+ }
+}
