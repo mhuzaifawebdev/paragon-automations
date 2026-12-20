@@ -1,0 +1,103 @@
+{
+ "row_id": "r335",
+ "scraped_at": "2026-12-20T14:41:59Z",
+ "contacts": {
+  "row_id": "r335",
+  "institution_name": "Základní škola T. Stolzové Kostelec nad Labem, příspěvková organizace",
+  "institution_type": "school",
+  "official_website": "https://www.zstskostelec.cz/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "podatelna@zstskostelec.cz",
+  "generic_email_url": "https://www.zstskostelec.cz/",
+  "contact": {
+   "name": "Mgr. Jaroslava Glaserová DiS.",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "reditelka@zstskostelec.cz",
+   "office_email": "",
+   "phone": "+420 326 981 220",
+   "source_url": "https://www.zstskostelec.cz/kontakty/",
+   "evidence_quote": "ředitelka: Mgr. Jaroslava Glaserová DiS."
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the principal of the school, she is the primary contact for institutional matters including international projects.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "5th Gymnasio Trikalon",
+    "partner_country": "Greece",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zstskostelec.cz/zakladni-skola/erasmus-/ecoharmony-schools-for-climate-resilience/",
+    "evidence_quote": "5th Gymnasio Trikalon (Řecko)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Istituto Comprensivo Leone Gaetani",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zstskostelec.cz/zakladni-skola/erasmus-/ecoharmony-schools-for-climate-resilience/",
+    "evidence_quote": "Istituto Comprensivo Leone Gaetani (Itálie)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Tartu Raatuse Kool",
+    "partner_country": "Estonia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zstskostelec.cz/zakladni-skola/erasmus-/ecoharmony-schools-for-climate-resilience/",
+    "evidence_quote": "Tartu Raatuse Kool (Estonsko)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Základní škola T. Stolzové",
+    "city": "Kostelec nad Labem",
+    "country": "CZ",
+    "role": "main",
+    "source_url": "https://www.zstskostelec.cz/kontakty/",
+    "evidence_quote": "Základní škola T. Stolzové Kostelec nad Labem, příspěvková organizace"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 9,
+  "coverage_note": "The institution lists specific Erasmus+ project partners but does not provide a comprehensive list of all institutional agreements. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.3,
+  "crawl_s": 12.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 25.8
+ }
+}
