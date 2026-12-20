@@ -1,0 +1,92 @@
+{
+ "row_id": "r414",
+ "scraped_at": "2026-12-20T16:53:28Z",
+ "contacts": {
+  "row_id": "r414",
+  "institution_name": "Highline Manufacturing Ltd.",
+  "institution_type": "unknown",
+  "official_website": "https://www.highlinemfg.com/en-us/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.highlinemfg.com/en-us/contact-us",
+   "evidence_quote": "Canada"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "bobc@highlinemfg.com",
+  "generic_email_url": "https://www.highlinemfg.com/en-us/meet-the-team",
+  "contact": {
+   "name": "Bob Cochran",
+   "designation": "Director - Sales & Marketing",
+   "designation_local": "",
+   "email": "bobc@highlinemfg.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.highlinemfg.com/en-us/meet-the-team",
+   "evidence_quote": "Bob Cochran ... Director - Sales & Marketing"
+  },
+  "alternates": [
+   {
+    "name": "Claude Rouault",
+    "designation": "Director of International Sales, Saskatchewan and Manitoba",
+    "designation_local": "",
+    "email": "clauder@highlinemfg.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.highlinemfg.com/en-us/meet-the-team",
+    "evidence_quote": "Claude Rouault ... Director of International Sales, Saskatchewan and Manitoba",
+    "why_chosen": "Other role. Claude Rouault handles international sales and has an email listed."
+   },
+   {
+    "name": "Gina Dosch",
+    "designation": "Inside Sales & Marketing Manager",
+    "designation_local": "",
+    "email": "ginad@highlinemfg.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.highlinemfg.com/en-us/meet-the-team",
+    "evidence_quote": "Gina Dosch ... Inside Sales & Marketing Manager",
+    "why_chosen": "Other role. Gina Dosch is an inside sales and marketing manager with a direct email on file."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Bob Cochran is the Director of Sales and Marketing and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Highline Manufacturing",
+    "city": "Vonda",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.highlinemfg.com/en-us/contact-us",
+    "evidence_quote": "Vonda, SK"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The institution is a manufacturing company rather than an educational institution, so no academic partners or mobility programs are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 11.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.9,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 24.7
+ }
+}
