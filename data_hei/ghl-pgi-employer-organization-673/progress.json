@@ -1,14 +1,14 @@
 {
  "batch": "ghl-pgi-employer-organization-673",
- "status": "running",
- "generated_at": "2026-12-20T15:36:56.610323+00:00",
- "chunk": 17,
+ "status": "done",
+ "generated_at": "2026-12-20T15:37:58.644710+00:00",
+ "chunk": 18,
  "total_chunks": 27,
  "total_rows": 672,
- "done": 669,
- "pending": 3,
- "elapsed_seconds": 610,
- "eta_seconds": 2,
+ "done": 672,
+ "pending": 0,
+ "elapsed_seconds": 638,
+ "eta_seconds": null,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 26,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 71,
+ "ai_calls": 73,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,17 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 21,
+  "high": 22,
   "medium": 92,
-  "low": 412,
+  "low": 414,
   "none": 144
  },
- "partners_found": 5365,
- "campuses_found": 2628,
+ "partners_found": 5391,
+ "campuses_found": 2632,
  "recent": [
-  "r651",
-  "r652",
-  "r653",
   "r654",
   "r655",
   "r656",
@@ -62,10 +59,13 @@
   "r664",
   "r665",
   "r666",
+  "r667",
   "r668",
   "r669",
+  "r670",
   "r671",
-  "r672"
+  "r672",
+  "r673"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/1fY4gZJ4En3sksgFdrV6a8bp2GsgTZ8hB/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
