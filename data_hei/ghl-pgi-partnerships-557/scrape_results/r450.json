@@ -1,0 +1,114 @@
+{
+ "row_id": "r450",
+ "scraped_at": "2026-12-20T15:00:14Z",
+ "contacts": {
+  "row_id": "r450",
+  "institution_name": "Go! basisschool Kameleon",
+  "institution_type": "school",
+  "official_website": "https://www.basisschoolkameleon.be/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "directie@basisschoolkameleon.be",
+  "generic_email_url": "https://www.basisschoolkameleon.be/",
+  "contact": {
+   "name": "Juf Debbie",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.basisschoolkameleon.be/het-kameleonteam/",
+   "evidence_quote": "Juf Debbie ... Directeur"
+  },
+  "alternates": [
+   {
+    "name": "Juf An",
+    "designation": "Secretariat",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.basisschoolkameleon.be/het-kameleonteam/",
+    "evidence_quote": "Juf An ... Secretariaat",
+    "why_chosen": "Secretary / administration (last resort). She works in the secretariat and can facilitate communication regarding international projects."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). As the director of the school, she is the primary contact for institutional matters including international partnerships.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "GO! CLB Fluxus",
+    "partner_country": "Belgium",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.basisschoolkameleon.be/clb/",
+    "evidence_quote": "Onze school werkt samen met GO! CLB Fluxus, centrum voor leerlingenbegeleiding.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erasmus +",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.basisschoolkameleon.be/erasmus-project/",
+    "evidence_quote": "Erasmus +",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Basisschool Kameleon",
+    "city": "Turnhout",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.basisschoolkameleon.be/",
+    "evidence_quote": "Basisschool Kameleon"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The website mentions that the school actively seeks partners for Erasmus+ projects, but no specific list of current international partner schools is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.1,
+  "crawl_s": 9.8,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.3,
+  "mode": "gemini",
+  "email_search_s": 1.9,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     198
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 16.0
+ }
+}

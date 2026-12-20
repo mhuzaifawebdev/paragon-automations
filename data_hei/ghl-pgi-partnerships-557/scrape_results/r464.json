@@ -1,0 +1,102 @@
+{
+ "row_id": "r464",
+ "scraped_at": "2026-12-20T15:00:54Z",
+ "contacts": {
+  "row_id": "r464",
+  "institution_name": "Základní škola, Hradec Králové, Habrmanova 130",
+  "institution_type": "school",
+  "official_website": "https://www.habrmanova.cz/",
+  "country": {
+   "value": "Hradec Králové",
+   "source_url": "https://www.habrmanova.cz/",
+   "evidence_quote": "Habrmanova 130/12, 500 02 Hradec Králové | Tel.: +420 495 538 341 <tel +420495538341> | E-mail: skola@habrmanova.cz <skola@habrmanova.cz>Copyright © 2019 ZŠ Habrmanova. Všechna práva vyhrazena. Realizace by GentleLabs"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "skola@habrmanova.cz",
+  "generic_email_url": "https://www.habrmanova.cz/",
+  "contact": {
+   "name": "Jiří Šimek",
+   "designation": "Principal / Headmaster",
+   "designation_local": "",
+   "email": "simek@habrmanova.cz",
+   "office_email": "",
+   "phone": "+420 495 537 987",
+   "source_url": "https://www.habrmanova.cz/kontakty",
+   "evidence_quote": "Ředitel ... Mgr. Jiří Šimek"
+  },
+  "alternates": [
+   {
+    "name": "Jana Odstrčilová",
+    "designation": "Deputy Head",
+    "designation_local": "",
+    "email": "odstrcilova@habrmanova.cz",
+    "office_email": "",
+    "phone": "+420 495 538 341",
+    "source_url": "https://www.habrmanova.cz/kontakty",
+    "evidence_quote": "Zástupce ředitele ... Mgr. Jana Odstrčilová",
+    "why_chosen": "Principal / director (no Erasmus contact found). Jana Odstrčilová is the deputy head of the institution."
+   },
+   {
+    "name": "Marcela Cvrčková",
+    "designation": "Secretary / Administrator",
+    "designation_local": "",
+    "email": "cvrckova@habrmanova.cz",
+    "office_email": "",
+    "phone": "+420 495 538 341",
+    "source_url": "https://www.habrmanova.cz/zamestnanci",
+    "evidence_quote": "Marcela Cvrčková ... Funkce: hospodářka, sekretářka",
+    "why_chosen": "Secretary / administration (last resort). Marcela Cvrčková is listed as a secretary and administrator handling general inquiries."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Jiří Šimek is the director of the school and the primary contact for institutional management.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "ZŠ Josefa Horáka",
+    "partner_country": "Slovakia",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://www.habrmanova.cz/akreditace-erasmus-21-27",
+    "evidence_quote": "V rámci programu Erasmus+ jsme měli tu čest přivítat na Habrmance dvě milé paní kolegyně ze slovenské ZŠ Josefa Horáka z Banské Štiavnice. Společně jsme sdíleli zkušenosti, nápady a inspiraci.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Základní škola, Hradec Králové, Habrmanova 130",
+    "city": "Hradec Králové",
+    "country": "Czech Republic",
+    "role": "main",
+    "source_url": "https://www.habrmanova.cz/",
+    "evidence_quote": "Habrmanova 130/12, 500 02 Hradec Králové | Tel.: +420 495 538 341 <tel +420495538341> | E-mail: skola@habrmanova.cz <skola@habrmanova.cz>Copyright © 2019 ZŠ Habrmanova. Všechna práva vyhrazena. Realizace by GentleLabs"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence details general school information, Erasmus+ accreditation and projects, and staff directories, but mentions only one partner school.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.6,
+  "crawl_s": 7.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 13.5
+ }
+}
