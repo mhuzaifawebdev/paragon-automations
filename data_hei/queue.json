@@ -7543,23 +7543,36 @@
    "source": "GHL - PGI - Employer Organization (673)",
    "file_id": "1AsqZiyI-rdwz08s8aeNiEnmIIIsw0o_KvA2_YlqRnzc",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 672,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-20T15:15:46Z",
    "last_start": "2026-12-20T15:15:46Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 109,
+   "no_number": 624,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1fY4gZJ4En3sksgFdrV6a8bp2GsgTZ8hB/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 393,
+   "finished": "2026-12-20T15:38:51Z",
+   "reason": "403 institutes, 304 with a contact"
   },
   {
    "batch": "ghl-pg-real-estate-22",
    "source": "GHL - PG Real Estate (22)",
    "file_id": "1LVD_9FAgLQ05T8Sjk4QvvmBAifC4e3uym5L3sBUrs6U",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 22,
-   "note": "Read the sheet 'GHL - PG Real Estate (22)'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-20T15:38:51Z",
+   "last_start": "2026-12-20T15:38:51Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pg-ai-solutions-turnkey-services-p1",
@@ -8028,7 +8041,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-20T15:15:46Z",
+ "updated": "2026-12-20T15:38:51Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
