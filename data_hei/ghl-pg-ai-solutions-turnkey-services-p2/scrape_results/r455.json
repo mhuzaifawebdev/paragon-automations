@@ -1,0 +1,99 @@
+{
+ "row_id": "r455",
+ "scraped_at": "2026-12-20T16:23:26Z",
+ "contacts": {
+  "row_id": "r455",
+  "institution_name": "MÄDLER GmbH",
+  "institution_type": "unknown",
+  "official_website": "https://www.maedler.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.maedler.de/Static/Contact",
+   "evidence_quote": "Deutschland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "hamburg@maedler.de",
+  "generic_email_url": "https://www.maedler.de/Static/Contact",
+  "contact": {
+   "name": "Antje Michel",
+   "designation": "Managing Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "49 711 720 95-0",
+   "source_url": "https://www.maedler.de/Static/Imprint",
+   "evidence_quote": "Geschäftsführer: Antje Michel, Steffen Krotz"
+  },
+  "alternates": [
+   {
+    "name": "Steffen Krotz",
+    "designation": "Managing Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "49 711 720 95-0",
+    "source_url": "https://www.maedler.de/Static/Imprint",
+    "evidence_quote": "Geschäftsführer: Antje Michel, Steffen Krotz",
+    "why_chosen": "Principal / director (no Erasmus contact found). Steffen Krotz is named as the managing director of the company in the imprint."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Antje Michel is named as the managing director of the company in the imprint.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "MÄDLER GmbH Stapelfeld",
+    "city": "Stapelfeld",
+    "country": "Deutschland",
+    "role": "branch",
+    "source_url": "https://www.maedler.de/Static/Contact",
+    "evidence_quote": "D-22145 Stapelfeld"
+   },
+   {
+    "campus_name": "MÄDLER GmbH Düsseldorf",
+    "city": "Düsseldorf",
+    "country": "Deutschland",
+    "role": "branch",
+    "source_url": "https://www.maedler.de/Static/Contact",
+    "evidence_quote": "D-40599 Düsseldorf"
+   },
+   {
+    "campus_name": "MÄDLER GmbH Stuttgart",
+    "city": "Stuttgart",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.maedler.de/Static/Contact",
+    "evidence_quote": "D-70597 Stuttgart"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 6,
+  "coverage_note": "The evidence consists of commercial product catalogues, operating instructions, and corporate contact pages for an engineering and drive technology company, with no educational partners or student mobility programs mentioned.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.2,
+  "crawl_s": 8.5,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "email_search_s": 1.0,
+  "total_seconds": 31.1
+ }
+}
