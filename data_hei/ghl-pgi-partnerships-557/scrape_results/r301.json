@@ -1,0 +1,104 @@
+{
+ "row_id": "r301",
+ "scraped_at": "2026-12-20T14:37:52Z",
+ "contacts": {
+  "row_id": "r301",
+  "institution_name": "Osnovna šola Brezno - Podvelka",
+  "institution_type": "school",
+  "official_website": "https://www.os-brezno.si/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "simona.tertinek@os-brezno.si",
+  "generic_email_url": "https://www.os-brezno.si/kontakt/",
+  "contact": {
+   "name": "Leo ČELOFIGA",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "leo.celofiga@os-brezno.si",
+   "office_email": "",
+   "phone": "02 88 79 710",
+   "source_url": "https://www.os-brezno.si/kontakt/",
+   "evidence_quote": "RAVNATELJ ... Leo ČELOFIGA"
+  },
+  "alternates": [
+   {
+    "name": "Simona VERDINEK ŠPENGER",
+    "designation": "Assistant Principal",
+    "designation_local": "",
+    "email": "simona.verdinek@os-brezno.si",
+    "office_email": "",
+    "phone": "02 88 79 712",
+    "source_url": "https://www.os-brezno.si/kontakt/",
+    "evidence_quote": "POMOČNICA RAVNATELJA ... Simona VERDINEK ŠPENGER",
+    "why_chosen": "Principal / director (no Erasmus contact found). As the assistant principal, she supports the head of the institution in management and administrative duties."
+   },
+   {
+    "name": "Simona TERTINEK",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "simona.tertinek@os-brezno.si",
+    "office_email": "",
+    "phone": "02 88 79 700",
+    "source_url": "https://www.os-brezno.si/kontakt/",
+    "evidence_quote": "TAJNIŠTVO ... Simona TERTINEK",
+    "why_chosen": "Secretary / administration (last resort). As the secretary, she handles administrative inquiries and communication for the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). As the principal, he is the head of the institution and the primary contact for administrative and institutional matters.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Osnovna šola Brezno-Podvelka",
+    "city": "Podvelka",
+    "country": "SI",
+    "role": "main",
+    "source_url": "https://www.os-brezno.si/",
+    "evidence_quote": "Osnovna šola Brezno-Podvelka | +386 (2) 88 79 700, Brezno 78, 2363 Podvelka"
+   },
+   {
+    "campus_name": "Podružnica Kapla",
+    "city": "Kapla",
+    "country": "SI",
+    "role": "branch",
+    "source_url": "https://www.os-brezno.si/",
+    "evidence_quote": "Podružnica Kapla"
+   },
+   {
+    "campus_name": "Podružnica Lehen",
+    "city": "Lehen",
+    "country": "SI",
+    "role": "branch",
+    "source_url": "https://www.os-brezno.si/kontakt/",
+    "evidence_quote": "PODRUŽNICA LEHEN – VRTEC LEHEN"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions participation in the Erasmus+ program but does not provide a list of specific partner institutions or agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.0,
+  "crawl_s": 17.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.6,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 21.7
+ }
+}
