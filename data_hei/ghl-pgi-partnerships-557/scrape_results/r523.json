@@ -1,0 +1,78 @@
+{
+ "row_id": "r523",
+ "scraped_at": "2026-12-20T15:07:59Z",
+ "contacts": {
+  "row_id": "r523",
+  "institution_name": "Základní škola, Ostrava-Poruba, Dětská 915, příspěvková organizace",
+  "institution_type": "school",
+  "official_website": "https://www.zsdetska.cz/cs/",
+  "country": {
+   "value": "Česká republika",
+   "source_url": "https://www.zsdetska.cz/cs/",
+   "evidence_quote": "Česká republika"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "reditel@zsdetska.cz",
+  "generic_email_url": "https://www.zsdetska.cz/cs/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "VOŠ PRIGO Ostrava",
+    "partner_country": "Czech Republic",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zsdetska.cz/rss.xml?path=cs",
+    "evidence_quote": "Spolupráce naší školy s VOŠ PRIGO Ostrava",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Wichterleho gymnázium v Porubě",
+    "partner_country": "Czech Republic",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zsdetska.cz/rss.xml?path=cs",
+    "evidence_quote": "Wichterleho gymnázium v Porubě připravilo pro nadané děti mimoškolní aktivity. Bližší informace naleznete v další části.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Základní škola, Ostrava – Poruba, Dětská 915, příspěvková organizace",
+    "city": "Ostrava-Poruba",
+    "country": "Česká republika",
+    "role": "main",
+    "source_url": "https://www.zsdetska.cz/cs/",
+    "evidence_quote": "Základní škola, Ostrava – Poruba, Dětská 915, příspěvková organizace | Základní škola, Ostrava – Poruba, Dětská 915, příspěvková organizace"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence does not provide a dedicated Erasmus partner list or international mobility coordinator, but lists school leadership, staff members, and mentions occasional cooperation with local institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 16.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "total_seconds": 36.3
+ }
+}
