@@ -1,0 +1,129 @@
+{
+ "row_id": "r015",
+ "scraped_at": "2026-12-20T16:09:43Z",
+ "contacts": {
+  "row_id": "r015",
+  "institution_name": "TCM IP Services",
+  "institution_type": "unknown",
+  "official_website": "https://dqgroup.com/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://dqgroup.com/",
+   "evidence_quote": "Dataquest - Trusted UK IT Solutions Provider"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@dqgroup.com",
+  "generic_email_url": "https://dqgroup.com/",
+  "contact": {
+   "name": "Guy Young",
+   "designation": "Co-Founder / Executive Chairman",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://dqgroup.com/about-us/",
+   "evidence_quote": "Guy Young ... Executive Chairman"
+  },
+  "alternates": [
+   {
+    "name": "Sebastian Paternoster",
+    "designation": "Chief Sales Officer",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://dqgroup.com/about-us/",
+    "evidence_quote": "Sebastian Paternoster ... Chief Sales Officer",
+    "why_chosen": "Other role. Sebastian Paternoster is listed as Chief Sales Officer."
+   },
+   {
+    "name": "Ian Bacon",
+    "designation": "Executive Director of Operations",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://dqgroup.com/about-us/",
+    "evidence_quote": "Ian Bacon ... Executive Director of Operations",
+    "why_chosen": "Other role. Ian Bacon is listed as Executive Director of Operations."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Guy Young is listed as Co-Founder and Executive Chairman of the company.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Gamma",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://dqgroup.com/services/comms/microsoft-teams/",
+    "evidence_quote": "We offer seamless integration with leading telephony providers, including 8×8, Gamma, and 3CX. We partner with multiple providers, taking an agnostic approach to ensure each of our customers get a solution that fits their unique communication needs.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "3CX",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://dqgroup.com/services/comms/microsoft-teams/",
+    "evidence_quote": "We offer seamless integration with leading telephony providers, including 8×8, Gamma, and 3CX. We partner with multiple providers, taking an agnostic approach to ensure each of our customers get a solution that fits their unique communication needs.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "London Office",
+    "city": "London",
+    "country": "United Kingdom",
+    "role": "main",
+    "source_url": "https://dqgroup.com/contact-us/",
+    "evidence_quote": "London Office"
+   },
+   {
+    "campus_name": "Bristol Office",
+    "city": "Bristol",
+    "country": "United Kingdom",
+    "role": "branch",
+    "source_url": "https://dqgroup.com/contact-us/",
+    "evidence_quote": "Bristol Office"
+   },
+   {
+    "campus_name": "Amsterdam Office",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "role": "international",
+    "source_url": "https://dqgroup.com/contact-us/",
+    "evidence_quote": "Amsterdam Office"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution is a corporate IT solutions provider rather than a university or school, and no specific educational mobility partners or academic staff members are mentioned in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.6,
+  "crawl_s": 12.3,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "email_search_s": 1.1,
+  "total_seconds": 33.2
+ }
+}
