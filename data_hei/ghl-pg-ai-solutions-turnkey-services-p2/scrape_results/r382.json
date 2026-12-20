@@ -1,0 +1,87 @@
+{
+ "row_id": "r382",
+ "scraped_at": "2026-12-20T16:19:29Z",
+ "contacts": {
+  "row_id": "r382",
+  "institution_name": "OneTrust",
+  "institution_type": "unknown",
+  "official_website": "https://www.onetrust.com/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "media@onetrust.com",
+  "generic_email_url": "https://www.onetrust.com/forms/contact-us/",
+  "contact": {
+   "name": "Bruna Boccini",
+   "designation": "Head of Compliance and Data Protection Officer",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.onetrust.com/",
+   "evidence_quote": "Bruna Boccini ... Head of Compliance and Data Protection Officer at GOL"
+  },
+  "alternates": [
+   {
+    "name": "Ren Nunes",
+    "designation": "Senior Manager, Data & AI Governance",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.onetrust.com/solutions/data-teams/",
+    "evidence_quote": "Ren Nunes ... Senior Manager, Data & AI Governance, Blackbaud",
+    "why_chosen": "Other role. Ren Nunes is a named senior manager overseeing data and AI governance."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Bruna Boccini is a named leader holding a senior management role within the organization.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Databricks",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.onetrust.com/solutions/data-teams/",
+    "evidence_quote": "MIT and Databricks",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "OneTrust North America HQ",
+    "city": "Atlanta",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.onetrust.com/forms/contact-us/",
+    "evidence_quote": "OneTrust North America HQ"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence primarily covers corporate software solutions, resources, and customer testimonials rather than an academic institution's partner network or mobility programs.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.1,
+  "crawl_s": 12.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.0,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 21.0
+ }
+}
