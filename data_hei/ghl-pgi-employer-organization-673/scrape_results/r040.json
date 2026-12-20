@@ -1,0 +1,108 @@
+{
+ "row_id": "r040",
+ "scraped_at": "2026-12-20T15:18:49Z",
+ "contacts": {
+  "row_id": "r040",
+  "institution_name": "Salt Edge",
+  "institution_type": "unknown",
+  "official_website": "https://www.saltedge.com/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.saltedge.com/company/about_us",
+   "evidence_quote": "150 Elgin Street, Floor 15, Ottawa, ON, K2P 1L4, Canada"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sales@saltedge.com",
+  "generic_email_url": "https://www.saltedge.com/company/about_us",
+  "contact": {
+   "name": "Tomasz Stupnicki",
+   "designation": "Product Director and Founding Employee at Tradu",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.saltedge.com/demo_request",
+   "evidence_quote": "Tomasz Stupnicki ... Product Director and Founding Employee at Tradu"
+  },
+  "alternates": [
+   {
+    "name": "Achim Thienel",
+    "designation": "Director, Product Management, Universal Banking at Finastra",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.saltedge.com/partnership_request",
+    "evidence_quote": "Achim Thienel ... Director, Product Management, Universal Banking at Finastra",
+    "why_chosen": "Principal / director (no Erasmus contact found). Achim Thienel is listed as a Director of Product Management representing a partner institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Tomasz Stupnicki is listed as a Product Director and key representative associated with a collaborating partner.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini. 3 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Tradu",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.saltedge.com/demo_request",
+    "evidence_quote": "Product Director and Founding Employee at Tradu",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Finastra",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.saltedge.com/partnership_request",
+    "evidence_quote": "Director, Product Management, Universal Banking at Finastra",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ottawa Office",
+    "city": "Ottawa",
+    "country": "Canada",
+    "role": "main",
+    "source_url": "https://www.saltedge.com/company/about_us",
+    "evidence_quote": "150 Elgin Street, Floor 15, Ottawa, ON, K2P 1L4, Canada"
+   },
+   {
+    "campus_name": "London Office",
+    "city": "London",
+    "country": "United Kingdom",
+    "role": "branch",
+    "source_url": "https://www.saltedge.com/company/about_us",
+    "evidence_quote": "Level 39, One Canada Square, Canary Wharf London E14 5AB, UK"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 9,
+  "coverage_note": "The institution is a financial technology and open banking platform rather than an academic university, so there are no Erasmus coordinators or academic faculty members listed. Only corporate office locations and business partners are provided. 3 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.7,
+  "crawl_s": 12.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.2,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 18.1
+ }
+}
