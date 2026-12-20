@@ -1,0 +1,75 @@
+{
+ "row_id": "r386",
+ "scraped_at": "2026-12-20T14:50:25Z",
+ "contacts": {
+  "row_id": "r386",
+  "institution_name": "Gudenaaskolen",
+  "institution_type": "school",
+  "official_website": "https://gudenaaskolen.dk/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "gudenaaskolen@gudenaaskolen.dk",
+  "generic_email_url": "https://gudenaaskolen.dk/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 4,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Ry Tandklinik",
+    "partner_country": "Denmark",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://gudenaaskolen.dk/samarbejdspartner/",
+    "evidence_quote": "Ry Tandklinik, Bodalsvej 25, 8680 Ry, Tlf.: 87 94 28 01,",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Skanderborg Kommune, Børn og Unge",
+    "partner_country": "Denmark",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://gudenaaskolen.dk/samarbejdspartner/",
+    "evidence_quote": "Lisbeth Fuglesang Christensen, Skanderborg Kommune, Børn og Unge, Søndergade 27, 8464 Galten, tlf. 87 94 77 23 / 21 16 64 83,",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gudenåskolen",
+    "city": "Ry",
+    "country": "Denmark",
+    "role": "main",
+    "source_url": "https://gudenaaskolen.dk/",
+    "evidence_quote": "Brunhøjvej 9"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 4,
+  "coverage_note": "The evidence does not list any international or Erasmus+ partners. The listed partners are local municipal or health-related service providers. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 10.0,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.6,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 22.2
+ }
+}
