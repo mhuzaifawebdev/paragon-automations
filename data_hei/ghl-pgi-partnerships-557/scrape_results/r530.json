@@ -1,0 +1,126 @@
+{
+ "row_id": "r530",
+ "scraped_at": "2026-12-20T15:09:15Z",
+ "contacts": {
+  "row_id": "r530",
+  "institution_name": "Sint-Franciscus Evergem",
+  "institution_type": "school",
+  "official_website": "https://www.sfevergem.be/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "bart.mestdagh@sfevergem.be",
+  "generic_email_url": "https://www.sfevergem.be/",
+  "contact": {
+   "name": "T. De Neve",
+   "designation": "Student guidance counselor",
+   "designation_local": "",
+   "email": "tessa.deneve@sfevergem.be",
+   "office_email": "",
+   "phone": "0472 84 02 19",
+   "source_url": "https://www.sfevergem.be/directie/",
+   "evidence_quote": "Bij de leerlingenbegeleiders kan je altijd terecht met een vraag of melding in verband met je studies, je klas, zorgen die blijven hangen, problemen met medeleerlingen… Zij zullen naar je luisteren en samen met jou naar oplossingen zoeken. ... Mevr. T. De Neve"
+  },
+  "alternates": [
+   {
+    "name": "A. Honoré",
+    "designation": "Student guidance counselor",
+    "designation_local": "",
+    "email": "annelies.honore@sfevergem.be",
+    "office_email": "",
+    "phone": "0479 26 64 44",
+    "source_url": "https://www.sfevergem.be/directie/",
+    "evidence_quote": "Bij de leerlingenbegeleiders kan je altijd terecht met een vraag of melding in verband met je studies, je klas, zorgen die blijven hangen, problemen met medeleerlingen… Zij zullen naar je luisteren en samen met jou naar oplossingen zoeken. ... Mevr. A. Honoré",
+    "why_chosen": "Other role. A. Honoré is listed as a student guidance coordinator with contact details."
+   },
+   {
+    "name": "B. Duytschaevers",
+    "designation": "Student guidance counselor",
+    "designation_local": "",
+    "email": "bart.duytschaevers@sfevergem.be",
+    "office_email": "",
+    "phone": "0474 09 88 21",
+    "source_url": "https://www.sfevergem.be/directie/",
+    "evidence_quote": "Bij de leerlingenbegeleiders kan je altijd terecht met een vraag of melding in verband met je studies, je klas, zorgen die blijven hangen, problemen met medeleerlingen… Zij zullen naar je luisteren en samen met jou naar oplossingen zoeken. ... Dhr. B. Duytschaevers",
+    "why_chosen": "Other role. B. Duytschaevers works as a student guidance counselor and has direct contact information provided."
+   }
+  ],
+  "rung": "Other role. T. De Neve is listed as a student guidance coordinator with an email and phone number.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "vzw EDUGO scholengroep",
+    "partner_country": "Belgium",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sfevergem.be/",
+    "evidence_quote": "Partner vzw EDUGO scholengroep - BE 455.490.125",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CLB",
+    "partner_country": "Belgium",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sfevergem.be/directie/",
+    "evidence_quote": "Je ouders kunnen hen altijd contacteren wanneer ze een vraag hebben of zich ergens zorgen over maken. De leerlingenbegeleiders nemen in overleg met directie ook ordemaatregelen na een incident of overtreding van het schoolreglement. Zij vergaderen regelmatig in de cel leerlingenbegeleiding met directie en CLB om leerlingen op te volgen die extra zorg nodig hebben.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sint-Franciscus Evergem",
+    "city": "Evergem",
+    "country": "BE",
+    "role": "main",
+    "source_url": "https://www.sfevergem.be/",
+    "evidence_quote": "Sint-Franciscus Evergem – Secundair onderwijs"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The website does not list any international partners or Erasmus+ agreements. The contact information provided is for the school's general management team.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.3,
+  "crawl_s": 6.4,
+  "ai_calls": 4,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.5,
+  "mode": "gemini",
+  "contact_pass": 5,
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     238
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 19.0
+ }
+}

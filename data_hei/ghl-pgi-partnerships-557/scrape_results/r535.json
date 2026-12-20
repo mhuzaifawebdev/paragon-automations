@@ -1,0 +1,98 @@
+{
+ "row_id": "r535",
+ "scraped_at": "2026-12-20T15:09:44Z",
+ "contacts": {
+  "row_id": "r535",
+  "institution_name": "Stichting Nuborgh College voor Protestants-Christelijk Voortgezet Onderwijs op de Noordwest-Veluwe",
+  "institution_type": "school",
+  "official_website": "https://nuborgh.nl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "veluvine@nuborgh.nl",
+  "generic_email_url": "https://nuborgh.nl/contact",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Veluvine",
+    "city": "Nunspeet",
+    "country": "Nederland",
+    "role": "branch",
+    "source_url": "https://nuborgh.nl/",
+    "evidence_quote": "[Veluvine - Nunspeet]"
+   },
+   {
+    "campus_name": "Lambert Franckens",
+    "city": "Elburg",
+    "country": "Nederland",
+    "role": "branch",
+    "source_url": "https://nuborgh.nl/",
+    "evidence_quote": "[Lambert Franckens - Elburg]"
+   },
+   {
+    "campus_name": "Oostenlicht",
+    "city": "Elburg",
+    "country": "Nederland",
+    "role": "branch",
+    "source_url": "https://nuborgh.nl/",
+    "evidence_quote": "[Oostenlicht - Elburg]"
+   },
+   {
+    "campus_name": "Junior College",
+    "city": "Nunspeet",
+    "country": "Nederland",
+    "role": "branch",
+    "source_url": "https://nuborgh.nl/",
+    "evidence_quote": "[Junior College - Nunspeet]"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The evidence contains general school information, campus locations, and contact emails/phone numbers, but no named individuals with specific titles or external partner institutions are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 7.9,
+  "ai_calls": 4,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     170
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 23.6
+ }
+}
