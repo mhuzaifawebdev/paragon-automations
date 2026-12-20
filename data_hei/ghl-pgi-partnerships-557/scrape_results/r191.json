@@ -1,0 +1,105 @@
+{
+ "row_id": "r191",
+ "scraped_at": "2026-12-20T14:16:31Z",
+ "contacts": {
+  "row_id": "r191",
+  "institution_name": "Střední škola a základní škola Sulice, příspěvková organizace",
+  "institution_type": "school",
+  "official_website": "https://www.zssulice.cz/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "reditelka@zssulice.cz",
+  "generic_email_url": "https://www.zssulice.cz/kontakty-na-skolu/",
+  "contact": {
+   "name": "Mgr. Pavel Ďurkech",
+   "designation": "coordinator of the Erasmus program",
+   "designation_local": "",
+   "email": "kolorosova@zssulice.cz",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.zssulice.cz/zamestnanci-skoly/",
+   "evidence_quote": "Mgr. Pavel Ďurkech | zástupce ředitelky školy pro organizaci výuky a provozu, koordinátor programu Erasmus | durkech@zssulice.cz <kolorosova@zssulice.cz> | po dohodě kdykoli |"
+  },
+  "alternates": [
+   {
+    "name": "Ing. Linda Kůstková",
+    "designation": "Director of the school",
+    "designation_local": "",
+    "email": "reditelka@zssulice.cz",
+    "office_email": "",
+    "phone": "603 400 149",
+    "source_url": "https://www.zssulice.cz/zamestnanci-skoly/",
+    "evidence_quote": "Ing. Linda Kůstková | ředitelka školy, prevence sociálně patologických jevů | reditelka@zssulice.cz <reditelka@zssulice.cz> | tel.: 603 400 149",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the director of the school and oversees institutional operations."
+   }
+  ],
+  "rung": "Mobility coordinator. He is explicitly named as the coordinator of the Erasmus program.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "BLACKWATER COMMUNITY SCHOOL",
+    "partner_country": "Ireland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zssulice.cz/dotacni-programy/erasmus/",
+    "evidence_quote": "Výjezd Irsko (Lismore): BLACKWATER COMMUNITY SCHOOL",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "FRIEDRICH-RÜCKERT-GYMNASIUM",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zssulice.cz/dotacni-programy/erasmus/",
+    "evidence_quote": "Výjezd Německo (Ebern): FRIEDRICH-RÜCKERT-GYMNASIUM",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "I.E.S. JOSÉ MARÍA TORRIJOS",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zssulice.cz/dotacni-programy/erasmus/",
+    "evidence_quote": "Výjezd Španělsko (Málaga): I.E.S. JOSÉ MARÍA TORRIJOS",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Střední škola a základní škola Sulice",
+    "city": "Sulice - Želivec",
+    "country": "CZ",
+    "role": "main",
+    "source_url": "https://www.zssulice.cz/",
+    "evidence_quote": "251 68, Sulice - Želivec"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 9,
+  "coverage_note": "The institution lists specific partner schools involved in Erasmus+ projects, but does not provide a comprehensive list of all formal agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.1,
+  "crawl_s": 11.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.2,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 17.3
+ }
+}
