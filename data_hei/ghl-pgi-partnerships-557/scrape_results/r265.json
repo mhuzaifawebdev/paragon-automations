@@ -1,0 +1,89 @@
+{
+ "row_id": "r265",
+ "scraped_at": "2026-12-20T14:30:34Z",
+ "contacts": {
+  "row_id": "r265",
+  "institution_name": "Budapest XVIII. Kerületi Csontváry Kosztka Tivadar Általános Iskola",
+  "institution_type": "school",
+  "official_website": "https://www.csontvaryiskola.hu/",
+  "country": {
+   "value": "Budapest",
+   "source_url": "https://www.csontvaryiskola.hu/erasmus.htm",
+   "evidence_quote": "A Budapest XVIII. Kerületi"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "dok@csontvaryiskola.hu",
+  "generic_email_url": "https://www.csontvaryiskola.hu/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "CEIP Guadalquivir",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://www.csontvaryiskola.hu/erasmus_2.htm",
+    "evidence_quote": "Köszönjük a szívélyes fogadtatást CEIP",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "European Academy of Creativity",
+    "partner_country": "Spain",
+    "partner_type": "company",
+    "mobility_type": "staff",
+    "source_url": "https://www.csontvaryiskola.hu/erasmus.htm",
+    "evidence_quote": "iskola, az European Academy of Creativity, a",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Budapest XVIII. Kerületi Csontváry Kosztka Tivadar Általános Iskola",
+    "city": "Budapest",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://www.csontvaryiskola.hu/erasmus.htm",
+    "evidence_quote": "A Budapest XVIII. Kerületi"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence details various Erasmus+ mobility activities and school projects, but does not provide an explicit list of partner universities or organisations beyond a school visit mentioned in Seville.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.7,
+  "crawl_s": 8.9,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 16.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1261,
+     1400
+    ],
+    "returned": 2,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 37.9
+ }
+}
