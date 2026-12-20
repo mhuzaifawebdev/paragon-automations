@@ -1,0 +1,120 @@
+{
+ "row_id": "r234",
+ "scraped_at": "2026-12-20T14:27:06Z",
+ "contacts": {
+  "row_id": "r234",
+  "institution_name": "Agrupamento de Escolas Gil Eanes",
+  "institution_type": "school",
+  "official_website": "https://aegileanes.pt/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "República Portuguesa, Educação, ciência e inovação",
+    "partner_country": "Portugal",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://aegileanes.pt/",
+    "evidence_quote": "[República Portuguesa, Educação, ciência e inovação]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "DGEstE",
+    "partner_country": "Portugal",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://aegileanes.pt/",
+    "evidence_quote": "[DGEstE]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Francisco Espada & Officina Noctua",
+    "partner_country": "Portugal",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://aegileanes.pt/",
+    "evidence_quote": "© 2025 All rights Reserved. Design by Francisco Espada & Officina Noctua",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "eTwinning",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://aegileanes.pt/home/erasmus/",
+    "evidence_quote": "Inserido no projeto Erasmus+, o eTwinning tem como principal objetivo criar redes de trabalho colaborativo entre as escolas europeias, através do desenvolvimento de projetos comuns, com recurso à Internet e às Tecnologias de Informação e Comunicação (TIC), sendo que o AEGE tem vindo a desenvolver um conjunto de atividades baseadas neste projeto, promovendo intercâmbios regulares entre profissionais e alunos do nosso agrupamento e seus congéneres de outros países.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Escola Secundária Gil Eanes",
+    "city": "Lagos",
+    "country": "Portugal",
+    "role": "main",
+    "source_url": "https://aegileanes.pt/",
+    "evidence_quote": "O Agrupamento de Escolas Gil Eanes, criado e homologado em 2010, foi o resultado da integração da Escola Secundária Gil Eanes (sede), da Escola Básica das Naus e de duas…"
+   },
+   {
+    "campus_name": "Escola Básica das Naus",
+    "city": "Lagos",
+    "country": "Portugal",
+    "role": "branch",
+    "source_url": "https://aegileanes.pt/",
+    "evidence_quote": "O Agrupamento de Escolas Gil Eanes, criado e homologado em 2010, foi o resultado da integração da Escola Secundária Gil Eanes (sede), da Escola Básica das Naus e de duas…"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 5,
+  "coverage_note": "The website mentions participation in Erasmus+ and eTwinning projects but does not provide a list of specific partner institutions. No direct contact email or phone number for the Erasmus coordinator is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 11.2,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     250
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 323.7
+ }
+}
