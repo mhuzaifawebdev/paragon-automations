@@ -7477,23 +7477,36 @@
    "source": "GHL - PGI - Staff Mobility (139)",
    "file_id": "1IHILSiEpJ334dEUn9gzmQGsdYGJDrSH9vo8skjLhU78",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 139,
    "note": "Today's free AI allowance is used up.",
    "started": "2026-12-19T15:56:59Z",
    "last_start": "2026-12-19T15:56:59Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 24,
+   "no_number": 127,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/19tsdaxzMwXKBMGGd6JDcSS5RgIXgP7NS/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 61,
+   "finished": "2026-12-20T13:59:54Z",
+   "reason": "139 institutes, 29 with a contact"
   },
   {
    "batch": "ghl-pgi-partnerships-557",
    "source": "GHL - PGI - Partnerships (557)",
    "file_id": "1Z7MteN_JGNFa74gChgvkyKqCTaz-KcMb3WWMd1H2awQ",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 557,
-   "note": "Read the sheet 'GHL - PGI - Partnerships (557)'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-20T13:59:54Z",
+   "last_start": "2026-12-20T13:59:54Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgi-long-and-short-internships-b",
@@ -7989,7 +8002,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-20T13:38:16Z",
+ "updated": "2026-12-20T13:59:54Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
