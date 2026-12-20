@@ -1,0 +1,87 @@
+{
+ "row_id": "r548",
+ "scraped_at": "2026-12-20T15:12:26Z",
+ "contacts": {
+  "row_id": "r548",
+  "institution_name": "Kvennaskólinn í Reykjavík",
+  "institution_type": "school",
+  "official_website": "https://www.kvenno.is/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kvennaskolinn@kvenno.is",
+  "generic_email_url": "https://www.kvenno.is/",
+  "contact": {
+   "name": "Guðný Rún Sigurðardóttir",
+   "designation": "Office and financial manager",
+   "designation_local": "",
+   "email": "gudnyrun@kvenno.is",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.kvenno.is/is/english/about-the-school/the-schools-office",
+   "evidence_quote": "Office and financial manager; Guðný Rún Sigurðardóttir gudnyrun@kvenno.is"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Guðný Rún Sigurðardóttir is listed as the office and financial manager with her email address and phone number provided.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Háskóli Íslands",
+    "partner_country": "Iceland",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kvenno.is/",
+    "evidence_quote": "Ritver Háskóla Íslands",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kvennaskólinn í Reykjavík",
+    "city": "Reykjavík",
+    "country": "Iceland",
+    "role": "main",
+    "source_url": "https://www.kvenno.is/",
+    "evidence_quote": "Bókasafn Kvennaskólans er staðsett á jarðhæð í N-byggingu aðalbyggingar, Fríkirkjuvegi 9. Þar er vinnuaðstaða fyrir nemendur, bæði lesbásar og hópvinnuaðstaða."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence contains general information about the school, its courses, and national Erasmus+ pages, but no specific Erasmus+ partner institutions or direct international mobility contacts are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 9.7,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 35.5
+ }
+}
