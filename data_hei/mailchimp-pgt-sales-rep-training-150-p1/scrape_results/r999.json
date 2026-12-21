@@ -1,0 +1,118 @@
+{
+ "row_id": "r999",
+ "scraped_at": "2026-12-21T17:20:43Z",
+ "contacts": {
+  "row_id": "r999",
+  "institution_name": "NetraDyne",
+  "institution_type": "unknown",
+  "official_website": "https://www.netradyne.com/",
+  "country": {
+   "value": "Germany",
+   "source_url": "https://www.netradyne.com/company/contact",
+   "evidence_quote": "Germany"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "partnersupport@netradyne.com",
+  "generic_email_url": "https://www.netradyne.com/company/contact",
+  "contact": {
+   "name": "Steve Mulvaney",
+   "designation": "Fleet Manager",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.netradyne.com/uk",
+   "evidence_quote": "Steve Mulvaney ... Fleet Manager, Canal & River Trust."
+  },
+  "alternates": [],
+  "rung": "Other role. Steve Mulvaney is listed as the Fleet Manager at Canal & River Trust, a partner organization working with Netradyne.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "San Diego HQ",
+    "city": "San Diego",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "San Diego HQ"
+   },
+   {
+    "campus_name": "San Francisco",
+    "city": "San Francisco",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "San Francisco"
+   },
+   {
+    "campus_name": "Nashville",
+    "city": "Nashville",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "Nashville"
+   },
+   {
+    "campus_name": "Bangalore",
+    "city": "Bangalore",
+    "country": "India",
+    "role": "international",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "Bangalore"
+   },
+   {
+    "campus_name": "Nuneaton",
+    "city": "Nuneaton",
+    "country": "United Kingdom",
+    "role": "international",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "United Kingdom"
+   },
+   {
+    "campus_name": "Meerbusch",
+    "city": "Meerbusch",
+    "country": "Germany",
+    "role": "international",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "Germany"
+   },
+   {
+    "campus_name": "Utrecht",
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "role": "international",
+    "source_url": "https://www.netradyne.com/company/contact",
+    "evidence_quote": "Netherlands"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "Netradyne is a commercial fleet management and AI technology company, not an educational institution. There are no contacts with emails attached on the pages, nor any academic partnership lists.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 11.3,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.8,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 1.1,
+  "total_seconds": 27.3
+ }
+}
