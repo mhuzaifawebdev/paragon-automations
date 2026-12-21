@@ -1,0 +1,139 @@
+{
+ "row_id": "r550",
+ "scraped_at": "2026-12-21T17:09:40Z",
+ "contacts": {
+  "row_id": "r550",
+  "institution_name": "Genesys",
+  "institution_type": "unknown",
+  "official_website": "https://www.genesys.com/",
+  "country": {
+   "value": "Spain",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "28046 Madrid, Spain"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "genesysce@genesys.com",
+  "generic_email_url": "https://www.genesys.com/global-offices",
+  "contact": {
+   "name": "Cesar Nicoletti",
+   "designation": "Senior Manager, Riachuelo",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.genesys.com/ai",
+   "evidence_quote": "Cesar Nicoletti ... Senior Manager, Riachuelo"
+  },
+  "alternates": [
+   {
+    "name": "Lorena Lovric",
+    "designation": "Director of Customer Experience, Trademark Global",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.genesys.com/ai",
+    "evidence_quote": "Lorena Lovric ... Director of Customer Experience, Trademark Global",
+    "why_chosen": "Other role. Lorena Lovric is listed as Director of Customer Experience at Trademark Global."
+   },
+   {
+    "name": "Scott Snyder",
+    "designation": "Chief Information and Digital Officer, Western Sydney University",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.genesys.com/capabilities/knowledge-management",
+    "evidence_quote": "Scott Snyder ... Chief Information and Digital Officer, Western Sydney University",
+    "why_chosen": "Other role. Scott Snyder is listed as Chief Information and Digital Officer at Western Sydney University."
+   }
+  ],
+  "rung": "Other role. Cesar Nicoletti is listed as Senior Manager at Riachuelo.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Amazon Web Services",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "Amazon Web Services",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Meta",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "Meta",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Salesforce",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "Salesforce",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ServiceNow",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "ServiceNow",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Menlo Park",
+    "city": "Menlo Park",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Menlo Park, CA, 94025, United States"
+   },
+   {
+    "campus_name": "Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "role": "branch",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "28046 Madrid, Spain"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "Genesys is a software and technology enterprise rather than an educational institution, so no academic exchange partners or academic contacts are present in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 16.9,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 19.0,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 7,
+  "email_search_s": 1.2,
+  "total_seconds": 72.2
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "row_id": "r589",
+ "scraped_at": "2026-12-21T17:10:01Z",
+ "contacts": {
+  "row_id": "r589",
+  "institution_name": "Delinea",
+  "institution_type": "unknown",
+  "official_website": "https://delinea.com/",
+  "country": {
+   "value": "Germany",
+   "source_url": "https://delinea.com/contact-us",
+   "evidence_quote": "GERMANY"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "integrations@delinea.com",
+  "generic_email_url": "https://delinea.com/partners/technology-alliances",
+  "contact": {
+   "name": "Art Gilliland",
+   "designation": "Chief Executive Officer",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://delinea.com/leadership",
+   "evidence_quote": "Chief Executive Officer ... Art Gilliland"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Art Gilliland is the Chief Executive Officer at Delinea and serves as the head of the organization.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Microsoft",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://delinea.com/partners/technology-alliances",
+    "evidence_quote": "Delinea secures the identities, privileges and credentials that run your Microsoft environment, backed by a 15-year partnership with Microsoft. The Delinea Platform runs on Azure or on-premise for the systems you keep in your own data center.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IBM Security",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://delinea.com/partners/technology-alliances",
+    "evidence_quote": "As an OEM partner, IBM Security offers identity security solutions through its Verify portfolio, powered by Delinea’s industry-leading technology. IBM Verify Privileged Identity can discover, control, manage, and protect privileged accounts across endpoints and hybrid multi-cloud environments.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Keyfactor Command",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://delinea.com/partners/technology-alliances",
+    "evidence_quote": "Automate and secure the entire certificate lifecycle with the combined power of Delinea Secret Server and Keyfactor Command.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Utimaco",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://delinea.com/partners/technology-alliances",
+    "evidence_quote": "Utimaco u.trust General Purpose Hardware Security Module (HSM)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "GitGuardian",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://delinea.com/partners/technology-alliances",
+    "evidence_quote": "GitGuardian Non-Human Identity (NHI) Governance",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "San Francisco Office",
+    "city": "San Francisco",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://delinea.com/contact-us",
+    "evidence_quote": "San Francisco, CA 94105"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "Delinea is a cybersecurity software company rather than an educational institution, so no Erasmus or student mobility programs or partner universities are listed in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 12.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.2,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 19.7
+ }
+}
