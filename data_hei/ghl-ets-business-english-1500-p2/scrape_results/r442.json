@@ -1,0 +1,77 @@
+{
+ "row_id": "r442",
+ "scraped_at": "2026-12-21T15:59:08Z",
+ "contacts": {
+  "row_id": "r442",
+  "institution_name": "BrainStation",
+  "institution_type": "college",
+  "official_website": "https://brainstation.io/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://brainstation.io/contact",
+   "evidence_quote": "BrainStation London55-57 Rivington Street, London, EC2A 3QA, UK"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "BrainStation New York",
+    "city": "New York City",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://brainstation.io/contact",
+    "evidence_quote": "BrainStation New York136 Crosby St, 4th Floor, New York City, NY 10012"
+   },
+   {
+    "campus_name": "BrainStation London",
+    "city": "London",
+    "country": "United Kingdom",
+    "role": "international",
+    "source_url": "https://brainstation.io/contact",
+    "evidence_quote": "BrainStation London55-57 Rivington Street, London, EC2A 3QA, UK"
+   },
+   {
+    "campus_name": "BrainStation Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "role": "international",
+    "source_url": "https://brainstation.io/contact",
+    "evidence_quote": "BrainStation Toronto482 Front St W, 2nd Floor, Toronto, ON M5V 0W1, Canada"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "BrainStation is a private enterprise training company and does not appear to have a formal Erasmus+ mobility program or a list of academic partners. No specific contact person for international mobility was identified in the provided evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 12.4,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 8,
+  "total_seconds": 44.7
+ }
+}
