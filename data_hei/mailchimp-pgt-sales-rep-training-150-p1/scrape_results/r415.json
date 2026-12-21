@@ -1,0 +1,79 @@
+{
+ "row_id": "r415",
+ "scraped_at": "2026-12-21T16:50:50Z",
+ "contacts": {
+  "row_id": "r415",
+  "institution_name": "Voyage Care Ltd",
+  "institution_type": "unknown",
+  "official_website": "https://www.voyagecare.com/",
+  "country": {
+   "value": "United Kingdom",
+   "source_url": "https://www.voyagecare.com/",
+   "evidence_quote": "With over 35 years of experience, we provide specialist care and support to over 3,500 people with a learning disability, autistic people, and those with brain injuries and complex needs across the UK."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "referrals@voyagecare.com",
+  "generic_email_url": "https://www.voyagecare.com/contact-us/",
+  "contact": {
+   "name": "Mike McKessar",
+   "designation": "Chief Executive Officer (CEO)",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.voyagecare.com/about-voyage-care/our-team/",
+   "evidence_quote": "Mike McKessar ... Chief Executive Officer (CEO)"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the Chief Executive Officer, he is the head of the organisation.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Orchard Healthcare Group",
+    "partner_country": "United Kingdom",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.voyagecare.com/service/supported-living-staffordshire/",
+    "evidence_quote": "Voyage Care acquires Orchard Healthcare Group",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "VoiceAbility",
+    "partner_country": "United Kingdom",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.voyagecare.com/community-wellbeing-service-for-people-receiving-support/",
+    "evidence_quote": "Your local advocacy service is provided by VoiceAbility.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 7,
+  "coverage_note": "The institution is a care provider rather than an educational institution, so no academic campuses or Erasmus partnerships are listed. Fiona White was not found in the provided evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.2,
+  "crawl_s": 12.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 183.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 197.8
+ }
+}
