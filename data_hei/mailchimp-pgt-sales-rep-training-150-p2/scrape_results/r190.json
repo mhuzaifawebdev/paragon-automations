@@ -1,0 +1,109 @@
+{
+ "row_id": "r190",
+ "scraped_at": "2026-12-21T17:42:22Z",
+ "contacts": {
+  "row_id": "r190",
+  "institution_name": "Dematic_ASEAN",
+  "institution_type": "unknown",
+  "official_website": "https://www.dematic.com/en-us/",
+  "country": {
+   "value": "Italy",
+   "source_url": "https://www.dematic.com/en-us/",
+   "evidence_quote": "Italy"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Michael Bradshaw",
+   "designation": "Vice President of Solution Development, Dematic Asia Pacific",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.dematic.com/en-us/insights/case-studies/lotte-chilsung-partners-with-dematic-to-achieve-landmark-automation-in-asias-beverage-logistics/",
+   "evidence_quote": "“This project goes beyond simple system installation,” said Michael Bradshaw, Vice President of Solution Development, Dematic Asia Pacific. “It’s a landmark in automation for the beverage industry and a result of our deep, collaborative relationship with Lotte Chilsung.”"
+  },
+  "alternates": [
+   {
+    "name": "Irfan Bharde",
+    "designation": "Vice President of Software Commercial Acceleration at Dematic",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.dematic.com/en-us/insights/articles/dematic-partnership-with-google-cloud/",
+    "evidence_quote": "Irfan Bharde - Vice President of Software Commercial Acceleration at Dematic",
+    "why_chosen": "Other role. Irfan Bharde is Vice President of Software Commercial Acceleration at Dematic."
+   }
+  ],
+  "rung": "Other role. Michael Bradshaw is Vice President of Solution Development for Dematic Asia Pacific.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lotte Chilsung",
+    "partner_country": "South Korea",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.dematic.com/en-us/insights/case-studies/lotte-chilsung-partners-with-dematic-to-achieve-landmark-automation-in-asias-beverage-logistics/",
+    "evidence_quote": "As consumer expectations shift toward speed, variety and flexibility, logistics operations across the beverage industry are under increasing pressure to evolve. In response, Lotte Chilsung, one of South Korea’s most iconic beverage producers, partnered with Dematic to develop the region’s first fully automated logistics facility dedicated to multi-product beverage distribution.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Google Cloud",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.dematic.com/en-us/insights/articles/dematic-partnership-with-google-cloud/",
+    "evidence_quote": "Dematic and Google Cloud leaders discuss why this partnership will transform the Supply Chain Industry",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Global Headquarters",
+    "city": "Atlanta",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.dematic.com/en-us/contact-us/global-directory/",
+    "evidence_quote": "Global Headquarters"
+   },
+   {
+    "campus_name": "Milano",
+    "city": "Cernusco sul Naviglio",
+    "country": "Italy",
+    "role": "branch",
+    "source_url": "https://www.dematic.com/en-us/contact-us/global-directory/",
+    "evidence_quote": "Milano"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution is a corporate entity (Dematic) rather than an educational university, and no formal academic mobility or Erasmus partner agreements are listed in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.6,
+  "crawl_s": 15.4,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 12.0,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 51.8,
+  "total_seconds": 81.0
+ }
+}
