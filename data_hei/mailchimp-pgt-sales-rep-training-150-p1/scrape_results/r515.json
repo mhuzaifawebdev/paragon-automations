@@ -1,0 +1,88 @@
+{
+ "row_id": "r515",
+ "scraped_at": "2026-12-21T17:00:54Z",
+ "contacts": {
+  "row_id": "r515",
+  "institution_name": "OVHcloud",
+  "institution_type": "unknown",
+  "official_website": "https://us.ovhcloud.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://us.ovhcloud.com/",
+   "evidence_quote": "United States, Canada, APAC, and European locations"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "media@us.ovhcloud.com",
+  "generic_email_url": "https://us.ovhcloud.com/about/contact/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "California Association of Realtors",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/",
+    "evidence_quote": "[California Association of Realtors]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Apex Hosting",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/",
+    "evidence_quote": "[Apex Hosting]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "OVH US LLC",
+    "city": "Reston",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://us.ovhcloud.com/about/contact/",
+    "evidence_quote": "11160-C1 South Lakes Drive"
+   },
+   {
+    "campus_name": "OVHcloud US",
+    "city": "Irving",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://us.ovhcloud.com/about/contact/",
+    "evidence_quote": "5030 Riverside Dr - Building 2"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "OVHcloud is a cloud service provider and commercial enterprise, not an educational institution, so no academic partners, study mobility programs, or academic contacts are present in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.4,
+  "crawl_s": 12.1,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 13.6,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 3,
+  "total_seconds": 183.7
+ }
+}
