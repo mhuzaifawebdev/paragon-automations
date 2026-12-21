@@ -1,0 +1,95 @@
+{
+ "row_id": "r555",
+ "scraped_at": "2026-12-16T19:16:26Z",
+ "contacts": {
+  "row_id": "r555",
+  "institution_name": "Genesys",
+  "institution_type": "unknown",
+  "official_website": "https://www.genesys.com/",
+  "country": {
+   "value": "Germany",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Germany"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "genesysce@genesys.com",
+  "generic_email_url": "https://www.genesys.com/global-offices",
+  "contact": {
+   "name": "Wafa Talha",
+   "designation": "Staff",
+   "designation_local": "",
+   "email": "wafa.talha@genesys.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Email: wafa.talha@genesys.com <wafa.talha@genesys.com>"
+  },
+  "alternates": [],
+  "rung": "Other role. Wafa Talha is a named staff member with a direct email address listed for the institution.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "Reused from batch ghl-pgt-professional-readiness-1500-p1 (scraped 2026-12-16). site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Meta",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "[Meta_lockup_positive primary_RGB]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Salesforce",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "[Salesforce_Corporate_Logo_RGB]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Genesys Cloud Services Germany GmbH",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "role": "branch",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Genesys Cloud Services Germany GmbH"
+   },
+   {
+    "campus_name": "Genesys Munich",
+    "city": "Munich",
+    "country": "Germany",
+    "role": "branch",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Brienner Str. 45/a-d, 80333"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "Genesys is a technology company, not an educational institution, so it does not have Erasmus+ partnerships or mobility programs. The evidence provides a list of global offices and strategic technology partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "total_seconds": 0,
+  "cost_usd_estimate": 0,
+  "ai_calls": 0,
+  "mode": "reused"
+ },
+ "reused_from": {
+  "batch": "ghl-pgt-professional-readiness-1500-p1",
+  "row_id": "r057"
+ }
+}
