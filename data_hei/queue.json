@@ -7656,7 +7656,7 @@
    "source": "GHL - ETS - Business English (1500)",
    "file_id": "1s0uX0plETtqxDkq7G6IVt9uCqlfDVxzCC5VWQAsrm88",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 499,
    "part": "2/2",
    "note": "Today's free AI allowance is used up.",
@@ -7664,17 +7664,30 @@
    "last_start": "2026-12-20T16:42:27Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 20,
+   "no_number": 490,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1lb45kqdcBKPFXgn5XqUuEpmO8SIVU2F8/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 204,
+   "finished": "2026-12-21T16:10:27Z",
+   "reason": "208 institutes, 154 with a contact"
   },
   {
    "batch": "mailchimp-pgt-sales-rep-training-150-p1",
    "source": "Mailchimp - PGT - Sales Rep Training (1500)",
    "file_id": "1U3lpiWymv3OrMzt_zDJbVjzgZ-EtBkq6MVpSIvXImBQ",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 998,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGT - Sales Rep Tra'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-21T16:10:27Z",
+   "last_start": "2026-12-21T16:10:27Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgt-sales-rep-training-150-p2",
@@ -8093,7 +8106,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-21T06:42:11Z",
+ "updated": "2026-12-21T16:10:27Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8482,6 +8495,9 @@
   "13ZBAr6qxM52ulJ6hwXWYIKhSFISAGv0gyWKIvUJiGDU",
   "1pej2JScvUqkDngbJCYOusz6616Xkr3YN7xWFoNlpjho",
   "1WjKdiUotHFph3DgLl-P1JgoPd22ik0UtK3P8QRiB5_8",
-  "1xRJC1RszxT2Oj-ig_51ynru3KCp471EGB1HdNI-pLoY"
+  "1xRJC1RszxT2Oj-ig_51ynru3KCp471EGB1HdNI-pLoY",
+  "1U6vel8PwzDZeE4_kAUFL-45y4K5BJIChWTHJda1qeDI",
+  "1SGyLBtOgHxinP2JuY7B5yGHZPCFnZNxtTJPt6Nc58l8",
+  "11u4jLzxbbh--4Z78wNrdiFCpvCn-ZG2eGR8HhPP6BBU"
  ]
 }
