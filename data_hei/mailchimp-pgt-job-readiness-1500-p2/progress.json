@@ -1,1 +1,70 @@
-{"batch": "mailchimp-pgt-job-readiness-1500-p2", "status": "running", "generated_at": "2026-12-22T14:30:25.680818+00:00", "total_rows": 499, "done": 0, "pending": 499, "chunk": 1, "total_chunks": 20, "confidence": {"high": 0, "medium": 0, "low": 0, "none": 0}, "recent": []}
+{
+ "batch": "mailchimp-pgt-job-readiness-1500-p2",
+ "status": "running",
+ "generated_at": "2026-12-22T14:31:00.112900+00:00",
+ "chunk": 2,
+ "total_chunks": 20,
+ "total_rows": 499,
+ "done": 311,
+ "pending": 188,
+ "elapsed_seconds": 32,
+ "eta_seconds": 35,
+ "cost_usd_so_far": 0.0,
+ "paid_search_usd": 0.0,
+ "paid_search_limit_usd": 0.0,
+ "paid_search_limit_reached": true,
+ "paid_searches": 0,
+ "search_failures": 0,
+ "haiku_fallback_calls": 0,
+ "cost_usd_projected_total": 0.0,
+ "ai_calls": 2,
+ "reader_mode": "free",
+ "fast_limit_usd": 15.0,
+ "provider": "gemini",
+ "chunk_size": 25,
+ "fast_reader": "paid Gemini",
+ "fast_reader_id": "gemini",
+ "fast_usd_per_institute": 0.015,
+ "fast_readers": [
+  {
+   "id": "gemini",
+   "name": "paid Gemini",
+   "usd_per_institute": 0.015
+  },
+  {
+   "id": "haiku",
+   "name": "Claude Haiku",
+   "usd_per_institute": 0.05
+  }
+ ],
+ "confidence": {
+  "high": 0,
+  "medium": 0,
+  "low": 77,
+  "none": 234
+ },
+ "partners_found": 1748,
+ "campuses_found": 119,
+ "recent": [
+  "r233",
+  "r234",
+  "r235",
+  "r237",
+  "r238",
+  "r239",
+  "r240",
+  "r241",
+  "r242",
+  "r243",
+  "r244",
+  "r245",
+  "r246",
+  "r247",
+  "r249",
+  "r253",
+  "r338",
+  "r461",
+  "r470",
+  "r491"
+ ]
+}
