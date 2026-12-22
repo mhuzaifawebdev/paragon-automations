@@ -1,0 +1,123 @@
+{
+ "row_id": "r850",
+ "scraped_at": "2026-12-22T12:36:23Z",
+ "contacts": {
+  "row_id": "r850",
+  "institution_name": "Genesys",
+  "institution_type": "unknown",
+  "official_website": "https://www.genesys.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Menlo Park, CA, 94025, United States"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "genesysce@genesys.com",
+  "generic_email_url": "https://www.genesys.com/global-offices",
+  "contact": {
+   "name": "Wafa Talha",
+   "designation": "Contact person",
+   "designation_local": "",
+   "email": "wafa.talha@genesys.com",
+   "office_email": "",
+   "phone": "+31 20 650 0000",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Email: wafa.talha@genesys.com <wafa.talha@genesys.com>"
+  },
+  "alternates": [],
+  "rung": "Other role. Wafa Talha is listed with a direct email address at the Amsterdam office of Genesys.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Amazon Web Services",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "Amazon Web Services",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Meta",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "Meta",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Salesforce",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "[Salesforce_Corporate_Logo_RGB]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ServiceNow",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "ServiceNow",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Menlo Park",
+    "city": "Menlo Park",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Menlo Park, CA, 94025, United States"
+   },
+   {
+    "campus_name": "Indianapolis",
+    "city": "Carmel",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Carmel, IN, 46032, United States"
+   },
+   {
+    "campus_name": "Zürich",
+    "city": "Zürich",
+    "country": "Switzerland",
+    "role": "international",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "8001 Zürich"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "Genesys is a technology company specializing in customer experience and contact center software platforms rather than an educational institution, so no academic mobility partners or educational contacts are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.6,
+  "crawl_s": 14.4,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.8,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 0.0,
+  "total_seconds": 31.6
+ }
+}
