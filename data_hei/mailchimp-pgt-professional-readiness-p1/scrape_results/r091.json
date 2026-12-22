@@ -1,0 +1,65 @@
+{
+ "row_id": "r091",
+ "scraped_at": "2026-12-22T12:01:26Z",
+ "contacts": {
+  "row_id": "r091",
+  "institution_name": "Trade Republic",
+  "institution_type": "unknown",
+  "official_website": "https://traderepublic.com/en-de",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Trade Republic Bank",
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://traderepublic.com/en-de",
+    "evidence_quote": "© Trade Republic Bank 2026Brunnenstraße 19-21, 10119 Berlin"
+   },
+   {
+    "campus_name": "Trade Republic Bank GmbH, Branch Austria",
+    "city": "Wien",
+    "country": "Austria",
+    "role": "branch",
+    "source_url": "https://traderepublic.com/de-at/partner",
+    "evidence_quote": "© Trade Republic Bank 2026Trade Republic Bank GmbH, Branch Austria 2025, Kärntner Ring 5-7, 1010 Wien, Österreich"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 6,
+  "coverage_note": "The evidence provided is for a financial institution and does not contain information regarding Erasmus+ partnerships or international mobility contacts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 9.8,
+  "thin_home": true,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 23.0
+ }
+}
