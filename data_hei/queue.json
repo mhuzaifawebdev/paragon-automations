@@ -7794,7 +7794,7 @@
    "source": "Mailchimp - PGT - Professional Readiness (1500)",
    "file_id": "1l_UpygiS1OHmG1kDcuN0G9Dr89_9Ox02o92YqvWfIWs",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 499,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7802,17 +7802,30 @@
    "last_start": "2026-12-22T12:41:09Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 20,
+   "no_number": 487,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1yJfoVjBml4A5rbRtqn6Fw3dIprIZ2Jk3/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 205,
+   "finished": "2026-12-22T13:01:48Z",
+   "reason": "210 institutes, 140 with a contact"
   },
   {
    "batch": "mailchimp-pgt-main-page-1500-p1",
    "source": "Mailchimp - PGT - Main Page (1500)",
    "file_id": "1JB7GPxUuMqwgYRmy8iwpYkEuS8mDMuRuHHviJAXxIpc",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1000,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGT - Main Page (15'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-22T13:01:48Z",
+   "last_start": "2026-12-22T13:01:48Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgt-main-page-1500-p2",
@@ -8171,7 +8184,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-22T12:41:09Z",
+ "updated": "2026-12-22T13:01:48Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
