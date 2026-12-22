@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgt-job-readiness-1500-p2",
  "status": "running",
- "generated_at": "2026-12-22T14:34:44.248857+00:00",
- "chunk": 4,
+ "generated_at": "2026-12-22T14:35:57.218453+00:00",
+ "chunk": 5,
  "total_chunks": 20,
  "total_rows": 499,
- "done": 359,
- "pending": 140,
- "elapsed_seconds": 184,
- "eta_seconds": 123,
+ "done": 383,
+ "pending": 116,
+ "elapsed_seconds": 218,
+ "eta_seconds": 26,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 4,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 11,
+ "ai_calls": 12,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,16 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 0,
+  "high": 1,
   "medium": 9,
-  "low": 148,
-  "none": 202
+  "low": 176,
+  "none": 197
  },
- "partners_found": 2781,
- "campuses_found": 751,
+ "partners_found": 3252,
+ "campuses_found": 945,
  "recent": [
-  "r453",
-  "r455",
   "r461",
   "r464",
   "r465",
@@ -55,6 +53,7 @@
   "r468",
   "r470",
   "r474",
+  "r476",
   "r482",
   "r485",
   "r486",
@@ -65,6 +64,7 @@
   "r495",
   "r496",
   "r497",
+  "r499",
   "r500"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/1hA7uzr34u_1fpyqdn6iI6WD1d6ofs6D8/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
