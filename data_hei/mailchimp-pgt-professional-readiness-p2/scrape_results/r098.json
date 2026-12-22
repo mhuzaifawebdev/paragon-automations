@@ -1,0 +1,131 @@
+{
+ "row_id": "r098",
+ "scraped_at": "2026-12-22T11:44:45Z",
+ "contacts": {
+  "row_id": "r098",
+  "institution_name": "OVHcloud",
+  "institution_type": "unknown",
+  "official_website": "https://us.ovhcloud.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://us.ovhcloud.com/",
+   "evidence_quote": "United States, Canada, APAC, and European locations"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "media@us.ovhcloud.com",
+  "generic_email_url": "https://us.ovhcloud.com/about/contact/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "Reused from batch mailchimp-pgt-sales-rep-coaching-men-p2 (scraped 2026-12-22). site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "ADFS",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/identity-access-management/",
+    "evidence_quote": "Seamlessly authenticate users by connecting your desired corporate directory, including ADFS, Azure AD, Google Workspace, and Okta, to your OVHcloud Control Panel.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Azure AD",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/identity-access-management/",
+    "evidence_quote": "Seamlessly authenticate users by connecting your desired corporate directory, including ADFS, Azure AD, Google Workspace, and Okta, to your OVHcloud Control Panel.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Google Workspace",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/identity-access-management/",
+    "evidence_quote": "Seamlessly authenticate users by connecting your desired corporate directory, including ADFS, Azure AD, Google Workspace, and Okta, to your OVHcloud Control Panel.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Okta",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/identity-access-management/",
+    "evidence_quote": "Seamlessly authenticate users by connecting your desired corporate directory, including ADFS, Azure AD, Google Workspace, and Okta, to your OVHcloud Control Panel.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Nutanix",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/key-management-service/",
+    "evidence_quote": "Nutanix® ready",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "VMware",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/key-management-service/",
+    "evidence_quote": "Full support for the Key Management Interoperability Protocol (KMIP) — the only major cloud KMS to offer it natively. Connect VMware®, Nutanix®, OpenStack®, or any KMIP-compatible application.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "OpenStack",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://us.ovhcloud.com/identity-security-operations/key-management-service/",
+    "evidence_quote": "Full support for the Key Management Interoperability Protocol (KMIP) — the only major cloud KMS to offer it natively. Connect VMware®, Nutanix®, OpenStack®, or any KMIP-compatible application.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Corporate headquarters",
+    "city": "Reston",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://us.ovhcloud.com/about/contact/",
+    "evidence_quote": "Reston, VA 20191"
+   },
+   {
+    "campus_name": "Dallas office",
+    "city": "Irving",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://us.ovhcloud.com/about/contact/",
+    "evidence_quote": "Dallas office"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 7,
+  "pages_read": 10,
+  "coverage_note": "OVHcloud is a cloud service provider and does not operate as an educational institution, therefore it has no Erasmus+ mobility programs or international academic partners. The listed partners are technology integrations for their cloud services.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "total_seconds": 0,
+  "cost_usd_estimate": 0,
+  "ai_calls": 0,
+  "mode": "reused"
+ },
+ "reused_from": {
+  "batch": "mailchimp-pgt-sales-rep-coaching-men-p2",
+  "row_id": "r102"
+ }
+}
