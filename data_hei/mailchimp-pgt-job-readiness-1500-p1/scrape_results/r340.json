@@ -1,0 +1,95 @@
+{
+ "row_id": "r340",
+ "scraped_at": "2026-12-22T14:09:22Z",
+ "contacts": {
+  "row_id": "r340",
+  "institution_name": "Rouje",
+  "institution_type": "unknown",
+  "official_website": "https://www.rouje.com/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.rouje.com/",
+   "evidence_quote": "France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Jérôme Basselier",
+   "designation": "Publication Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.rouje.com/pages/legal-notices",
+   "evidence_quote": "Le directeur de la publication est Jérôme Basselier."
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Jérôme Basselier is listed as the publication director of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Paris II Bachaumont",
+    "city": "Paris",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.rouje.com/",
+    "evidence_quote": "11 bis rue Bachaumont 75002 PARIS"
+   },
+   {
+    "campus_name": "Paris IV Turenne",
+    "city": "Paris",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.rouje.com/",
+    "evidence_quote": "16 Rue de Turenne 75004 PARIS"
+   },
+   {
+    "campus_name": "Paris XVI Victor Hugo",
+    "city": "Paris",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.rouje.com/",
+    "evidence_quote": "83 avenue Victor Hugo 75016 Paris"
+   },
+   {
+    "campus_name": "Bordeaux",
+    "city": "Bordeaux",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.rouje.com/",
+    "evidence_quote": "5 rue Jean Jacques Rousseau, 33000 Bordeaux"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The institution is a fashion and cosmetics brand (Rouje) rather than an educational establishment, so no academic partners or Erasmus-related staff contacts are listed in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.9,
+  "crawl_s": 6.7,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 3,
+  "email_search_s": 1.1,
+  "total_seconds": 46.8
+ }
+}
