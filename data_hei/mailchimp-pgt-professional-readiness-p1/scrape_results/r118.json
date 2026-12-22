@@ -1,0 +1,95 @@
+{
+ "row_id": "r118",
+ "scraped_at": "2026-12-22T12:05:57Z",
+ "contacts": {
+  "row_id": "r118",
+  "institution_name": "Fortnox",
+  "institution_type": "unknown",
+  "official_website": "https://www.fortnox.se/",
+  "country": {
+   "value": "Sweden",
+   "source_url": "https://www.fortnox.se/",
+   "evidence_quote": "Sverigeledande på webbaserad bokföring och fakturering | Fortnox"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "skola@fortnox.se",
+  "generic_email_url": "https://www.fortnox.se/kontakt",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Nyföretagarcentrum Sverige",
+    "partner_country": "Sweden",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.fortnox.se/om-fortnox/partners",
+    "evidence_quote": "Fortnox arbetar aktivt med olika partnerskap för att inspirera fler till att vilja bli företagare. Nyföretagarcentrum Sverige och Ung Företagsamhet är två goda exempel.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ung Företagsamhet",
+    "partner_country": "Sweden",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.fortnox.se/om-fortnox/partners",
+    "evidence_quote": "Fortnox arbetar aktivt med olika partnerskap för att inspirera fler till att vilja bli företagare. Nyföretagarcentrum Sverige och Ung Företagsamhet är två goda exempel.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Huvudkontor",
+    "city": "Växjö",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://www.fortnox.se/",
+    "evidence_quote": "Bollgatan 3B, Växjö"
+   },
+   {
+    "campus_name": "Fortnox Finans AB",
+    "city": "Malmö",
+    "country": "Sweden",
+    "role": "branch",
+    "source_url": "https://www.fortnox.se/kontakt/vara-kontor",
+    "evidence_quote": "Drottninggatan 34, Malmö"
+   },
+   {
+    "campus_name": "Fortnox AB",
+    "city": "Linköping",
+    "country": "Sweden",
+    "role": "branch",
+    "source_url": "https://www.fortnox.se/kontakt/vara-kontor",
+    "evidence_quote": "Platensgatan 8, Linköping"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "Fortnox is a software company, not an educational institution, and therefore does not have Erasmus+ partnerships. The evidence provides contact information for general support and business inquiries.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.7,
+  "crawl_s": 15.5,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 45.6
+ }
+}
