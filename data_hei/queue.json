@@ -7863,7 +7863,7 @@
    "source": "Mailchimp - PGT - Job Readiness (1500)",
    "file_id": "1cppmahheJX0F9WJxPtNs8vihb7Fi8zjHOaER8Tt92KM",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 996,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7871,17 +7871,30 @@
    "last_start": "2026-12-22T13:50:38Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 26,
+   "no_number": 979,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1dgyhShUQMR1xo-E3uJiHGpCsov2ATZkQ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 328,
+   "finished": "2026-12-22T14:29:09Z",
+   "reason": "336 institutes, 245 with a contact"
   },
   {
    "batch": "mailchimp-pgt-job-readiness-1500-p2",
    "source": "Mailchimp - PGT - Job Readiness (1500)",
    "file_id": "1cppmahheJX0F9WJxPtNs8vihb7Fi8zjHOaER8Tt92KM",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 499,
    "part": "2/2",
-   "note": "Read the sheet 'Mailchimp - PGT - Job Readiness'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-22T14:29:09Z",
+   "last_start": "2026-12-22T14:29:09Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgt-career-competency-1500-p1",
@@ -8210,7 +8223,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-22T13:50:38Z",
+ "updated": "2026-12-22T14:29:09Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
