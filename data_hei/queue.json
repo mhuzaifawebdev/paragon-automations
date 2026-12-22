@@ -7748,7 +7748,7 @@
    "source": "Mailchimp - PGT - Sales Rep Coaching-Mentoring (1500)",
    "file_id": "1V7ypH8SB8V2cFA5TwYjUmYXvm8ruSVCHCM6v3AVd7OM",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -7756,17 +7756,30 @@
    "last_start": "2026-12-22T11:38:08Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 19,
+   "no_number": 491,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1-UYPWjyEh0oG0nFVTddeK07Jsl_a31u1/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 258,
+   "finished": "2026-12-22T11:56:18Z",
+   "reason": "265 institutes, 187 with a contact"
   },
   {
    "batch": "mailchimp-pgt-professional-readiness-p1",
    "source": "Mailchimp - PGT - Professional Readiness (1500)",
    "file_id": "1l_UpygiS1OHmG1kDcuN0G9Dr89_9Ox02o92YqvWfIWs",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 996,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGT - Professional '."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-22T11:56:18Z",
+   "last_start": "2026-12-22T11:56:18Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgt-professional-readiness-p2",
@@ -8145,7 +8158,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-22T11:54:29Z",
+ "updated": "2026-12-22T11:56:18Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
