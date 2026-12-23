@@ -1,0 +1,78 @@
+{
+ "row_id": "r083",
+ "scraped_at": "2026-12-23T09:53:34Z",
+ "contacts": {
+  "row_id": "r083",
+  "institution_name": "Högskolan Väst",
+  "institution_type": "university",
+  "official_website": "https://www.hv.se/",
+  "country": {
+   "value": "Sweden",
+   "source_url": "https://www.hv.se/om-oss/kontakta-och-besoka/oppettider",
+   "evidence_quote": "6 juni, Sveriges nationaldag"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "international@hv.se",
+  "generic_email_url": "https://www.hv.se/om-oss/kontakta-och-besoka/oppettider/international-office",
+  "contact": {
+   "name": "Filippa Lindahl",
+   "designation": "Associate Professor",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.hv.se/",
+   "evidence_quote": "Docentföreläsning: Filippa Lindahl"
+  },
+  "alternates": [],
+  "rung": "Other role. Filippa Lindahl is listed as giving an associate professor lecture at the institution.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Högskolan Väst",
+    "city": "Trollhättan",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://www.hv.se/om-oss/kontakta-och-besoka",
+    "evidence_quote": "Högskolan Väst ligger i centrala Trollhättan. Vårt Servicecenter finns på entréplan i hus G och erbjuder service och stöd till studenter, besökare och medarbetare vid högskolan."
+   },
+   {
+    "campus_name": "Produktionstekniskt Centrum",
+    "city": "Trollhättan",
+    "country": "Sweden",
+    "role": "branch",
+    "source_url": "https://www.hv.se/om-oss/kontakta-och-besoka/hitta-ratt-pa-campus",
+    "evidence_quote": "PTC är en del av Högskolan Väst och finns på Innovatum-området i Trollhättan. Det drivs i samarbete med tillverkningsindustrin och Innovatum. Här finns ett labb i världsklass och vår forskningsmiljö Produktionsteknik Väst (PTV)."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "No partner institution names or agreements are listed in the provided text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 13.9,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.6,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 2.0,
+  "total_seconds": 27.2
+ }
+}
