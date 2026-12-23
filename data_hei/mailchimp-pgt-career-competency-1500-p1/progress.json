@@ -1,23 +1,23 @@
 {
  "batch": "mailchimp-pgt-career-competency-1500-p1",
  "status": "running",
- "generated_at": "2026-12-23T09:41:33.901861+00:00",
+ "generated_at": "2026-12-23T09:42:53.169933+00:00",
  "chunk": 3,
  "total_chunks": 40,
  "total_rows": 996,
- "done": 671,
- "pending": 325,
- "elapsed_seconds": 464,
- "eta_seconds": 1475,
+ "done": 676,
+ "pending": 320,
+ "elapsed_seconds": 544,
+ "eta_seconds": 1879,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 7,
+ "search_failures": 11,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 120,
+ "ai_calls": 129,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,19 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 17,
-  "medium": 3,
+  "high": 20,
+  "medium": 4,
   "low": 1,
-  "none": 650
+  "none": 651
  },
- "partners_found": 1085,
- "campuses_found": 58,
+ "partners_found": 1103,
+ "campuses_found": 68,
  "recent": [
-  "r012",
-  "r013",
-  "r014",
-  "r015",
-  "r016",
   "r017",
   "r018",
   "r019",
@@ -65,6 +60,11 @@
   "r029",
   "r030",
   "r031",
-  "r034"
+  "r032",
+  "r034",
+  "r036",
+  "r037",
+  "r038",
+  "r042"
  ]
 }
