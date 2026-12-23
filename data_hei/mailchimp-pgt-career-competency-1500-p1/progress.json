@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgt-career-competency-1500-p1",
  "status": "running",
- "generated_at": "2026-12-23T09:34:10.569555+00:00",
+ "generated_at": "2026-12-23T09:34:58.226844+00:00",
  "chunk": 2,
  "total_chunks": 40,
  "total_rows": 996,
- "done": 648,
- "pending": 348,
- "elapsed_seconds": 54,
- "eta_seconds": 1297,
+ "done": 650,
+ "pending": 346,
+ "elapsed_seconds": 102,
+ "eta_seconds": 2201,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 3,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 24,
+ "ai_calls": 27,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,18 +38,22 @@
   }
  ],
  "confidence": {
-  "high": 4,
+  "high": 6,
   "medium": 0,
   "low": 0,
   "none": 644
  },
- "partners_found": 139,
- "campuses_found": 10,
+ "partners_found": 166,
+ "campuses_found": 16,
  "recent": [
   "r002",
+  "r003",
+  "r004",
   "r005",
   "r006",
   "r007",
-  "r010"
+  "r008",
+  "r010",
+  "r011"
  ]
 }
