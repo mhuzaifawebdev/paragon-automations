@@ -1,0 +1,84 @@
+{
+ "row_id": "r204",
+ "scraped_at": "2026-12-23T10:34:45Z",
+ "contacts": {
+  "row_id": "r204",
+  "institution_name": "HOGSKOLEN I MOLDE",
+  "institution_type": "college",
+  "official_website": "https://www.himolde.no/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "post@himolde.no",
+  "generic_email_url": "https://www.himolde.no/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "DNT Romsdal",
+    "partner_country": "Norway",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.himolde.no/",
+    "evidence_quote": "Ti år med tilrettelagt friluftsliv - inkluderende suksessprosjekt mellom DNT Romsdal og vernepleierutdanningen",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Molde Campus",
+    "city": "Molde",
+    "country": "Norway",
+    "role": "main",
+    "source_url": "https://www.himolde.no/om/",
+    "evidence_quote": "Molde Campus"
+   },
+   {
+    "campus_name": "Campus Kristiansund",
+    "city": "Kristiansund",
+    "country": "Norway",
+    "role": "branch",
+    "source_url": "https://www.himolde.no/om/",
+    "evidence_quote": "Studiestedet vårt i Kristiansund er en del av Campus Kristiansund, Fosnagata 12, midt i sentrum."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides general institutional details and campus locations, but lacks a dedicated list of international Erasmus+ partner institutions and specific email addresses for administrative staff.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 7.5,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     141,
+     241
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 98.4
+ }
+}
