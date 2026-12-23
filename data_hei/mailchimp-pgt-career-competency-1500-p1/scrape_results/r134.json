@@ -1,0 +1,133 @@
+{
+ "row_id": "r134",
+ "scraped_at": "2026-12-23T10:10:16Z",
+ "contacts": {
+  "row_id": "r134",
+  "institution_name": "Lycée général et technologique Jean Condorcet",
+  "institution_type": "college",
+  "official_website": "https://www.lcondorcetbx.fr/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.lcondorcetbx.fr/",
+   "evidence_quote": "France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0332747g@ac-bordeaux.fr",
+  "generic_email_url": "https://www.lcondorcetbx.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "INALCO",
+    "partner_country": "France",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lcondorcetbx.fr/",
+    "evidence_quote": "Partenariat avec l’INALCO",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IES Maria Àngels Cardona",
+    "partner_country": "unknown",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.lcondorcetbx.fr/letablissement/ouverture-sur-linternational/erasmus-2/stage-erasmus-au-lycee-pour-ricardo-mercadal/",
+    "evidence_quote": "Ricardo Mercadal et sa professeure Francesca pour un stage en Erasmus au lycée du 22 mai au 18 juin dans le cadre d’un partenariat avec le lycée IES Maria Àngels Cardona.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erasmus+",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lcondorcetbx.fr/",
+    "evidence_quote": "Un partenariat privilégié avec Erasmus+",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "lycée IES Maria Àngels Cardona",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.lcondorcetbx.fr/letablissement/ouverture-sur-linternational/erasmus-2/stage-erasmus-au-lycee-pour-ricardo-mercadal/",
+    "evidence_quote": "Ricardo Mercadal et sa professeure Francesca pour un stage en Erasmus au lycée du 22 mai au 18 juin dans le cadre d’un partenariat avec le lycée IES Maria Àngels Cardona.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Aquitapro",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.lcondorcetbx.fr/wp-content/uploads/2021/05/Declaration-de-Politique-Erasmus.pdf",
+    "evidence_quote": "étudiants de CI et de SAM peuvent réaliser des stages longs à l’étranger dans le cadre du consortium Aquitapro auquel le lycée",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Bordeaux-Bristol",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lcondorcetbx.fr/wp-content/uploads/2021/05/Declaration-de-Politique-Erasmus.pdf",
+    "evidence_quote": "notamment grâce à l’association Bordeaux- Bristol dont la présidente enseigne dans l’établissement en Commerce International",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Condorcet",
+    "city": "Bordeaux",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.lcondorcetbx.fr/",
+    "evidence_quote": "Lycée Condorcet"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 8,
+  "coverage_note": "The evidence mentions a few partners such as INALCO and IES Maria Àngels Cardona, but no specific named staff contacts with direct email addresses were provided in the text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 54.7,
+  "crawl_s": 12.5,
+  "ai_calls": 4,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 20.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 3,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 96.2
+ }
+}
