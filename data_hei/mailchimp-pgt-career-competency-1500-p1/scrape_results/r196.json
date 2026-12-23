@@ -1,0 +1,125 @@
+{
+ "row_id": "r196",
+ "scraped_at": "2026-12-23T10:32:21Z",
+ "contacts": {
+  "row_id": "r196",
+  "institution_name": "NOVA UNIVERZA",
+  "institution_type": "university",
+  "official_website": "https://www.nova-uni.si/",
+  "country": {
+   "value": "Slovenija",
+   "source_url": "https://www.nova-uni.si/",
+   "evidence_quote": "Slovenija"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "international@nova-uni.si",
+  "generic_email_url": "https://www.nova-uni.si/mednarodno/erasmus-2/",
+  "contact": {
+   "name": "Peter Jambrek",
+   "designation": "Rector",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.nova-uni.si/univerza/o-novi-univerzi/kontakti/",
+   "evidence_quote": "Peter Jambrek, rektor Nove univerze"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Peter Jambrek is listed as the rector of Nova Univerza.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Pravni fakultet za privredu i pravosuđe",
+    "partner_country": "Serbia",
+    "partner_type": "university",
+    "mobility_type": "staff",
+    "source_url": "https://www.nova-uni.si/utrinki-erasmus-staff-izmenjava-v-novi-sad/",
+    "evidence_quote": "Inga Pikl in Suzana Dejić, sta se med 5. in 7. marcem 2025 udeležili Erasmus Staff izmenjave v Novem Sadu, kjer sta obiskali Pravni fakultet za privredu i pravosuđe. Začetni ogled fakultete in njenih prostorov je bil organiziran, da sta lahko takoj dobili občutek, kako fakulteta deluje na dnevni ravni. Z zaposlenimi na njihovi fakulteti sta si izmenjali znanja in dobre prakse, prav tako pa so razpravljali o izboljšavah in inovacijah, ki bi jih lahko uvedli na obeh institucijah. Vrhunec obiska je",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CMEPIUS",
+    "partner_country": "Slovenia",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.nova-uni.si/sodelovanje-v-studiji-campus-international-2025/",
+    "evidence_quote": "Nacionalne agencije v okviru programa Erasmus+ izvajajo študijo o osebnem razvoju, veščinah za trg dela in mednarodnosti v visokošolskem izobraževanju v letih 2025/2026. V ta namen so pred kratkim v sodelovanju s slovensko nacionalno agencijo CMEPIUS in FernUniversität v Hagnu začeli izvajati evropski raziskovalni projekt Campus International 2025, h kateremu vas vabimo.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "FernUniversität v Hagnu",
+    "partner_country": "Germany",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.nova-uni.si/sodelovanje-v-studiji-campus-international-2025/",
+    "evidence_quote": "Nacionalne agencije v okviru programa Erasmus+ izvajajo študijo o osebnem razvoju, veščinah za trg dela in mednarodnosti v visokošolskem izobraževanju v letih 2025/2026. V ta namen so pred kratkim v sodelovanju s slovensko nacionalno agencijo CMEPIUS in FernUniversität v Hagnu začeli izvajati evropski raziskovalni projekt Campus International 2025, h kateremu vas vabimo.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Nova univerza Rektorat",
+    "city": "Ljubljana",
+    "country": "Slovenija",
+    "role": "main",
+    "source_url": "https://www.nova-uni.si/",
+    "evidence_quote": "Mestni trg 23"
+   },
+   {
+    "campus_name": "New University International Department",
+    "city": "Nova Gorica",
+    "country": "Slovenia",
+    "role": "international",
+    "source_url": "https://www.nova-uni.si/en/activities/international-exchange/erasmus/information-for-incoming-students/contact-for-nomination-and-application-procedures/",
+    "evidence_quote": "Address: New University, Delpinova ulica 18/b, 5000 Nova Gorica, SI-Slovenia"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides extensive regulatory documents regarding Erasmus+ mobility and general contact emails for the International Office, but lacks an explicit partner university list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 14.2,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 130.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 4,
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     841,
+     980
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     981,
+     1060
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 163.6
+ }
+}
