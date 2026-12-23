@@ -1,1 +1,55 @@
-{"batch": "mailchimp-pgt-career-competency-1500-p1", "status": "running", "generated_at": "2026-12-23T09:33:13.659909+00:00", "total_rows": 996, "done": 0, "pending": 996, "chunk": 1, "total_chunks": 40, "confidence": {"high": 0, "medium": 0, "low": 0, "none": 0}, "recent": []}
+{
+ "batch": "mailchimp-pgt-career-competency-1500-p1",
+ "status": "running",
+ "generated_at": "2026-12-23T09:34:10.569555+00:00",
+ "chunk": 2,
+ "total_chunks": 40,
+ "total_rows": 996,
+ "done": 648,
+ "pending": 348,
+ "elapsed_seconds": 54,
+ "eta_seconds": 1297,
+ "cost_usd_so_far": 0.0,
+ "paid_search_usd": 0.0,
+ "paid_search_limit_usd": 0.0,
+ "paid_search_limit_reached": true,
+ "paid_searches": 0,
+ "search_failures": 3,
+ "haiku_fallback_calls": 0,
+ "cost_usd_projected_total": 0.0,
+ "ai_calls": 24,
+ "reader_mode": "free",
+ "fast_limit_usd": 15.0,
+ "provider": "gemini",
+ "chunk_size": 25,
+ "fast_reader": "paid Gemini",
+ "fast_reader_id": "gemini",
+ "fast_usd_per_institute": 0.015,
+ "fast_readers": [
+  {
+   "id": "gemini",
+   "name": "paid Gemini",
+   "usd_per_institute": 0.015
+  },
+  {
+   "id": "haiku",
+   "name": "Claude Haiku",
+   "usd_per_institute": 0.05
+  }
+ ],
+ "confidence": {
+  "high": 4,
+  "medium": 0,
+  "low": 0,
+  "none": 644
+ },
+ "partners_found": 139,
+ "campuses_found": 10,
+ "recent": [
+  "r002",
+  "r005",
+  "r006",
+  "r007",
+  "r010"
+ ]
+}
