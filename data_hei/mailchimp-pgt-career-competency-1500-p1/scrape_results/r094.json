@@ -1,0 +1,115 @@
+{
+ "row_id": "r094",
+ "scraped_at": "2026-12-23T09:58:56Z",
+ "contacts": {
+  "row_id": "r094",
+  "institution_name": "Carlow Institute of Further Education and Training",
+  "institution_type": "college",
+  "official_website": "https://www.findacourse.ie/",
+  "country": {
+   "value": "Ireland",
+   "source_url": "https://www.findacourse.ie/",
+   "evidence_quote": "Find courses and colleges in Ireland | Findacourse.ie"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Communications and Management Institute, CMI",
+    "partner_country": "Ireland",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://www.findacourse.ie/courses-ireland/diploma-in-strategic-logistics-and-transport-management/",
+    "evidence_quote": "Diploma in Strategic Logistics and Transport Management – Communications and Management Institute, CMI | Findacourse.ie",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IoSCM",
+    "partner_country": "England",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.findacourse.ie/courses-ireland/diploma-in-strategic-logistics-and-transport-management/",
+    "evidence_quote": "The IoSCM Level 6 Diploma in Strategic Logistics & Transport Management is designed for professionals aiming to lead strategic change and innovation across global logistics networks. This logistics and supply chain management course equips you with the skills to manage complex systems, align operations with business strategy, and implement cutting-edge technologies. If you want global recognition and advanced expertise, this internationally recognised Logistics and transport management diploma c",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Institute of Supply Chain Management (IOSCM)",
+    "partner_country": "England",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.findacourse.ie/courses-ireland/diploma-in-strategic-logistics-and-transport-management/",
+    "evidence_quote": "This IOSCM Diploma in Strategic Logistics and Transport Management course is awarded by the Institute of Supply Chain Management (IOSCM) and recognised on the RQF (England) to Level 6 which is comparable to NFQ Level 8 (Ireland). It is a qualification regulated by Ofqual (Office of Qualifications and Examinations Regulation).",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ProFi Fitness School",
+    "partner_country": "unknown",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.findacourse.ie/courses-ireland/tpmobility-benefits-of-foam-rolling-and-stretching/",
+    "evidence_quote": "PFS Mobility and Flexibility – ProFi Fitness School | Findacourse.ie",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence provided is a directory website (Findacourse.ie) that lists various colleges and courses, but it does not contain specific contact details, partner lists, or campus information for the Carlow Institute of Further Education and Training.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 30.7,
+  "ai_calls": 6,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 78.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 7,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     357
+    ],
+    "returned": 11,
+    "accepted": 4
+   }
+  ],
+  "total_seconds": 201.3
+ }
+}
