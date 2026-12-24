@@ -1,0 +1,112 @@
+{
+ "row_id": "r953",
+ "scraped_at": "2026-12-24T11:16:55Z",
+ "contacts": {
+  "row_id": "r953",
+  "institution_name": "Baringa Partners",
+  "institution_type": "unknown",
+  "official_website": "https://www.baringa.com/en/",
+  "country": {
+   "value": "Ireland",
+   "source_url": "https://www.baringa.com/en/people/experts/david-hatcher/",
+   "evidence_quote": "Ireland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Anne Bailey",
+   "designation": "Partner, expert in Energy and Resources",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.baringa.com/en/insights/australia-energy-network-of-the-future/",
+   "evidence_quote": "Anne Bailey ... Partner, expert in Energy and Resources"
+  },
+  "alternates": [
+   {
+    "name": "Kate Moss",
+    "designation": "Partner, expert in Pharmaceuticals and Life Sciences",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.baringa.com/en/insights/partnerships-pharma/",
+    "evidence_quote": "Kate Moss ... Partner, expert in Pharmaceuticals and Life Sciences",
+    "why_chosen": "Other role. Kate Moss is listed as a Partner and expert in Pharmaceuticals and Life Sciences."
+   },
+   {
+    "name": "Mike Wilks",
+    "designation": "Partner, expert in Energy Networks",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.baringa.com/en/industries/energy-resources/energy-networks/",
+    "evidence_quote": "Mike Wilks ... Partner, expert in Energy Networks",
+    "why_chosen": "Other role. Mike Wilks is listed as a Partner and expert in Energy Networks."
+   }
+  ],
+  "rung": "Other role. Anne Bailey is listed as a Partner and expert in Energy and Resources.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "ENA",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.baringa.com/en/insights/australia-energy-network-of-the-future/",
+    "evidence_quote": "Amid calls for standardisation, Baringa and the ENA created the first central industry platform to transform how low‑carbon device registrations are managed.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Cancer Research Horizons",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.baringa.com/en/insights/partnerships-pharma/",
+    "evidence_quote": "Baringa’s Josh Elliot is joined by Beatrice Lana, Strategic Alliance Executive from Cancer Research Horizons",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "PathAI",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.baringa.com/en/insights/partnerships-pharma/",
+    "evidence_quote": "Unlocking the value of Digital and AI partnerships for Biopharma: in conversation with PathAI",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "Baringa Partners is a management consultancy firm rather than an educational institution, so there are no academic campuses or Erasmus mobility programmes listed in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 15.4,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 33.0,
+  "mode": "gemini",
+  "contact_pass": 4,
+  "email_search_s": 1.1,
+  "total_seconds": 52.3
+ }
+}
