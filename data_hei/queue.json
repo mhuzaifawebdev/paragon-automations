@@ -8047,7 +8047,7 @@
    "source": "Mailchimp - PGR - Talent Pool 360 (1500)",
    "file_id": "1rya_Qc_Ar4sySJKfs80h21pftAnU1gvaQEeU_1c2dpk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 315,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -8055,17 +8055,30 @@
    "last_start": "2026-12-24T10:30:48Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 20,
+   "no_number": 305,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1F3L_IiV2TipNRd8GoXlWxjVc-lMh92Aw/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 145,
+   "finished": "2026-12-24T10:40:24Z",
+   "reason": "150 institutes, 111 with a contact"
   },
   {
    "batch": "mailchimp-pgr-talent-pool-360-1500-p2",
    "source": "Mailchimp - PGR - Talent Pool 360 (1500)",
    "file_id": "1rya_Qc_Ar4sySJKfs80h21pftAnU1gvaQEeU_1c2dpk",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 55,
    "part": "2/2",
-   "note": "Read the sheet 'Mailchimp - PGR - Talent Pool 3'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-24T10:40:24Z",
+   "last_start": "2026-12-24T10:40:24Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgr-man-power-needs-1500-p1",
@@ -8323,7 +8336,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-24T10:30:48Z",
+ "updated": "2026-12-24T10:40:24Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
