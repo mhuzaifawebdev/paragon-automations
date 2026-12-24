@@ -1,0 +1,105 @@
+{
+ "row_id": "r305",
+ "scraped_at": "2026-12-24T09:46:43Z",
+ "contacts": {
+  "row_id": "r305",
+  "institution_name": "Mach7 Physician & Patient Portal",
+  "institution_type": "unknown",
+  "official_website": "https://www.mach7t.com/",
+  "country": {
+   "value": "Canada",
+   "source_url": "https://www.mach7t.com/contact",
+   "evidence_quote": "103 Bauer Place, Suite 3, Waterloo, ON, Canada N2L 6B5"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@mach7t.com",
+  "generic_email_url": "https://www.mach7t.com/contact",
+  "contact": {
+   "name": "Teri Thomas",
+   "designation": "Chief Executive Officer and Managing Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.mach7t.com/leadership",
+   "evidence_quote": "Teri Thomas ... Chief Executive Officer and Managing Director"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the Chief Executive Officer and Managing Director, she is the primary leader of the organization.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Oracle",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mach7t.com/mach7-oci-enterprise-imaging",
+    "evidence_quote": "Mach7 on Oracle Cloud Infrastructure (OCI)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Amazon Web Services",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mach7t.com/partner-with-us",
+    "evidence_quote": "Amazon Web Services",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Microsoft Azure",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mach7t.com/partner-with-us",
+    "evidence_quote": "Microsoft Azure",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Mach7 Technologies, Inc.",
+    "city": "Burlington, VT",
+    "country": "USA",
+    "role": "main",
+    "source_url": "https://www.mach7t.com/contact",
+    "evidence_quote": "50 Lakeside Ave, PMB 82 Burlington, VT 05401"
+   },
+   {
+    "campus_name": "Mach7 Technologies",
+    "city": "Waterloo, ON",
+    "country": "Canada",
+    "role": "branch",
+    "source_url": "https://www.mach7t.com/contact",
+    "evidence_quote": "103 Bauer Place, Suite 3, Waterloo, ON, Canada N2L 6B5"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "Mach7 is a commercial technology company, not an educational institution, so it does not have Erasmus+ partnerships. The evidence provides a list of cloud platform partners and corporate office locations.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.2,
+  "crawl_s": 13.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 16.6
+ }
+}
