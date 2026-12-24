@@ -1,0 +1,123 @@
+{
+ "row_id": "r075",
+ "scraped_at": "2026-12-24T12:43:49Z",
+ "contacts": {
+  "row_id": "r075",
+  "institution_name": "LYCEE POLYVALENT JOSEPHINE BAKER",
+  "institution_type": "school",
+  "official_website": "https://lycee-josephine-baker.fr",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0281197z@ac-orleans-tours.fr",
+  "generic_email_url": "https://lycee-josephine-baker.fr/nous-contacter/",
+  "contact": {
+   "name": "Mme Isabelle ALARY-JEAN",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "02 58 40 01 30",
+   "source_url": "https://lycee-josephine-baker.fr/wp-content/uploads/organigramme-lycee-josephine-baker-dec26.pdf",
+   "evidence_quote": "Proviseure ... Mme Isabelle ALARY-JEAN"
+  },
+  "alternates": [
+   {
+    "name": "M. Christopher PARRA",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "02 58 40 01 30",
+    "source_url": "https://lycee-josephine-baker.fr/wp-content/uploads/organigramme-lycee-josephine-baker-dec26.pdf",
+    "evidence_quote": "Proviseur-adjoint ... M. Christopher PARRA",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the deputy principal of the institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). She is the principal and head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Century 21",
+    "partner_country": "Portugal",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://lycee-josephine-baker.fr/vie-du-lycee/programme-erasmus-2025/",
+    "evidence_quote": "Ce lundi 28 avril 2025, elles ont entamé leur période de formation en entreprise chez Century 21, où elles ont signé les documents Erasmus avant de commencer leur stage au sein de cette grande agence immobilière d’une vingtaine de collaborateurs.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Restos du Cœur",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-josephine-baker.fr",
+    "evidence_quote": "Ce projet est organisé par des éco-délégués en partenariat avec les Restos du Cœur et le club engagement du lycée.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ADESEA 28",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-josephine-baker.fr",
+    "evidence_quote": "[Le CVL organise une collecte de jouets, livres, jeux pour enfant du 07 décembre au 18 décembre pour l'ADESEA 28 (association départementale de sauvegarde de l'enfance et de l'adolescences).",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Joséphine Baker",
+    "city": "Hanches",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lycee-josephine-baker.fr/nous-contacter/",
+    "evidence_quote": "Lycée Joséphine Baker"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions student mobility programs like Erasmus+ to destinations such as Barcelona, Dublin, Portugal, and the UK, but does not provide a comprehensive partner institution list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 55.4,
+  "crawl_s": 18.6,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 83.4
+ }
+}
