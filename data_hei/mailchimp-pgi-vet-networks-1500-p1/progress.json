@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgi-vet-networks-1500-p1",
  "status": "running",
- "generated_at": "2026-12-24T12:32:44.378436+00:00",
+ "generated_at": "2026-12-24T12:33:20.582915+00:00",
  "chunk": 2,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 56,
- "pending": 944,
- "elapsed_seconds": 118,
- "eta_seconds": 5707,
+ "done": 59,
+ "pending": 941,
+ "elapsed_seconds": 154,
+ "eta_seconds": 6068,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 4,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 24,
+ "ai_calls": 27,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -41,10 +41,10 @@
   "high": 1,
   "medium": 4,
   "low": 0,
-  "none": 51
+  "none": 54
  },
- "partners_found": 66,
- "campuses_found": 10,
+ "partners_found": 69,
+ "campuses_found": 12,
  "recent": [
   "r001",
   "r002",
@@ -60,8 +60,11 @@
   "r012",
   "r013",
   "r014",
+  "r015",
   "r017",
+  "r020",
   "r021",
-  "r022"
+  "r022",
+  "r023"
  ]
 }
