@@ -1,0 +1,143 @@
+{
+ "row_id": "r226",
+ "scraped_at": "2026-12-24T10:20:29Z",
+ "contacts": {
+  "row_id": "r226",
+  "institution_name": "LeverX",
+  "institution_type": "unknown",
+  "official_website": "https://leverx.com/",
+  "country": {
+   "value": "Poland",
+   "source_url": "https://leverx.com/contact-us#offices",
+   "evidence_quote": "Poland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "contact-leverx@leverx.com",
+  "generic_email_url": "https://leverx.com/",
+  "contact": {
+   "name": "Henry Traverso",
+   "designation": "Director of Client Solutions",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://leverx.com/services/sap-implementation",
+   "evidence_quote": "Henry Traverso ... Director of Client Solutions"
+  },
+  "alternates": [
+   {
+    "name": "Michael McManaman",
+    "designation": "Principal Consultant",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://leverx.com/solutions/product-lifecycle-management",
+    "evidence_quote": "Michael McManaman ... Principal Consultant",
+    "why_chosen": "Other role. He is a named principal consultant at the institution."
+   }
+  ],
+  "rung": "Other role. He is a named director at the institution who is listed as a contact for SAP implementation services.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "SAP",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://leverx.com/",
+    "evidence_quote": "As an SAP Gold Partner, we provide access to resources and seasoned professionals, ensuring your project's reliability. Our expertise helps us tailor SAP solutions for your unique needs, optimizing ROI and efficiency.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "SAP AppHaus Network",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://leverx.com/",
+    "evidence_quote": "[AppHausNetwork]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AWS",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://leverx.com/",
+    "evidence_quote": "[aws-1]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Microsoft",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://leverx.com/",
+    "evidence_quote": "[microsoft-solutions-partner]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Google Cloud",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://leverx.com/",
+    "evidence_quote": "[google-partner]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Global Headquarters",
+    "city": "Miami",
+    "country": "USA",
+    "role": "main",
+    "source_url": "https://leverx.com/contact-us#offices",
+    "evidence_quote": "MIAMI • FL • USA"
+   },
+   {
+    "campus_name": "Wrocław Office",
+    "city": "Wrocław",
+    "country": "Poland",
+    "role": "branch",
+    "source_url": "https://leverx.com/contact-us#offices",
+    "evidence_quote": "Wrocław, Poland"
+   },
+   {
+    "campus_name": "Warszawa Office",
+    "city": "Warszawa",
+    "country": "Poland",
+    "role": "branch",
+    "source_url": "https://leverx.com/contact-us#offices",
+    "evidence_quote": "Warszawa, Poland"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "LeverX is a global system integrator and SAP consultancy, not an educational institution. It does not have Erasmus+ partnerships or mobility programs.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 10.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.9,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 14.7
+ }
+}
