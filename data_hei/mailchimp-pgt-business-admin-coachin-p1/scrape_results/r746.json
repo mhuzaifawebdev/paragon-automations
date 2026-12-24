@@ -1,0 +1,124 @@
+{
+ "row_id": "r746",
+ "scraped_at": "2026-12-24T10:00:15Z",
+ "contacts": {
+  "row_id": "r746",
+  "institution_name": "Parallels Access",
+  "institution_type": "unknown",
+  "official_website": "https://www.parallels.com/",
+  "country": {
+   "value": "Switzerland",
+   "source_url": "https://www.parallels.com/about/contact/",
+   "evidence_quote": "Global Headquarters - Switzerland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "partners@parallels.com",
+  "generic_email_url": "https://www.parallels.com/partners/",
+  "contact": {
+   "name": "Christa Quarles",
+   "designation": "Chief Executive Officer",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.parallels.com/about/leadership/",
+   "evidence_quote": "Christa Quarles ... Chief Executive Officer"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Christa Quarles is the Chief Executive Officer of Parallels.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Microsoft Azure",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-psp/",
+    "evidence_quote": "Azure Virtual Desktop integration",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Amazon Web Services",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-psp/",
+    "evidence_quote": "Enable your customers to leverage on-premises, hybrid, and public cloud deployments on Microsoft Azure, Amazon Web Services (AWS via EC2), Google Cloud, and more. Control all cloud services from a single pane of glass.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Google Cloud",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-psp/",
+    "evidence_quote": "Enable your customers to leverage on-premises, hybrid, and public cloud deployments on Microsoft Azure, Amazon Web Services (AWS via EC2), Google Cloud, and more. Control all cloud services from a single pane of glass.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "VMware",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-ext/",
+    "evidence_quote": "Parallels RAS is a VDI hypervisor-independent solution that enables organizations to mix and match different technologies such as Microsoft Hyper-V, VMware EXSi, Nutanix Acropolis (AHV), Scale Computing HC3, Microsoft Azure, Amazon EC2, and others.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Nutanix",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-ext/",
+    "evidence_quote": "Parallels RAS is a VDI hypervisor-independent solution that enables organizations to mix and match different technologies such as Microsoft Hyper-V, VMware EXSi, Nutanix Acropolis (AHV), Scale Computing HC3, Microsoft Azure, Amazon EC2, and others.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Scale Computing",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.parallels.com/products/ras/all-resources/datasheets/ras-datasheet-ext/",
+    "evidence_quote": "Parallels RAS is a VDI hypervisor-independent solution that enables organizations to mix and match different technologies such as Microsoft Hyper-V, VMware EXSi, Nutanix Acropolis (AHV), Scale Computing HC3, Microsoft Azure, Amazon EC2, and others.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Global Headquarters",
+    "city": "Schaffhausen",
+    "country": "Switzerland",
+    "role": "main",
+    "source_url": "https://www.parallels.com/about/contact/",
+    "evidence_quote": "Global Headquarters - Switzerland"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 10,
+  "coverage_note": "Parallels is a software company, not an educational institution, so it does not have Erasmus+ partnerships or academic campuses. The evidence provided focuses on business partnerships and product integrations.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.1,
+  "crawl_s": 11.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.1,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 15.5
+ }
+}
