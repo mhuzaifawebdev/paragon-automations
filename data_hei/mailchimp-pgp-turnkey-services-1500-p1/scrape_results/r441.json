@@ -1,0 +1,123 @@
+{
+ "row_id": "r441",
+ "scraped_at": "2026-12-24T12:00:16Z",
+ "contacts": {
+  "row_id": "r441",
+  "institution_name": "GIRO",
+  "institution_type": "unknown",
+  "official_website": "https://www.giro.ca/",
+  "country": {
+   "value": "CANADA",
+   "source_url": "https://www.giro.ca/en-ca/contact-us/",
+   "evidence_quote": "CANADA"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@giro.ca",
+  "generic_email_url": "https://www.giro.ca/en-ca/contact-us/",
+  "contact": {
+   "name": "Renée Touzin",
+   "designation": "President and CEO",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.giro.ca/en-ca/about-us/our-management-team/",
+   "evidence_quote": "Renée Touzin ... President and CEO"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Renée Touzin is the President and CEO of GIRO.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Moisson Montréal",
+    "partner_country": "Canada",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.giro.ca/",
+    "evidence_quote": "GIRO Takes Action to Support Moisson Montréal",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Osaka Metro",
+    "partner_country": "Japan",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.giro.ca/",
+    "evidence_quote": "Osaka Metro Takes a Major Step Forward in Crew Scheduling Automation with HASTUS",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "An Post",
+    "partner_country": "Ireland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.giro.ca/",
+    "evidence_quote": "Partnering with An Post to Lead Transformation",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Translink",
+    "partner_country": "Canada",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.giro.ca/",
+    "evidence_quote": "Metro Magazine Honors My Work - A Collaboration by GIRO, Translink & CMBC",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CMBC",
+    "partner_country": "Canada",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.giro.ca/",
+    "evidence_quote": "Metro Magazine Honors My Work - A Collaboration by GIRO, Translink & CMBC",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Head Office",
+    "city": "Montréal",
+    "country": "CANADA",
+    "role": "main",
+    "source_url": "https://www.giro.ca/en-ca/contact-us/",
+    "evidence_quote": "Head Office"
+   },
+   {
+    "campus_name": "Lyon Office",
+    "city": "Lyon",
+    "country": "FRANCE",
+    "role": "branch",
+    "source_url": "https://www.giro.ca/en-ca/contact-us/",
+    "evidence_quote": "Lyon Office"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The institution is a software company (GIRO Inc.) rather than an educational institution, so no Erasmus mobility or university partner lists exist.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.3,
+  "crawl_s": 13.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 16.9
+ }
+}
