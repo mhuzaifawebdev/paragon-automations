@@ -1,0 +1,88 @@
+{
+ "row_id": "r792",
+ "scraped_at": "2026-12-24T09:04:32Z",
+ "contacts": {
+  "row_id": "r792",
+  "institution_name": "Genesys",
+  "institution_type": "unknown",
+  "official_website": "https://www.genesys.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Menlo Park, CA, 94025, United States"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "genesysce@genesys.com",
+  "generic_email_url": "https://www.genesys.com/global-offices",
+  "contact": {
+   "name": "Wafa Talha",
+   "designation": "Office Contact",
+   "designation_local": "",
+   "email": "wafa.talha@genesys.com",
+   "office_email": "",
+   "phone": "+31 20 650 0000",
+   "source_url": "https://www.genesys.com/global-offices",
+   "evidence_quote": "Email: wafa.talha@genesys.com <wafa.talha@genesys.com>"
+  },
+  "alternates": [],
+  "rung": "Other role. Wafa Talha is a named staff member associated with a specific office location and email address.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Meta",
+    "partner_country": "United States",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "[Meta_lockup_positive primary_RGB]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Salesforce",
+    "partner_country": "United States",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.genesys.com/partners/global-strategic-alliances",
+    "evidence_quote": "[Salesforce_Corporate_Logo_RGB]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Genesys Headquarters",
+    "city": "Menlo Park",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.genesys.com/global-offices",
+    "evidence_quote": "Menlo Park, CA, 94025, United States"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "Genesys is a technology company, not an educational institution, so it does not have Erasmus+ mobility programs or academic partners. The evidence provides a list of global corporate offices and strategic technology partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.5,
+  "crawl_s": 29.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.0,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 32.4
+ }
+}
