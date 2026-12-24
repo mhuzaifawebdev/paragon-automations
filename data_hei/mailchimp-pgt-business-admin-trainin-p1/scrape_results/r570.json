@@ -1,0 +1,92 @@
+{
+ "row_id": "r570",
+ "scraped_at": "2026-12-24T08:59:44Z",
+ "contacts": {
+  "row_id": "r570",
+  "institution_name": "Custify",
+  "institution_type": "unknown",
+  "official_website": "https://www.custify.com/",
+  "country": {
+   "value": "Romania",
+   "source_url": "https://www.custify.com/contact",
+   "evidence_quote": "Bucharest, Romania"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "George Maicovschi",
+   "designation": "CTO",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.custify.com/about",
+   "evidence_quote": "George Maicovschi CTO"
+  },
+  "alternates": [
+   {
+    "name": "Irina Vatafu",
+    "designation": "Lead Customer Success Manager",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.custify.com/about",
+    "evidence_quote": "Irina Vatafu Lead Customer Success Manager",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the Lead Customer Success Manager and is featured as a primary contact for onboarding and support."
+   },
+   {
+    "name": "Philipp Wolf",
+    "designation": "CEO",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.custify.com/about",
+    "evidence_quote": "Philipp Wolf CEO",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the CEO and founder of the company."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). He is the CTO and a co-founder of the company.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Custify Office",
+    "city": "Bucharest",
+    "country": "Romania",
+    "role": "main",
+    "source_url": "https://www.custify.com/contact",
+    "evidence_quote": "Bucharest, Romania"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 7,
+  "coverage_note": "Custify is a software company, not an educational institution. No academic partnerships or Erasmus+ agreements are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 10.7,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 22.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 34.9
+ }
+}
