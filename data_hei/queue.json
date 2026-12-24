@@ -7932,7 +7932,7 @@
    "source": "Mailchimp - PGT - Career Competency (1500)",
    "file_id": "1Ijp6K02bbzOrjBv1-VEN1f8Jhe6Db-g0I1-zJRvdrzQ",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Today's free AI allowance is used up.",
@@ -7940,17 +7940,30 @@
    "last_start": "2026-12-23T10:54:35Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 18,
+   "no_number": 491,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1moOQnjOuTj06sZATVXvkyiNqTh-2ur_q/edit?usp=drivesdk&rtpof=true&sd=true",
+   "indexed": 100,
+   "finished": "2026-12-24T08:29:04Z",
+   "reason": "164 institutes, 65 with a contact"
   },
   {
    "batch": "mailchimp-pgt-business-admin-trainin-p1",
    "source": "Mailchimp - PGT - Business Admin Training (1500)",
    "file_id": "1cH50MjEIUd43svaI6LZRSksdf5puIcNC8gjpJDwdguI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGT - Business Admi'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-24T08:29:04Z",
+   "last_start": "2026-12-24T08:29:04Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgt-business-admin-trainin-p2",
@@ -8246,10 +8259,19 @@
    "rows": 500,
    "part": "4/4",
    "note": "Read the sheet 'All'. Sheets without institute rows were skipped: Summary."
+  },
+  {
+   "batch": "copy-of-erasmus-2026-database-organi",
+   "source": "Copy of Erasmus 2026 database organised - 22255 institutions 17-12-2026 - December 17, 1:02 PM",
+   "file_id": "16Lj_ccsG6-_7eV1BNMnq49yzhIwMlq12sfe1VAyl75s",
+   "added": "2026-12-24T08:29:04Z",
+   "state": "queued",
+   "rows": 9,
+   "note": "Read the sheet 'Summary'."
   }
  ],
  "paused": null,
- "updated": "2026-12-24T03:33:12Z",
+ "updated": "2026-12-24T08:29:04Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8644,6 +8666,8 @@
   "11u4jLzxbbh--4Z78wNrdiFCpvCn-ZG2eGR8HhPP6BBU",
   "1c_WpRVgVkZ9EIbRfaG0uV_ynt3uTx3N62SL9G0yfMOI",
   "106f4fCsj8wediMuZpc0OxrMlHu_tYe6bHrX7ocayFXs",
-  "1h9lIp1CU-_IPSB0M3nGkTQAObpdBr4wgZ3F_Glq2oAA"
+  "1h9lIp1CU-_IPSB0M3nGkTQAObpdBr4wgZ3F_Glq2oAA",
+  "1wnUFZ8F4JF1wry0jSF46MYVTWmqTUDVG8E6jDaE-iLM",
+  "16Lj_ccsG6-_7eV1BNMnq49yzhIwMlq12sfe1VAyl75s"
  ]
 }
