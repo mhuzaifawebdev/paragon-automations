@@ -8116,7 +8116,7 @@
    "source": "Mailchimp - PGR - Man Power Needs (1500)",
    "file_id": "1eCJO0qFw_IJt0X2jtZr44u2YPe5J68jATSau74VSLbo",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -8124,17 +8124,30 @@
    "last_start": "2026-12-24T11:17:50Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 23,
+   "no_number": 487,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1_3BWXy4ciL7oL6yqB66i86JbFRSgcSKJ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 218,
+   "finished": "2026-12-24T11:36:18Z",
+   "reason": "224 institutes, 153 with a contact"
   },
   {
    "batch": "mailchimp-pgp-turnkey-services-1500-p1",
    "source": "Mailchimp - PGP - Turnkey Services (1500)",
    "file_id": "1RgdEqb4tsnnB0Rq7DKU4FRKAoQ0pH7wQmpAuNNA5USw",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 998,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGP - Turnkey Servi'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-24T11:36:18Z",
+   "last_start": "2026-12-24T11:36:18Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgp-turnkey-services-1500-p2",
@@ -8362,7 +8375,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-24T11:17:50Z",
+ "updated": "2026-12-24T11:36:18Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
