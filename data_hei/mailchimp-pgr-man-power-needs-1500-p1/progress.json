@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgr-man-power-needs-1500-p1",
  "status": "running",
- "generated_at": "2026-12-24T10:51:21.273807+00:00",
- "chunk": 3,
+ "generated_at": "2026-12-24T10:52:47.821466+00:00",
+ "chunk": 4,
  "total_chunks": 40,
  "total_rows": 998,
- "done": 675,
- "pending": 323,
- "elapsed_seconds": 57,
- "eta_seconds": 102,
+ "done": 699,
+ "pending": 299,
+ "elapsed_seconds": 102,
+ "eta_seconds": 84,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 3,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 9,
+ "ai_calls": 12,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -40,13 +40,12 @@
  "confidence": {
   "high": 1,
   "medium": 93,
-  "low": 248,
-  "none": 333
+  "low": 280,
+  "none": 325
  },
- "partners_found": 1543,
- "campuses_found": 505,
+ "partners_found": 1683,
+ "campuses_found": 686,
  "recent": [
-  "r973",
   "r974",
   "r975",
   "r976",
@@ -65,6 +64,7 @@
   "r993",
   "r994",
   "r995",
-  "r997"
+  "r997",
+  "r998"
  ]
 }
