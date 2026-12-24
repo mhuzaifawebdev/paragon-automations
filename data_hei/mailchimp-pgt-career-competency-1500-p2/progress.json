@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgt-career-competency-1500-p2",
- "status": "running",
- "generated_at": "2026-12-24T08:26:47.376779+00:00",
- "chunk": 8,
+ "status": "done",
+ "generated_at": "2026-12-24T08:27:59.454012+00:00",
+ "chunk": 9,
  "total_chunks": 20,
  "total_rows": 500,
- "done": 496,
- "pending": 4,
- "elapsed_seconds": 1062,
- "eta_seconds": 42,
+ "done": 500,
+ "pending": 0,
+ "elapsed_seconds": 1095,
+ "eta_seconds": null,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 13,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 70,
+ "ai_calls": 77,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,18 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 6,
+  "high": 7,
   "medium": 109,
   "low": 195,
-  "none": 186
+  "none": 189
  },
- "partners_found": 2160,
- "campuses_found": 627,
+ "partners_found": 2169,
+ "campuses_found": 629,
  "recent": [
-  "r477",
-  "r478",
-  "r479",
-  "r480",
   "r481",
   "r482",
   "r483",
@@ -65,7 +61,11 @@
   "r493",
   "r494",
   "r495",
-  "r496"
+  "r496",
+  "r497",
+  "r498",
+  "r499",
+  "r500"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/1moOQnjOuTj06sZATVXvkyiNqTh-2ur_q/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
