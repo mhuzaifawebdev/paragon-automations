@@ -1,0 +1,136 @@
+{
+ "row_id": "r116",
+ "scraped_at": "2026-12-24T08:35:38Z",
+ "contacts": {
+  "row_id": "r116",
+  "institution_name": "Laserfiche",
+  "institution_type": "unknown",
+  "official_website": "https://www.laserfiche.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://www.laserfiche.com/",
+   "evidence_quote": "3443 Long Beach Blvd. Long Beach, CA 90807 United States"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Karl Chan",
+   "designation": "CEO",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.laserfiche.com/leadership/",
+   "evidence_quote": "Karl Chan ... CEO"
+  },
+  "alternates": [
+   {
+    "name": "Peter Wayman",
+    "designation": "President",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.laserfiche.com/leadership/",
+    "evidence_quote": "Peter Wayman ... President",
+    "why_chosen": "Principal / director (no Erasmus contact found). Peter Wayman is the President of Laserfiche."
+   },
+   {
+    "name": "Michael Allen",
+    "designation": "CTO",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.laserfiche.com/leadership/",
+    "evidence_quote": "Michael Allen ... CTO",
+    "why_chosen": "Other role. Michael Allen is the CTO of Laserfiche."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Karl Chan is the CEO of Laserfiche and is the most senior leader listed.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Boomi",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.laserfiche.com/partners/",
+    "evidence_quote": "Boomi",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Mulesoft",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.laserfiche.com/partners/",
+    "evidence_quote": "Mulesoft",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AWS",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.laserfiche.com/partners/",
+    "evidence_quote": "AWS",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Corporate Headquarters",
+    "city": "Long Beach",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://www.laserfiche.com/",
+    "evidence_quote": "3443 Long Beach Blvd. Long Beach, CA 90807 United States"
+   },
+   {
+    "campus_name": "Hong Kong Office",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "role": "international",
+    "source_url": "https://www.laserfiche.com/contact/",
+    "evidence_quote": "Hong Kong"
+   },
+   {
+    "campus_name": "Guadalajara Office",
+    "city": "Zapopan",
+    "country": "Mexico",
+    "role": "international",
+    "source_url": "https://www.laserfiche.com/contact/",
+    "evidence_quote": "Guadalajara"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "Laserfiche is a software company, not an educational institution, so it does not have Erasmus+ partnerships. The evidence lists technology alliance partners rather than academic mobility partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.2,
+  "crawl_s": 21.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 24.5
+ }
+}
