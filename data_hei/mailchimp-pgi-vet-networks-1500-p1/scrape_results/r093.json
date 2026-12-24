@@ -1,0 +1,75 @@
+{
+ "row_id": "r093",
+ "scraped_at": "2026-12-24T12:46:04Z",
+ "contacts": {
+  "row_id": "r093",
+  "institution_name": "SOLSKI CENTER CELJE",
+  "institution_type": "college",
+  "official_website": "https://www.sc-celje.si/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@sc-celje.si",
+  "generic_email_url": "https://www.sc-celje.si/",
+  "contact": {
+   "name": "Andreja Leskovar",
+   "designation": "Mobility Coordinator",
+   "designation_local": "",
+   "email": "andreja.leskovar@sc-celje.si",
+   "office_email": "",
+   "phone": "03 428 58 14",
+   "source_url": "https://www.sc-celje.si/splosno-solsko-izobrazevanje/",
+   "evidence_quote": "Koordinatorica mobilnosti: ... Andreja Leskovar"
+  },
+  "alternates": [],
+  "rung": "Mobility coordinator. Andreja Leskovar is explicitly stated as the mobility coordinator for general school education with direct contact details.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Tampere Vocational College Tredu",
+    "partner_country": "Finska",
+    "partner_type": "college",
+    "mobility_type": "staff",
+    "source_url": "https://www.sc-celje.si/prijavnica-osebje/",
+    "evidence_quote": "Gostiteljska organizacija/država: Tampere Vocational College Tredu, Finska",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Šolski center Celje",
+    "city": "Celje",
+    "country": "Slovenia",
+    "role": "main",
+    "source_url": "https://www.sc-celje.si/",
+    "evidence_quote": "Šolski center Celje"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists host organizations for specific staff and student mobilities such as Tampere Vocational College Tredu, but does not provide a comprehensive master list of all partner institutions. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 14.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 18.3
+ }
+}
