@@ -1,0 +1,101 @@
+{
+ "row_id": "r120",
+ "scraped_at": "2026-12-24T12:51:06Z",
+ "contacts": {
+  "row_id": "r120",
+  "institution_name": "vzw Katholiek Secundair Onderwijs Oudenaarde",
+  "institution_type": "school",
+  "official_website": "https://www.bernardusscholen.be/",
+  "country": {
+   "value": "België",
+   "source_url": "https://www.bernardusscholen.be/",
+   "evidence_quote": "Bernardusokan biedt een warm welkom aan anderstalige nieuwkomers die net in België zijn aangekomen en nog geen Nederlands spreken."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@bernardusscholen.be",
+  "generic_email_url": "https://www.bernardusscholen.be/",
+  "contact": {
+   "name": "Rik Van Welden",
+   "designation": "General Director",
+   "designation_local": "",
+   "email": "rik.vanwelden@bernardusscholen.be",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.bernardusscholen.be/index.php/ons-team/",
+   "evidence_quote": "Rik Van Welden ... Algemeen directeur"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Rik Van Welden is the general director of the institution and the primary contact for leadership inquiries.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Bernarduscollege",
+    "city": "Oudenaarde",
+    "country": "België",
+    "role": "branch",
+    "source_url": "https://www.bernardusscholen.be/",
+    "evidence_quote": "Bernarduscollege"
+   },
+   {
+    "campus_name": "Bernardustechnicum",
+    "city": "Oudenaarde",
+    "country": "België",
+    "role": "branch",
+    "source_url": "https://www.bernardusscholen.be/",
+    "evidence_quote": "Bernardustechnicum"
+   },
+   {
+    "campus_name": "Bernardusokan",
+    "city": "Oudenaarde",
+    "country": "België",
+    "role": "branch",
+    "source_url": "https://www.bernardusscholen.be/",
+    "evidence_quote": "Bernardusokan"
+   },
+   {
+    "campus_name": "Bernardusdriesprong",
+    "city": "Oudenaarde",
+    "country": "België",
+    "role": "branch",
+    "source_url": "https://www.bernardusscholen.be/",
+    "evidence_quote": "Bernardusdriesprong"
+   },
+   {
+    "campus_name": "Bernardusvija",
+    "city": "Oudenaarde",
+    "country": "België",
+    "role": "branch",
+    "source_url": "https://www.bernardusscholen.be/",
+    "evidence_quote": "Bernardusvija"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides contact details for the school group's leadership team and addresses for its various schools, but there is no mention of international mobility partners or Erasmus agreements. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.4,
+  "crawl_s": 8.3,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 21.2,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 31.9
+ }
+}
