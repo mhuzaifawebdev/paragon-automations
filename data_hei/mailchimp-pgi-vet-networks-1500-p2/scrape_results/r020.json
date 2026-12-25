@@ -1,0 +1,96 @@
+{
+ "row_id": "r020",
+ "scraped_at": "2026-12-25T17:55:55Z",
+ "contacts": {
+  "row_id": "r020",
+  "institution_name": "Johann-Georg-Doertenbach-Schule",
+  "institution_type": "school",
+  "official_website": "https://www.jgds-calw.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kontakt@jgds-calw.de",
+  "generic_email_url": "https://www.jgds-calw.de/",
+  "contact": {
+   "name": "Frank Eckert",
+   "designation": "Deputy Headmaster",
+   "designation_local": "",
+   "email": "eckert.f@jgds-calw.de",
+   "office_email": "",
+   "phone": "07051 / 965-100",
+   "source_url": "https://www.jgds-calw.de/das-team/unsere-schulleitung/",
+   "evidence_quote": "Frank Eckert ... Stellvertretender Schulleiter TG"
+  },
+  "alternates": [
+   {
+    "name": "Michael Niedoba",
+    "designation": "Headmaster",
+    "designation_local": "",
+    "email": "niedoba.m@jgds-calw.de",
+    "office_email": "",
+    "phone": "07051 / 965-100",
+    "source_url": "https://www.jgds-calw.de/das-team/unsere-schulleitung/",
+    "evidence_quote": "Michael Niedoba ... Schulleiter",
+    "why_chosen": "Principal / director (no Erasmus contact found). Michael Niedoba is the head of the institution and actively participates in international school partnerships."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Frank Eckert is listed as the deputy head of the institution and is currently on file as the contact person.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lycée Hôtelier Alexandre Dumas",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.jgds-calw.de/calw-begruendet-deutsch-franzoesische-schulpartnerschaft/",
+    "evidence_quote": "Am Donnerstag, 05.03.2026, machten sich 18 Schülerinnen und Schüler der Hotel- und Gaststättenabteilung der Johann-Georg-Doertenbach-Schule auf, um das Lycée Hôtelier Alexandre Dumas in Illkirch-Graffenstaden zu besuchen. Nachdem die französischen Schülerinnen und Schüler im November in Calw zu Gast gewesen waren, galt es nun, die französische Schule kennenzulernen. Begleitet wurden die deutschen Auszubildenden von ihrem Schulleiter Michael Niedoba, der Französischlehrerin Jennifer Müller und de",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lycée Alexandre Dumas",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.jgds-calw.de/deutsch-franzoesische-gastronomie-kooperation-auf-dem-wimberg/",
+    "evidence_quote": "In der ersten Novemberwoche empfing die Johann-Georg-Doertenbach-Schule Calw 19 SchülerInnen des Lycée Alexandre Dumas aus Illkirch-Graffenstaden, Frankreich, auf dem Calwer Wimberg zu einer deutsch-französischen Kooperationsveranstaltung.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Johann-Georg-Doertenbach-Schule Calw",
+    "city": "Calw",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.jgds-calw.de/",
+    "evidence_quote": "Johann-Georg-Doertenbach-Schule Calw"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence documents a specific school partnership with a French institution, but does not provide a comprehensive list of all Erasmus+ or international partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.4,
+  "crawl_s": 13.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 18.4
+ }
+}

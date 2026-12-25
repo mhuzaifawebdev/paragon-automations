@@ -1,0 +1,108 @@
+{
+ "row_id": "r021",
+ "scraped_at": "2026-12-25T17:56:00Z",
+ "contacts": {
+  "row_id": "r021",
+  "institution_name": "Berufsbildende Schule Wissen",
+  "institution_type": "college",
+  "official_website": "https://www.bbs-wissen.de/de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@bbs-wissen.de",
+  "generic_email_url": "https://www.bbs-wissen.de/de/",
+  "contact": {
+   "name": "Jochen Wilhelmi",
+   "designation": "Deputy Headmaster",
+   "designation_local": "",
+   "email": "jwilhelmi@bbs-wissen.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.bbs-wissen.de/de/ueber_uns/schul-abteilungsleitung/",
+   "evidence_quote": "Jochen Wilhelmi ... stellv. Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Annette Schimmel",
+    "designation": "Second Deputy Headmistress",
+    "designation_local": "",
+    "email": "aschimmel@bbs-wissen.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.bbs-wissen.de/de/ueber_uns/schul-abteilungsleitung/",
+    "evidence_quote": "Annette Schimmel ... zweite stellv. Schulleiterin",
+    "why_chosen": "Other role. Annette Schimmel is the second deputy headmistress of the school."
+   },
+   {
+    "name": "Katrin Witscher",
+    "designation": "Head of Department",
+    "designation_local": "",
+    "email": "kwitscher@bbs-wissen.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.bbs-wissen.de/de/ueber_uns/schul-abteilungsleitung/",
+    "evidence_quote": "Katrin Witscher ... Abteilungsleitung",
+    "why_chosen": "Other role. Katrin Witscher is a head of department at the school."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. Jochen Wilhelmi is the deputy headmaster of the school.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Berufsschulen \"Oppelner Piasten\" Krapkowice",
+    "partner_country": "Polen",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bbs-wissen.de/de/qm/partnerschaften/krapkowice/",
+    "evidence_quote": "Schulpartnerschaft mit den Berufsschulen \"Oppelner Piasten\" Krapkowice (Polen)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "MCAST",
+    "partner_country": "Malta",
+    "partner_type": "college",
+    "mobility_type": "study",
+    "source_url": "https://www.bbs-wissen.de/de/qm/partnerschaften/malta/",
+    "evidence_quote": "Gruppenfoto vor dem Eingang des MCAST",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Berufsbildende Schule Wissen",
+    "city": "Wissen",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.bbs-wissen.de/de/",
+    "evidence_quote": "Berufsbildende Schule Wissen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The Erasmus page indicates that the section is currently under revision, meaning specific active Erasmus partnership agreements might not be fully listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.8,
+  "crawl_s": 15.0,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "contact_pass": 4,
+  "email_search_s": 0.0,
+  "total_seconds": 22.9
+ }
+}
