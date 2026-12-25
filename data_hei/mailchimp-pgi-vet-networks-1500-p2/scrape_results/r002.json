@@ -1,0 +1,108 @@
+{
+ "row_id": "r002",
+ "scraped_at": "2026-12-25T17:54:40Z",
+ "contacts": {
+  "row_id": "r002",
+  "institution_name": "Marianum Hegne - Zentrum für Bildung und Erziehung gGmbH",
+  "institution_type": "school",
+  "official_website": "https://www.marianum-hegne.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@marianum-hegne.de",
+  "generic_email_url": "https://www.marianum-hegne.de/",
+  "contact": {
+   "name": "Constanze Ott",
+   "designation": "Head of School / Managing Director",
+   "designation_local": "",
+   "email": "cott@marianum-hegne.de",
+   "office_email": "",
+   "phone": "+49 7533 807 612",
+   "source_url": "https://www.marianum-hegne.de/kollegium-mitarbeiterschaft/",
+   "evidence_quote": "Constanze Ott ... Schulleitung / Geschäftsführung"
+  },
+  "alternates": [
+   {
+    "name": "Valentin Gairhos",
+    "designation": "Deputy Head of School / Head of Realschule",
+    "designation_local": "",
+    "email": "vgairhos@marianum-hegne.de",
+    "office_email": "",
+    "phone": "+49 7533 807 600",
+    "source_url": "https://www.marianum-hegne.de/kollegium-mitarbeiterschaft/",
+    "evidence_quote": "Valentin Gairhos ... Stellvertretende Schulleitung / Leitung Realschule",
+    "why_chosen": "Principal / director (no Erasmus contact found). Valentin Gairhos serves as the deputy head of the institution and head of the Realschule."
+   },
+   {
+    "name": "Gerlinde Laube",
+    "designation": "School Secretary for Gymnasium",
+    "designation_local": "",
+    "email": "glaube@marianum-hegne.de",
+    "office_email": "",
+    "phone": "+49 7533 807 611",
+    "source_url": "https://www.marianum-hegne.de/kollegium-mitarbeiterschaft/",
+    "evidence_quote": "Gerlinde Laube ... Schulsekretärin für Gymnasium",
+    "why_chosen": "Secretary / administration (last resort). Gerlinde Laube is a named school secretary handling administrative inquiries."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Constanze Ott is the head of the institution and managing director, making her the primary leadership contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Schule Don Bosco in Landser",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.marianum-hegne.de/partnerschule-aus-dem-elsass/",
+    "evidence_quote": "Begegnungstag in Hegne und Konstanz stärkt die Partnerschaft zwischen dem Marianum Hegne und der Schule Don Bosco in Landser",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Marianum – Zentrum für Bildung und Erziehung",
+    "city": "Allensbach-Hegne",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.marianum-hegne.de/",
+    "evidence_quote": "78476 Allensbach-Hegne"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence provides information on local school types, administration contacts, and a specific partnership with Schule Don Bosco in Landser, but does not list a comprehensive international partner network.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.1,
+  "crawl_s": 12.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.9,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 19.5
+ }
+}

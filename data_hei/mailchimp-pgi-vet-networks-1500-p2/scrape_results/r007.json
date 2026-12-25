@@ -1,0 +1,92 @@
+{
+ "row_id": "r007",
+ "scraped_at": "2026-12-25T17:54:46Z",
+ "contacts": {
+  "row_id": "r007",
+  "institution_name": "Arbeiter-Samariter-Bund Baden-Württemberg e.V.",
+  "institution_type": "unknown",
+  "official_website": "https://www.asb-bw.de/startseite",
+  "country": {
+   "value": "Baden-Württemberg",
+   "source_url": "https://www.asb-bw.de/startseite",
+   "evidence_quote": "In Baden-Württemberg."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@asb-bw.de",
+  "generic_email_url": "https://www.asb-bw.de/startseite",
+  "contact": {
+   "name": "Lars-Ejnar Sterley",
+   "designation": "State Managing Director",
+   "designation_local": "",
+   "email": "sterley@asb-bw.de",
+   "office_email": "",
+   "phone": "0711 44013-100",
+   "source_url": "https://www.asb-bw.de/kontakt/ansprechpersonen",
+   "evidence_quote": "Lars-Ejnar Sterley ... Landesgeschäftsführer"
+  },
+  "alternates": [
+   {
+    "name": "Daniel Groß",
+    "designation": "Deputy State Managing Director",
+    "designation_local": "",
+    "email": "gross@asb-bw.de",
+    "office_email": "",
+    "phone": "0711 44013-210",
+    "source_url": "https://www.asb-bw.de/kontakt/ansprechpersonen",
+    "evidence_quote": "Daniel Groß ... stv. Landesgeschäftsführer",
+    "why_chosen": "Other role. Daniel Groß serves as the Deputy State Managing Director within the management team."
+   },
+   {
+    "name": "Nicole Hauschild",
+    "designation": "Head of Inpatient Care",
+    "designation_local": "",
+    "email": "hauschild@asb-bw.de",
+    "office_email": "",
+    "phone": "0711 44013-150",
+    "source_url": "https://www.asb-bw.de/kontakt/ansprechpersonen",
+    "evidence_quote": "Nicole Hauschild ... Leitung stationäre Pflege",
+    "why_chosen": "Other role. Nicole Hauschild is a named departmental head responsible for inpatient care."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Lars-Ejnar Sterley is the State Managing Director of the organisation and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini. 8 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Landesgeschäftsstelle",
+    "city": "Stuttgart",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.asb-bw.de/startseite",
+    "evidence_quote": "70619 Stuttgart"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 6,
+  "coverage_note": "The institution is a welfare and relief association rather than a university or school, so no academic partner institutions or Erasmus agreements are listed in the evidence. 8 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.2,
+  "crawl_s": 18.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 22.9
+ }
+}
