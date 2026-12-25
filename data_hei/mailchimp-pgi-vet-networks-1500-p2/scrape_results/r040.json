@@ -1,0 +1,69 @@
+{
+ "row_id": "r040",
+ "scraped_at": "2026-12-25T17:59:09Z",
+ "contacts": {
+  "row_id": "r040",
+  "institution_name": "Stichting Grafisch Lyceum Rotterdam",
+  "institution_type": "college",
+  "official_website": "https://www.glr.nl/",
+  "country": {
+   "value": "Rotterdam",
+   "source_url": "https://www.glr.nl/contact",
+   "evidence_quote": "Het Grafisch Lyceum Rotterdam (GLR) heeft twee locaties: het mbo aan de Heer Bokelweg 255 en het VMBO voor Vormgeven en Media aan de Lloydstraat 35 in Rotterdam."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@glr.nl",
+  "generic_email_url": "https://www.glr.nl/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Heer Bokelweg",
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "role": "main",
+    "source_url": "https://www.glr.nl/contact",
+    "evidence_quote": "Het Grafisch Lyceum Rotterdam (GLR) heeft twee locaties: het mbo aan de Heer Bokelweg 255 en het VMBO voor Vormgeven en Media aan de Lloydstraat 35 in Rotterdam."
+   },
+   {
+    "campus_name": "Lloydstraat",
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "role": "branch",
+    "source_url": "https://www.glr.nl/contact",
+    "evidence_quote": "Het Grafisch Lyceum Rotterdam (GLR) heeft twee locaties: het mbo aan de Heer Bokelweg 255 en het VMBO voor Vormgeven en Media aan de Lloydstraat 35 in Rotterdam."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides contact information for general inquiries, specific study programs, and the executive board, but does not list any international partner institutions or Erasmus agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 13.2,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "total_seconds": 66.8
+ }
+}
