@@ -1,0 +1,84 @@
+{
+ "row_id": "r776",
+ "scraped_at": "2026-12-25T17:18:23Z",
+ "contacts": {
+  "row_id": "r776",
+  "institution_name": "Theodor Frey Schule kaufmännische und gewerbliche Schule",
+  "institution_type": "college",
+  "official_website": "https://tfse.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "e.weber@tfse.de",
+  "generic_email_url": "https://tfse.de/",
+  "contact": {
+   "name": "Rüdiger Jörder",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "r.jörder@tfse.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://tfse.de/",
+   "evidence_quote": "Rüdiger Jörder, Schulleiter"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Rüdiger Jörder is the principal of the institution and is explicitly mentioned as a contact for Erasmus+ activities.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Gjøvik school",
+    "partner_country": "Norway",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://tfse.de/category/erasmus/",
+    "evidence_quote": "Eberbach. Vergangene Woche durfte die Theodor-Frey-Schule Eberbach (TFSE) drei Lehrkräfte unserer norwegischen Partnerschule aus Gjøvik begrüßen. Im Rahmen eines EU finanzierten Erasmus+ Job-Shadowings verbrachten die Gäste ein paar abwechslungsreiche und […]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "BS2 Linz",
+    "partner_country": "Austria",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://tfse.de/category/erasmus/",
+    "evidence_quote": "Diese Woche waren die Zimmereitechniker (4. Lehrjahr) gemeinsam mit ihrem Lehrer Johannes Lindtner von unserer Erasmus-Partnerschule BS2 aus Linz in Österreich zu Gast an der Theodor-Frey-Schule. Ziel des Austauschprogramms ist […]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Theodor-Frey-Schule",
+    "city": "Eberbach",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://tfse.de/",
+    "evidence_quote": "Theodor-Frey-Schule Eberbach, Rhein-Neckar-Kreis, Odenwald mit Berufskollegs und Wirtschaftsoberschule – Weiterführende Schule im Rhein-Neckarkreis zwischen Mosbach, Sinsheim und Heidelberg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution does not provide a comprehensive list of all Erasmus+ partners, only mentioning specific schools in Norway and Austria in news articles. No dedicated international office contact is listed, so school leadership and project-involved teachers were selected.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.1,
+  "crawl_s": 14.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 13.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 32.7
+ }
+}
