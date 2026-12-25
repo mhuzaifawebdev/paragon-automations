@@ -1,0 +1,88 @@
+{
+ "row_id": "r659",
+ "scraped_at": "2026-12-25T17:02:31Z",
+ "contacts": {
+  "row_id": "r659",
+  "institution_name": "Ceglédi Szakképzési Centrum",
+  "institution_type": "college",
+  "official_website": "https://ceglediszc.hu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ugyfelszolgalat@ceglediszc.hu",
+  "generic_email_url": "https://ceglediszc.hu/",
+  "contact": {
+   "name": "Buncsák Gábor",
+   "designation": "General Director",
+   "designation_local": "",
+   "email": "foigazgato@ceglediszc.hu",
+   "office_email": "",
+   "phone": "+36 53 789 934",
+   "source_url": "https://ceglediszc.hu/alapadatok/munkatarsak",
+   "evidence_quote": "Buncsák Gábor ... Főigazgató"
+  },
+  "alternates": [
+   {
+    "name": "Szabadi Zoltán",
+    "designation": "Deputy General Director",
+    "designation_local": "",
+    "email": "szakmaigh@ceglediszc.hu",
+    "office_email": "",
+    "phone": "+36 70 1976 382",
+    "source_url": "https://ceglediszc.hu/alapadatok/munkatarsak",
+    "evidence_quote": "Szabadi Zoltán ... főigazgató-helyettes",
+    "why_chosen": "Principal / director (no Erasmus contact found). Szabadi Zoltán serves as the Deputy General Director of the institution."
+   },
+   {
+    "name": "Kiss Erzsébet",
+    "designation": "Head of Economic Affairs",
+    "designation_local": "",
+    "email": "gazdasagi.vezeto@ceglediszc.hu",
+    "office_email": "",
+    "phone": "+36 70 1976 381",
+    "source_url": "https://ceglediszc.hu/alapadatok/munkatarsak",
+    "evidence_quote": "Kiss Erzsébet ... gazdasági vezető",
+    "why_chosen": "Secretary / administration (last resort). Kiss Erzsébet manages economic and financial administration for the institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Buncsák Gábor is the General Director of the institution and the primary administrative contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ceglédi Szakképzési Centrum",
+    "city": "Cegléd",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://ceglediszc.hu/",
+    "evidence_quote": "A szakképzési centrum Cegléden, Monoron, Nagykátán, Gyömrőn, Kistarcsán több szakmát kínál, technikumi és szakképző iskolai képzések keretében."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides institutional administrative contacts, campus locations, and mentions mobility activities in Greece, but no explicit partner institution list or specific international coordinator is detailed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.6,
+  "crawl_s": 7.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 16.6
+ }
+}
