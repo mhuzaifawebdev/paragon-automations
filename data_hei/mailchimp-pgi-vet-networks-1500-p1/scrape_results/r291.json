@@ -1,0 +1,94 @@
+{
+ "row_id": "r291",
+ "scraped_at": "2026-12-25T15:36:20Z",
+ "contacts": {
+  "row_id": "r291",
+  "institution_name": "Lycée Polyvalent Hôtelier La Rochelle",
+  "institution_type": "school",
+  "official_website": "https://lycee-hotelier.fr",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Nathalie Hameury",
+   "designation": "English teacher, referent Aquitapro and Envolpro",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://lycee-hotelier.fr/travailler-a-letranger-6-mois-dans-le-cadre-derasmus/",
+   "evidence_quote": "Mme Hameury Nathalie, référente Aquitapro et Envolpro, professeure d’anglais."
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). She is explicitly identified as the contact for Erasmus+ related programs like Aquitapro and Envolpro.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "lycée Jean Monnet de Cognac",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-hotelier.fr/le-dispositif-erasmus/",
+    "evidence_quote": "Vendredi 2 février, Raphaële François du lycée Jean Monnet de Cognac est venue présenter le dispositif ERASMUS+ pour les étudiants titulaires d’un BTS ou d’une MC (mention complémentaire).",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "conseil des vins du Médoc",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-hotelier.fr/journee-intense-autour-des-accords-mets-et-vins-au-lycee-hotelier-de-la-rochelle/",
+    "evidence_quote": "débute tôt, nous recevons le conseil des vins du Médoc et son ambassadrice Christine",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Polyvalent Hôtelier La Rochelle",
+    "city": "La Rochelle",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lycee-hotelier.fr",
+    "evidence_quote": "Avenue des Minimes BP 3020"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 7,
+  "coverage_note": "The website does not provide a formal list of international Erasmus+ partner institutions, only mentions of countries where students have worked.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 8.2,
+  "crawl_s": 10.0,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.7,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 23.0
+ }
+}
