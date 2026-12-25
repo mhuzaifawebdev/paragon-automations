@@ -1,0 +1,125 @@
+{
+ "row_id": "r410",
+ "scraped_at": "2026-12-25T16:02:33Z",
+ "contacts": {
+  "row_id": "r410",
+  "institution_name": "Zespół Szkół nr 1 im. Powstańców Śląskich w Kędzierzynie-Koźlu",
+  "institution_type": "school",
+  "official_website": "https://zs1.edu.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "zs1@zs1.edu.pl",
+  "generic_email_url": "https://zs1.edu.pl/kontakt/",
+  "contact": {
+   "name": "Ewelina Kowaś",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "e.kowas@zs1.edu.pl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://zs1.edu.pl/dyrekcja/",
+   "evidence_quote": "mgr Ewelina Kowaś ... dyrektor",
+   "email_source_url": "https://zs1.edu.pl/profile/mgr-ewelina-kowas/"
+  },
+  "alternates": [
+   {
+    "name": "Agnieszka Maciejewska",
+    "designation": "Vice-principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://zs1.edu.pl/dyrekcja/",
+    "evidence_quote": "mgr inż. Agnieszka Maciejewska ... wicedyrektor",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is a member of the school's management team."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). She is the principal of the school and is involved in international cooperation agreements. Own work email found on a page naming them.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie",
+    "partner_country": "Poland",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1.edu.pl/28-maja-2025-r-zostala-zawarta-umowa-o-wspolpracy-pomiedzy-uniwersytetem-rolniczym-im-hugona-kollataja-w-krakowie-a-zespolem-szkol-nr-1-w-kedzierzynie-kozlu/",
+    "evidence_quote": "28 maja 2025 r. Uniwersytet Rolniczy w Krakowie i ZS nr 1 zawarły umowę o współpracy – Zespół Szkół nr 1 im. Powstańców Śląskich w Kędzierzynie-Koźlu",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "School in Bad Mergentheim",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1.edu.pl/nowy-rozdzial-wspolpracy-miedzynarodowej-w-zespole-szkol-nr-1/",
+    "evidence_quote": "Od 02.11.2026 do 05.11.2026 mieliśmy przyjemność gościć w naszej szkole dyrekcję szkoły z Bad Mergentheim w Niemczech, z którą rozpoczynamy współpracę partnerską.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "OHP",
+    "partner_country": "Poland",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1.edu.pl/twoj-czas-na-nowe-kompetencje-edycja-ii-start-przygotowan-do-mobilnosci-w-ramach-erasmus/",
+    "evidence_quote": "2025/2026 / OHP",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "szkoła z Bad Mergentheim",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1.edu.pl/nowy-rozdzial-wspolpracy-miedzynarodowej-w-zespole-szkol-nr-1/",
+    "evidence_quote": "Od 02.11.2026 do 05.11.2026 mieliśmy przyjemność gościć w naszej szkole dyrekcję szkoły z Bad Mergentheim w Niemczech, z którą rozpoczynamy współpracę partnerską.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Zespół Szkół nr 1 im. Powstańców Śląskich",
+    "city": "Kędzierzyn-Koźle",
+    "country": "Poland",
+    "role": "main",
+    "source_url": "https://zs1.edu.pl/kontakt/",
+    "evidence_quote": "Zespół Szkół nr 1 im. Powstańców Śląskich"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides information on specific project-based partnerships and a university cooperation agreement, but does not contain a comprehensive list of all Erasmus+ partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.7,
+  "crawl_s": 19.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 184.7,
+  "mode": "gemini",
+  "email_search_s": 2.2,
+  "slices": [
+   {
+    "lines": [
+     281,
+     405
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 213.1
+ }
+}
