@@ -1,0 +1,87 @@
+{
+ "row_id": "r252",
+ "scraped_at": "2026-12-25T15:28:58Z",
+ "contacts": {
+  "row_id": "r252",
+  "institution_name": "Staatliche Berufsschule I Rosenheim",
+  "institution_type": "college",
+  "official_website": "https://www.bs1ro.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "christian.muellers@bs1ro.de",
+  "generic_email_url": "https://www.bs1ro.de/wer-wir-sind/kollegium",
+  "contact": {
+   "name": "Karin Stecher",
+   "designation": "ErasmusPLUS Leitung / Kontaktlehrkraft",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.bs1ro.de/fileadmin/Redaktion/1_Wer_wir_sind/Organigramm/Organigramm_BSZRo_2026_06_10.pdf",
+   "evidence_quote": "Leitung / Kontaktlehrkraft ... Karin Stecher, StD"
+  },
+  "alternates": [
+   {
+    "name": "Claus Schemm",
+    "designation": "Principal",
+    "designation_local": "",
+    "email": "claus.schemm@bs1ro.de",
+    "office_email": "",
+    "phone": "08031 8006-401",
+    "source_url": "https://www.bs1ro.de/wer-wir-sind/schulleitung",
+    "evidence_quote": "Schulleiter ... StD Claus Schemm",
+    "why_chosen": "Principal / director (no Erasmus contact found). Claus Schemm is the principal of the institution."
+   }
+  ],
+  "rung": "Institutional Erasmus+ coordinator. Karin Stecher is explicitly listed as the contact person for ErasmusPLUS.",
+  "source": "web",
+  "confidence": 0.8,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Berufsschule Attnang",
+    "partner_country": "Austria",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bs1ro.de/",
+    "evidence_quote": "Ende November war es wieder so weit: Drei Schüler bzw. Schülerinnen aus der Schreinerabteilung konnten auf Einladung der Berufsschule Attnang im…",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Staatliche Berufsschule 1 Rosenheim",
+    "city": "Rosenheim",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.bs1ro.de/was-sie-brauchen/kontakt",
+    "evidence_quote": "Kontakt: Berufsschule 1 Rosenheim"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The institution mentions Erasmus+ activities but does not provide a comprehensive list of partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 12.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 19.6
+ }
+}
