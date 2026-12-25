@@ -1,0 +1,151 @@
+{
+ "row_id": "r353",
+ "scraped_at": "2026-12-25T15:52:07Z",
+ "contacts": {
+  "row_id": "r353",
+  "institution_name": "I.E.S. JOAN FUSTER (SUECA)",
+  "institution_type": "school",
+  "official_website": "https://portal.edu.gva.es/joanfuster/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "46021617@edu.gva.es",
+  "generic_email_url": "https://portal.edu.gva.es/joanfuster/secretaria-2/",
+  "contact": {
+   "name": "Joan Carles Font Cerveró",
+   "designation": "Secretary",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://portal.edu.gva.es/joanfuster/personal-de-secretaria/",
+   "evidence_quote": "Secretari: Joan Carles Font Cerveró"
+  },
+  "alternates": [
+   {
+    "name": "Joan Castelló Lozar",
+    "designation": "Deputy Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://portal.edu.gva.es/joanfuster/personal-de-secretaria/",
+    "evidence_quote": "Vicesecretari: Joan Castelló Lozar",
+    "why_chosen": "Secretary / administration (last resort). He is the deputy secretary of the institution and can be reached via the official contact channels."
+   }
+  ],
+  "rung": "Secretary / administration (last resort). He is the named secretary of the institution and can be reached via the official contact channels.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "LGT Les Catalins",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/erasmus/",
+    "evidence_quote": "Alumnat de l’IES Joan Fuster de Sueca i del LGT Les Catalins de Montelimar (França)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lycée Algoud-Laffemas",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/projecte-erasmus-secundaria-k121-26-27/",
+    "evidence_quote": "IES Joan Fuster – Lycée Algoud-Laffemas (Valence)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Escola Profissional de Penacova",
+    "partner_country": "Portugal",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/projecte-erasmus-secundaria-k121-26-27/",
+    "evidence_quote": "IES Joan Fuster – Escola Profissional de Penacova (Portugal)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Universitat Politècnica de València",
+    "partner_country": "Spain",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/",
+    "evidence_quote": "La Universitat Politècnica de València i l’Institut Joan Fuster col·laboren en el desenvolupament del vehicle elèctric Robert",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AFASU",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/",
+    "evidence_quote": "Paro i Lovot han arribat a l’IES! 📸 Imatges de l’última visita realitzada a AFASU. Projecte SeniorCareLab.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Norauto",
+    "partner_country": "Spain",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/",
+    "evidence_quote": "Agraïment a Norauto per la seua col·laboració en el Campionat Nacional Skill",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "SEPIE",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://portal.edu.gva.es/joanfuster/erasmus-etwinning/",
+    "evidence_quote": "SEPIE (Servei Espanyol Per a la Internacionalització de l’Educació)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES JOAN FUSTER SUECA",
+    "city": "Sueca",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://portal.edu.gva.es/joanfuster/",
+    "evidence_quote": "IES JOAN FUSTER SUECA – Finançat pel Fons social Europeu"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 7,
+  "pages_read": 10,
+  "coverage_note": "The website lists specific Erasmus+ projects and some partner schools, but does not provide a comprehensive list of all institutional partners or agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 21.9,
+  "crawl_s": 19.2,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 13.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 7,
+    "accepted": 7
+   }
+  ],
+  "total_seconds": 55.8
+ }
+}
