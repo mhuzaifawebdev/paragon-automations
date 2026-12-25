@@ -1,0 +1,102 @@
+{
+ "row_id": "r200",
+ "scraped_at": "2026-12-25T15:17:23Z",
+ "contacts": {
+  "row_id": "r200",
+  "institution_name": "Berufsbildungszentrum Schleswig",
+  "institution_type": "college",
+  "official_website": "https://www.bbzsl.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "buero@bbzsl.de",
+  "generic_email_url": "https://www.bbzsl.de/",
+  "contact": {
+   "name": "Kirsten Lemke",
+   "designation": "Principal and Managing Director",
+   "designation_local": "",
+   "email": "lem@bbzsl.de",
+   "office_email": "",
+   "phone": "+49 4621 9660-206",
+   "source_url": "https://www.bbzsl.de/kontakte-und-ansprechpartner/",
+   "evidence_quote": "Frau Kirsten Lemke ... Schulleiterin und Geschäftsführerin"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the principal and managing director, she is the head of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini. 10 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "fobizz",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bbzsl.de/",
+    "evidence_quote": "[Auszeichnung als fobizz Schule]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "BMBF",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bbzsl.de/",
+    "evidence_quote": "[BMBF_gefördert vom_de]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hauptstandort BBZ Schleswig",
+    "city": "Schleswig",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.bbzsl.de/",
+    "evidence_quote": "Hauptstandort BBZ Schleswig"
+   },
+   {
+    "campus_name": "Außenstelle BBZ Kappeln",
+    "city": "Kappeln",
+    "country": "Germany",
+    "role": "branch",
+    "source_url": "https://www.bbzsl.de/",
+    "evidence_quote": "Außenstelle BBZ Kappeln"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The provided evidence does not contain any information regarding Erasmus+ partnerships or international mobility agreements. 10 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.4,
+  "crawl_s": 18.9,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 30.9
+ }
+}
