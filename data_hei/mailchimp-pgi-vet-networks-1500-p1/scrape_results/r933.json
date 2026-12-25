@@ -1,0 +1,107 @@
+{
+ "row_id": "r933",
+ "scraped_at": "2026-12-25T17:42:08Z",
+ "contacts": {
+  "row_id": "r933",
+  "institution_name": "Justus-von-Liebig-Schule",
+  "institution_type": "school",
+  "official_website": "https://www.bbs-vechta.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@bbs-vechta.de",
+  "generic_email_url": "https://www.bbs-vechta.de/kontakt",
+  "contact": {
+   "name": "Marion Jänen",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "droste-kuehling@bbs-vechta.de",
+   "office_email": "",
+   "phone": "04441-93130",
+   "source_url": "https://www.bbs-vechta.de/kontakt",
+   "evidence_quote": "Schulleiterin ... Marion Jänen | jaenen@bbs-vechta.de <droste-kuehling@bbs-vechta.de> | 04441-93130 | |"
+  },
+  "alternates": [
+   {
+    "name": "Rainer Engelmann",
+    "designation": "Deputy Head of School",
+    "designation_local": "",
+    "email": "engelmann@bbs-vechta.de",
+    "office_email": "",
+    "phone": "04441-931319",
+    "source_url": "https://www.bbs-vechta.de/kontakt",
+    "evidence_quote": "Stellv. Schulleiter ... Rainer Engelmann | engelmann@bbs-vechta.de <engelmann@bbs-vechta.de> | 04441-931319 | |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Rainer Engelmann is the deputy head of the school and responsible for student exchange programs."
+   },
+   {
+    "name": "Detlev Bünnemeyer",
+    "designation": "Coordinator",
+    "designation_local": "",
+    "email": "buennemeyer@bbs-vechta.de",
+    "office_email": "",
+    "phone": "04441-931318",
+    "source_url": "https://www.bbs-vechta.de/kontakt",
+    "evidence_quote": "Koordinator ... Detlev Bünnemeyer | buennemeyer@bbs-vechta.de <buennemeyer@bbs-vechta.de> | 04441-931318 | |",
+    "why_chosen": "Other role. Detlev Bünnemeyer is a coordinator at the school and a key contact for the vocational gymnasium."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Marion Jänen is the head of the school (Schulleiterin) and the primary contact for institutional leadership.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Andreaswerk Vechta e. V.",
+    "partner_country": "Deutschland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bbs-vechta.de/",
+    "evidence_quote": "BFQ Ergotherapie zu Besuch im Andreaswerk Vechta e. V.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Berufsschule Sampo",
+    "partner_country": "Finnland",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.bbs-vechta.de/pflege-2/erasmus-projekt-in-finnland-und-ungarn-schuelerinnen-und-schueler-der-justus-von-liebig-schule-sammeln-wertvolle-erfahrungen",
+    "evidence_quote": "Als Einstieg in den Austausch und die Praktikumszeit besuchte die deutsche Lerngruppe aus Vechta in Lappeenranta die Berufsschule Sampo, eine renommierte Bildungseinrichtung in Finnland. Die deutschen Gäste hatten die Gelegenheit, im Unterricht der Pflegeklassen zu hospitieren und konnten gemeinsam mit einer finnischen Lerngruppe Übungen zur Mobilisation und zum Transfer durchführen. Dieser Austausch bot den deutschen Schülerinnen die Möglichkeit, neue und landestypische Pflegetechniken zu erler",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Justus-von-Liebig-Schule",
+    "city": "Vechta",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.bbs-vechta.de/kontakt",
+    "evidence_quote": "Justus-von-Liebig-Schule"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The website mentions participation in Erasmus+ projects in Finland and Hungary, but does not provide an exhaustive list of all formal partner institutions or a stated total number of partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.9,
+  "crawl_s": 15.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 27.2
+ }
+}

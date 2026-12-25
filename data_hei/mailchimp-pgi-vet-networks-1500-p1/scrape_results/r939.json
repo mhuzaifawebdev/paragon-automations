@@ -1,0 +1,109 @@
+{
+ "row_id": "r939",
+ "scraped_at": "2026-12-25T17:42:32Z",
+ "contacts": {
+  "row_id": "r939",
+  "institution_name": "Zespół Szkół nr 1 im. Kazimierza Wielkiego w Mińsku Mazowieckim",
+  "institution_type": "school",
+  "official_website": "https://zs1mm.edu.pl/",
+  "country": {
+   "value": "Polska",
+   "source_url": "https://zs1mm.edu.pl/kontakt/",
+   "evidence_quote": "ul. Budowlana 4, 05-300, Mińsk Mazowiecki, Polska"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "zs1mm@zs1mm.edu.pl",
+  "generic_email_url": "https://zs1mm.edu.pl/",
+  "contact": {
+   "name": "Monika Pszonka",
+   "designation": "Deputy Director",
+   "designation_local": "",
+   "email": "zs1mm@zs1mm.edu.pl",
+   "office_email": "",
+   "phone": "+48 (25) 758 25 64",
+   "source_url": "https://zs1mm.edu.pl/",
+   "evidence_quote": "Wicedyrektor – mgr Monika Pszonka"
+  },
+  "alternates": [
+   {
+    "name": "Adam Trześkowski",
+    "designation": "Director",
+    "designation_local": "",
+    "email": "zs1mm@zs1mm.edu.pl",
+    "office_email": "",
+    "phone": "+48 (25) 758 25 64",
+    "source_url": "https://zs1mm.edu.pl/",
+    "evidence_quote": "Dyrektor – mgr inż. Adam Trześkowski",
+    "why_chosen": "Principal / director (no Erasmus contact found). Adam Trześkowski is the head of the institution and is involved in signing cooperation agreements and Erasmus+ projects."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Monika Pszonka is listed as a deputy director and is explicitly mentioned on file as well as participating in Erasmus+ mobility projects.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Uniwersytet w Siedlcach",
+    "partner_country": "Polska",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1mm.edu.pl/post/porozumienie-o-wspolpracy-partnerskiej-pomiedzy-instytutem-informatyki-wydzialu-nauk-scislych-i-przyrodniczych-uniwersytetu-w-siedlcach-a-zespolem-szkol-nr-1-im-kazimierza-wielkiego-w-minsku-mazowiec/",
+    "evidence_quote": "[?️] 26 marca w naszej placówce zostało zawarte porozumienie o współpracy partnerskiej pomiędzy Instytutem Informatyki Wydziału Nauk Ścisłych i Przyrodniczych Uniwersytetu w Siedlcach a Zespołem Szkół nr 1 im. Kazimierza Wielkiego w Mińsku Mazowieckim. Współpraca pozwoli na objęcie patronatem klas o profilu kształcenia technik informatyk i technik programista.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Uczelnia Techniczno-Handlowa w Warszawie",
+    "partner_country": "Polska",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1mm.edu.pl/post/podpisanie-umowy-o-wspolpracy-zespolu-szkol-nr-1-im-kazimierza-wielkiego-z-uczelnia-techniczo-handlowa-im-heleny-chodkowskiej/",
+    "evidence_quote": "26 stycznia gościliśmy w naszej szkole wykładowców akademickich z Uczelni Techniczno-Handlowej w Warszawie. Poprowadzili oni warsztaty dla klas maturalnych technikum o następującej tematyce:",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Akademia Kompetencji Keller Polska",
+    "partner_country": "Polska",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://zs1mm.edu.pl/post/wspolpraca-z-akademia-kompetencji-keller-polska/",
+    "evidence_quote": "20 września podpisano list intencyjny między Akademią Kompetencji Keller Polska a Zespołem Szkół nr 1 im. Kazimierza Wielkiego w Mińsku Mazowieckim. Pismo dotyczy nawiązania współpracy w zakresie kształcenia w technikum o profilu technik robót drogowych, dzięki czemu klasa 2 DR została objęta patronatem przez wyżej wymienioną firmę. Akademia Kompetencji Keller Polska gwarantuje zajęcia teoretyczne oraz praktyczne w swojej placówce. W wydarzeniu uczestniczyli: pani Małgorzata Bednarska – Dyrektor",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Zespół Szkół Nr 1 im. Kazimierza Wielkiego w Mińsku Mazowieckim",
+    "city": "Mińsk Mazowiecki",
+    "country": "Polska",
+    "role": "main",
+    "source_url": "https://zs1mm.edu.pl/kontakt/",
+    "evidence_quote": "Zespół Szkół Nr 1 im. Kazimierza Wielkiego w Mińsku Mazowieckim"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists a few specific institutional and company partners, but no comprehensive list or total number of Erasmus partners is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 16.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 30.2
+ }
+}
