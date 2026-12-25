@@ -1,0 +1,87 @@
+{
+ "row_id": "r676",
+ "scraped_at": "2026-12-25T17:06:49Z",
+ "contacts": {
+  "row_id": "r676",
+  "institution_name": "Déli Agrárszakképzési Centrum",
+  "institution_type": "college",
+  "official_website": "https://www.deliaszc.hu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "erasmus@deliaszc.hu",
+  "generic_email_url": "https://www.deliaszc.hu/alapadatok/munkatarsak",
+  "contact": {
+   "name": "Maráczi Ildikó",
+   "designation": "international coordinator",
+   "designation_local": "",
+   "email": "maraczii@deliaszc.hu",
+   "office_email": "",
+   "phone": "+36306219645",
+   "source_url": "https://www.deliaszc.hu/alapadatok/munkatarsak",
+   "evidence_quote": "Maráczi Ildikó ... nemzetközi koordinátor"
+  },
+  "alternates": [
+   {
+    "name": "Szerdai Zsuzsanna",
+    "designation": "Director General",
+    "designation_local": "",
+    "email": "szerdaizs@deliaszc.hu",
+    "office_email": "",
+    "phone": "+36706824573",
+    "source_url": "https://www.deliaszc.hu/alapadatok/munkatarsak",
+    "evidence_quote": "Szerdai Zsuzsanna ... Főigazgató",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the head of the institution."
+   }
+  ],
+  "rung": "Mobility coordinator. She is explicitly listed as the international coordinator and provides a dedicated Erasmus email address.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Green Academy",
+    "partner_country": "Denmark",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.deliaszc.hu/",
+    "evidence_quote": "Két hetet töltött szakmai gyakorlaton a dániai Bederben, a Green Academy intézményében a Déli ASzC Kocsis Pál Mezőgazdasági és Környvédelmi Technikum és Szakképző Iskola nyolc környezetvédelmi technikus tanulója",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Déli Agrárszakképzési Centrum",
+    "city": "Szekszárd",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://www.deliaszc.hu/",
+    "evidence_quote": "Főoldal | Déli Agrárszakképzési CentrumUgrás a fő tartalomra7100 Szekszárd, Palánk 19."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The institution is a vocational training center comprising 10 schools; while some partner names are listed in the footer, they are mostly local companies and government bodies rather than formal Erasmus partners. A comprehensive list of international Erasmus partners is not provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.2,
+  "crawl_s": 9.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.6,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 14.7
+ }
+}
