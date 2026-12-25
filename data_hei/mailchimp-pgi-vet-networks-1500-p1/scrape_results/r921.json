@@ -1,0 +1,93 @@
+{
+ "row_id": "r921",
+ "scraped_at": "2026-12-25T17:41:04Z",
+ "contacts": {
+  "row_id": "r921",
+  "institution_name": "Claude-Dornier-Schule",
+  "institution_type": "school",
+  "official_website": "https://cds-fn.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@cds-fn.de",
+  "generic_email_url": "https://cds-fn.de/",
+  "contact": {
+   "name": "Dieter Kling",
+   "designation": "Head of Department (Technisches Gymnasium)",
+   "designation_local": "",
+   "email": "kling@cds-fn.de",
+   "office_email": "",
+   "phone": "0 75 41 - 70 03 337",
+   "source_url": "https://cds-fn.de/abteilungsleitung/",
+   "evidence_quote": "Dieter Kling ... Technisches Gymnasium"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As head of the department overseeing the Technical Gymnasium, he is a primary contact for the school's academic and international programs.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Heidenhain",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://cds-fn.de/schulungspartner/",
+    "evidence_quote": "Wir sind Zertifizierte Schulungspartner der Firma Heidenhain für CNC-Programmierung und von AUKOM e.V. für Koordinatenmesstechnik",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AUKOM e.V.",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://cds-fn.de/schulungspartner/",
+    "evidence_quote": "Wir sind Zertifizierte Schulungspartner der Firma Heidenhain für CNC-Programmierung und von AUKOM e.V. für Koordinatenmesstechnik",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lycée de Métiers Charles Pointet",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://cds-fn.de/kultureller-austausch-im-elsass-eine-gelebte-partnerschaft-zwischen-deutschland-und-frankreich/",
+    "evidence_quote": "13 Schülerinnen und Schüler der Koch- und Hotelfachklassen der Claude-Dornier-Schule Friedrichshafen hatten erneut die Gelegenheit, im Rahmen eines Schüleraustauschs mit dem Lycée de Métiers „Charles Pointet“ in Thann (Elsass) wertvolle interkulturelle Erfahrungen zu sammeln. Eine Woche voller Begegnungen, kulinarischer Höhepunkte und gemeinsamer Aktivitäten vertiefte die bestehende Kooperation und bot den Teilnehmenden wertvolle Einblicke in die französische Lebensweise und Gastronomie.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Claude Dornier Schule",
+    "city": "Friedrichshafen",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://cds-fn.de/",
+    "evidence_quote": "Claude Dornier Schule – Claude Dornier Schule Friedrichshafen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions specific Erasmus+ mobility projects in Dublin and Málaga but does not provide a comprehensive list of all institutional partners. Contact information for a dedicated Erasmus coordinator is not explicitly stated, so a department head is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.1,
+  "crawl_s": 13.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.5,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 18.2
+ }
+}
