@@ -8185,7 +8185,7 @@
    "source": "Mailchimp - PGI - VET Networks (1500)",
    "file_id": "1pq1o609dxUKrMZDJeeToC5ZXBIcLpkEWRG7hFijF24Q",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Today's free AI allowance is used up.",
@@ -8193,17 +8193,30 @@
    "last_start": "2026-12-24T12:29:28Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 299,
+   "no_number": 833,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/12lYaxcCerpnyuOhTlplp3aaCBvdaxYNo/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 569,
+   "finished": "2026-12-25T17:53:05Z",
+   "reason": "960 institutes, 384 with a contact"
   },
   {
    "batch": "mailchimp-pgi-vet-networks-1500-p2",
    "source": "Mailchimp - PGI - VET Networks (1500)",
    "file_id": "1pq1o609dxUKrMZDJeeToC5ZXBIcLpkEWRG7hFijF24Q",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'Mailchimp - PGI - VET Networks '."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-25T17:53:05Z",
+   "last_start": "2026-12-25T17:53:05Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgi-staff-mobility-1500-p1",
@@ -8401,7 +8414,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-25T16:58:08Z",
+ "updated": "2026-12-25T17:53:05Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
