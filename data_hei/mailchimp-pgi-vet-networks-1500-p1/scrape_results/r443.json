@@ -1,0 +1,89 @@
+{
+ "row_id": "r443",
+ "scraped_at": "2026-12-25T16:10:20Z",
+ "contacts": {
+  "row_id": "r443",
+  "institution_name": "Stadt Münster",
+  "institution_type": "unknown",
+  "official_website": "https://www.stadt-muenster.de/startseite",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "post@stadt-muenster.de",
+  "generic_email_url": "https://www.stadt-muenster.de/kontakt",
+  "contact": {
+   "name": "Christine Zeller",
+   "designation": "City Director and City Treasurer",
+   "designation_local": "",
+   "email": "zeller@stadt-muenster.de",
+   "office_email": "",
+   "phone": "02 51/4 92-70 20",
+   "source_url": "https://www.stadt-muenster.de/rathaus/verwaltungsleitung",
+   "evidence_quote": "Christine Zeller ... Stadtdirektorin und Stadtkämmerin"
+  },
+  "alternates": [
+   {
+    "name": "Robin Denstorff",
+    "designation": "City Planning Officer",
+    "designation_local": "",
+    "email": "Denstorff@stadt-muenster.de",
+    "office_email": "",
+    "phone": "02 51/4 92-70 70",
+    "source_url": "https://www.stadt-muenster.de/rathaus/verwaltungsleitung",
+    "evidence_quote": "Robin Denstorff ... Stadtbaurat",
+    "why_chosen": "Other role. Robin Denstorff is the City Planning Officer leading the department for planning, construction, and economy."
+   },
+   {
+    "name": "Lukas Fiegen",
+    "designation": "Head of Planning and Construction Coordination",
+    "designation_local": "",
+    "email": "Fiegen@stadt-muenster.de",
+    "office_email": "",
+    "phone": "02 51/4 92-70 30",
+    "source_url": "https://www.stadt-muenster.de/rathaus/verwaltungsleitung/planung-bau-und-wirtschaft",
+    "evidence_quote": "III/1 Dezernent für Planungs- und Baukoordination, Lukas Fiegen",
+    "why_chosen": "Other role. Lukas Fiegen is the head of the department for planning and construction coordination."
+   }
+  ],
+  "rung": "Other role. Christine Zeller is the City Director and City Treasurer responsible for finance and integration.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Stadt Münster",
+    "city": "Münster",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://www.stadt-muenster.de/startseite",
+    "evidence_quote": "Startseite | Stadt Münster"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The institution is a municipal administration, not an educational institution. No Erasmus+ or international mobility partner list is provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.3,
+  "crawl_s": 16.9,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.6,
+  "mode": "gemini",
+  "contact_pass": 4,
+  "email_search_s": 0.0,
+  "total_seconds": 23.4
+ }
+}
