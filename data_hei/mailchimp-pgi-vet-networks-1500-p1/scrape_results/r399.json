@@ -1,0 +1,142 @@
+{
+ "row_id": "r399",
+ "scraped_at": "2026-12-25T15:58:59Z",
+ "contacts": {
+  "row_id": "r399",
+  "institution_name": "Lycée Polyvalent Jean Drouant",
+  "institution_type": "school",
+  "official_website": "https://lyceejeandrouant.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "contact@lyceejeandrouant.fr",
+  "generic_email_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+  "contact": {
+   "name": "Stanislas Vallee",
+   "designation": "Delegate Director for Professional and Technical Training",
+   "designation_local": "",
+   "email": "stanislas.vallee@ac-paris.fr",
+   "office_email": "",
+   "phone": "0156210141",
+   "source_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+   "evidence_quote": "Directeur délégué aux formations professionnelles et techniques : ... DDFPT : stanislas.vallee@ac-paris.fr"
+  },
+  "alternates": [
+   {
+    "name": "Elsa Anglade",
+    "designation": "School Life Advisor (CPE)",
+    "designation_local": "",
+    "email": "elsa.anglade@ac-paris.fr",
+    "office_email": "",
+    "phone": "0156210115",
+    "source_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+    "evidence_quote": "CPE1 : elsa.anglade@ac-paris.fr",
+    "why_chosen": "Secretary / administration (last resort). She is a named school life advisor who handles inquiries regarding student admissions and school life."
+   },
+   {
+    "name": "Abdelkarim Nait-Chalal",
+    "designation": "School Life Advisor (CPE)",
+    "designation_local": "",
+    "email": "Abdelkarim.Nait-Chalal@ac-paris.fr",
+    "office_email": "",
+    "phone": "0156210115",
+    "source_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+    "evidence_quote": "CPE2 : Abdelkarim.Nait-Chalal@ac-paris.fr",
+    "why_chosen": "Secretary / administration (last resort). He is a named school life advisor who handles inquiries regarding student admissions and school life."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He holds a senior management role overseeing professional and technical training programs.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "CY Gastronomie de Cy Cergy Paris Université",
+    "partner_country": "France",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://lyceejeandrouant.fr/",
+    "evidence_quote": "En partenariat avec CY Gastronomie de Cy Cergy Paris Université",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "APHRL (Association Professionnelle des Hôteliers, Rest",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lyceejeandrouant.fr/",
+    "evidence_quote": "L’école hôtelière Jean Drouant est un établissement emblématique de l’enseignement hôtelier. L’école des métiers de l’hôtellerie et de la restauration est la première école hôtelière construite à Paris à l’initiative de Jean Drouant. Elle est créée par arrêté ministériel du 2 février 1933, avec la participation conjointe de l’État, de la ville de Paris et des organisations professionnelles du secteur de l’hôtellerie-restauration, notamment l’APHRL (Association Professionnelle des Hôteliers, Rest",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Écoles de l’Hôtellerie et du Tourisme de Paris (EHTP)",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://lyceejeandrouant.fr/",
+    "evidence_quote": "Le lycée public Jean Drouant à été juridiquement créé en 1970. Il fait partie du réseau des Écoles de l’Hôtellerie et du Tourisme de Paris (EHTP) depuis 2017.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Site historique rue Médéric",
+    "city": "Paris",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+    "evidence_quote": "Site DROUANT de la rue Médéric (site historique)"
+   },
+   {
+    "campus_name": "Site rue Quinault",
+    "city": "Paris",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://lyceejeandrouant.fr/contact-infos-pratiques/",
+    "evidence_quote": "Site DROUANT rue Quinault 75015 (annexe temporaire 2025-2027)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The evidence does not provide a dedicated list of international Erasmus+ partners. The institution is part of the EHTP network, but specific international mobility agreements are not detailed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.0,
+  "crawl_s": 11.1,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 21.0
+ }
+}
