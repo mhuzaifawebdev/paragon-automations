@@ -1,0 +1,105 @@
+{
+ "row_id": "r906",
+ "scraped_at": "2026-12-25T17:38:13Z",
+ "contacts": {
+  "row_id": "r906",
+  "institution_name": "Fundación Santamarca",
+  "institution_type": "school",
+  "official_website": "https://colegiofundacionsantamarca.es/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "secretaria@colegiofundacionsantamarca.es",
+  "generic_email_url": "https://colegiofundacionsantamarca.es/contacto/",
+  "contact": {
+   "name": "Luis María Díaz Díaz",
+   "designation": "School Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://colegiofundacionsantamarca.es/colegio/organigrama/",
+   "evidence_quote": "DIRECTOR COLEGIO ... Luis María Díaz Díaz"
+  },
+  "alternates": [
+   {
+    "name": "Susana Arce",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://colegiofundacionsantamarca.es/colegio/organigrama/",
+    "evidence_quote": "SECRETARIA ... Susana Arce",
+    "why_chosen": "Secretary / administration (last resort). Susana Arce is the secretary handling administrative and contact inquiries for the school."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Luis María Díaz Díaz is the head of the institution (Director Colegio), matching the contact currently on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Finlandia schools",
+    "partner_country": "Finland",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://colegiofundacionsantamarca.es/colegio/internacional-erasmus-santamarca/",
+    "evidence_quote": "La modalidad de aprendizaje por observación permitirá a 6 docentes mejorar su práctica pedagógica mediante la inmersión en centros educativos de Finlandia, Estonia y Alemania, seleccionados por sus sistemas educativos nacionales por su calidad y buenas prácticas. Estos colegios tienen una relación previa con nuestro centro, ya sea porque algunos de nuestros docentes han coincidido con sus profesores en cursos de formación o porque se han llevado a cabo actividades conjuntas entre alumnos a travé",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Estonia schools",
+    "partner_country": "Estonia",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://colegiofundacionsantamarca.es/colegio/internacional-erasmus-santamarca/",
+    "evidence_quote": "La modalidad de aprendizaje por observación permitirá a 6 docentes mejorar su práctica pedagógica mediante la inmersión en centros educativos de Finlandia, Estonia y Alemania, seleccionados por sus sistemas educativos nacionales por su calidad y buenas prácticas. Estos colegios tienen una relación previa con nuestro centro, ya sea porque algunos de nuestros docentes han coincidido con sus profesores en cursos de formación o porque se han llevado a cabo actividades conjuntas entre alumnos a travé",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Alemania schools",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://colegiofundacionsantamarca.es/colegio/internacional-erasmus-santamarca/",
+    "evidence_quote": "La modalidad de aprendizaje por observación permitirá a 6 docentes mejorar su práctica pedagógica mediante la inmersión en centros educativos de Finlandia, Estonia y Alemania, seleccionados por sus sistemas educativos nacionales por su calidad y buenas prácticas. Estos colegios tienen una relación previa con nuestro centro, ya sea porque algunos de nuestros docentes han coincidido con sus profesores en cursos de formación o porque se han llevado a cabo actividades conjuntas entre alumnos a travé",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Colegio Fundación Santamarca",
+    "city": "Madrid",
+    "country": "España",
+    "role": "main",
+    "source_url": "https://colegiofundacionsantamarca.es/",
+    "evidence_quote": "C/Marcenado 50, 28002, Madrid"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions prior relationships and joint activities with schools in Finland, Estonia, and Germany for staff job-shadowing, but does not provide a specific list of partner institutions or total agreement counts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.7,
+  "crawl_s": 13.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.4,
+  "mode": "gemini",
+  "email_search_s": 1.9,
+  "total_seconds": 20.6
+ }
+}
