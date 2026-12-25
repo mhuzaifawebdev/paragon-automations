@@ -1,0 +1,84 @@
+{
+ "row_id": "r498",
+ "scraped_at": "2026-12-25T16:22:48Z",
+ "contacts": {
+  "row_id": "r498",
+  "institution_name": "Lycée Polyvalent de  L'ESSOURIAU",
+  "institution_type": "school",
+  "official_website": "https://lyceedelessouriau.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "http://ce.0911492c@ac-versailles.fr",
+  "generic_email_url": "https://lyceedelessouriau.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Fondation de l'artiste JR",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lyceedelessouriau.fr/",
+    "evidence_quote": "Projet collaboratif des élèves de Bac pro avec le soutien de la Fondation de l'artiste JR.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée de l'Essouriau",
+    "city": "Les Ulis",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lyceedelessouriau.fr/",
+    "evidence_quote": "Avenue de Dordogne,"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The website mentions Erasmus+ mobility for students but does not list specific partner institutions or provide contact details for an international coordinator.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 28.1,
+  "crawl_s": 14.9,
+  "ai_calls": 4,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     214
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 53.6
+ }
+}
