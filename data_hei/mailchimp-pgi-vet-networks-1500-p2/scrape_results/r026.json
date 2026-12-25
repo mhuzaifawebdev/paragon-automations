@@ -1,0 +1,98 @@
+{
+ "row_id": "r026",
+ "scraped_at": "2026-12-25T17:57:52Z",
+ "contacts": {
+  "row_id": "r026",
+  "institution_name": "Handelslehranstalt Rastatt",
+  "institution_type": "school",
+  "official_website": "https://www.hla-rastatt.de/",
+  "country": {
+   "value": "Rastatt",
+   "source_url": "https://www.hla-rastatt.de/",
+   "evidence_quote": "76437 Rastatt"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "verwaltung@hla-rastatt.de",
+  "generic_email_url": "https://www.hla-rastatt.de/",
+  "contact": {
+   "name": "Stefan Pauli",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "pauli@hla-rastatt.de",
+   "office_email": "",
+   "phone": "07222 92977-126",
+   "source_url": "https://www.hla-rastatt.de/kontakt/",
+   "evidence_quote": "Stefan Pauli ... Schulleiter"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Stefan Pauli is the head of the institution and is currently on file as the primary contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lycée Pierre Mendes France",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hla-rastatt.de/erasmus/",
+    "evidence_quote": "eTwinning-Kooperation mit dem Lycée Pierre Mendes France (Montpellier) zu Nachhaltigkeitsthemen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "EUROSOC#DIGITAL",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hla-rastatt.de/erasmus/",
+    "evidence_quote": "EU-Projekttag der 11. Klassen mit EUROSOC#DIGITAL zum Thema „#Deine Regionale Zukunft” (Schuljahr 2023/24, 2022/23, 2021/22 und 2020/21)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Handelslehranstalt Rastatt",
+    "city": "Rastatt",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.hla-rastatt.de/",
+    "evidence_quote": "Handelslehranstalt Rastatt"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence lists dual partners and a couple of eTwinning collaborations, but does not provide a comprehensive list of formal Erasmus+ university or school exchange partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 9.1,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 10.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 21.7
+ }
+}
