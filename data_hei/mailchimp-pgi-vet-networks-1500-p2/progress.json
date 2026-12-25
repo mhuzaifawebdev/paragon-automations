@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgi-vet-networks-1500-p2",
- "status": "running",
- "generated_at": "2026-12-25T18:05:47.872588+00:00",
+ "status": "waiting",
+ "generated_at": "2026-12-25T18:07:45.778477+00:00",
  "chunk": 5,
  "total_chunks": 20,
  "total_rows": 500,
- "done": 88,
- "pending": 412,
- "elapsed_seconds": 567,
- "eta_seconds": 370,
+ "done": 89,
+ "pending": 411,
+ "elapsed_seconds": 685,
+ "eta_seconds": 1038,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -41,12 +41,11 @@
   "high": 35,
   "medium": 2,
   "low": 35,
-  "none": 16
+  "none": 17
  },
  "partners_found": 684,
  "campuses_found": 256,
  "recent": [
-  "r069",
   "r070",
   "r071",
   "r072",
@@ -54,6 +53,7 @@
   "r074",
   "r075",
   "r076",
+  "r077",
   "r078",
   "r079",
   "r080",
@@ -67,5 +67,8 @@
   "r091",
   "r092"
  ],
- "drive_link": "https://docs.google.com/spreadsheets/d/1hHPe9tiquFSa6fGE3f1Qedt8cxuksLBZ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
+ "drive_link": "https://docs.google.com/spreadsheets/d/1hHPe9tiquFSa6fGE3f1Qedt8cxuksLBZ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+ "waiting_kind": "daily",
+ "resume_at": "2026-12-26T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
