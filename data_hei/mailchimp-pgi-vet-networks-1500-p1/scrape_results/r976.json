@@ -1,0 +1,112 @@
+{
+ "row_id": "r976",
+ "scraped_at": "2026-12-25T17:48:03Z",
+ "contacts": {
+  "row_id": "r976",
+  "institution_name": "Lycée Marcellin Berthelot",
+  "institution_type": "college",
+  "official_website": "https://lycee-berthelot.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "internet@lycee-berthelot.org",
+  "generic_email_url": "https://lycee-berthelot.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "IES Berenguela de Castilla",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-berthelot.fr/erasmus",
+    "evidence_quote": "Participation à la plateforme eTwinningAppariement avec un lycée en Espagne à Ciudad Real (IES Berenguela de Castilla) : dépôt d’une candidature à l’Agence Erasmus en mars 2018DNL histoire/espagnol en classe de 1ère",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Fondazione JAC",
+    "partner_country": "Italy",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-berthelot.fr/erasmus",
+    "evidence_quote": "Partenariat avec un EES en Italie à Bergame (Fondazione JAC).",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Victor Rydberg Gymnasium",
+    "partner_country": "Sweden",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-berthelot.fr/erasmus",
+    "evidence_quote": "Appariement en cours avec un lycée en Suède à Stockholm (Victor Rydberg Gymnasium).",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "EES de Bergame",
+    "partner_country": "Italie",
+    "partner_type": "college",
+    "mobility_type": "traineeship",
+    "source_url": "https://lycee-berthelot.fr/erasmus",
+    "evidence_quote": "Coopération avec l’EES de Bergame (Italie) pour aider à la recherche de stages en France pour les étudiants italiens et à la recherche de stages en Italie pour les étudiants français.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Fondazione JAC de Bergame",
+    "partner_country": "Italie",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-berthelot.fr/erasmus",
+    "evidence_quote": "Le partenariat avec la Fondazione JAC de Bergame (EES qui a la Charte Erasmus) pourrait se concrétiser en une candidature pour un projet de mobilités KA1 (étudiants en mobilité entrante et sortante).",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Marcelin Berthelot",
+    "city": "Saint-Maur-des-Fossés",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lycee-berthelot.fr/",
+    "evidence_quote": "94100 Saint-Maur-des-Fossés"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 5,
+  "coverage_note": "The evidence details several international partnerships, exchanges, and Erasmus goals, though named administrative staff for Erasmus specifically are not listed on the website pages.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.5,
+  "crawl_s": 9.1,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 5
+   }
+  ],
+  "total_seconds": 26.2
+ }
+}
