@@ -1,0 +1,96 @@
+{
+ "row_id": "r212",
+ "scraped_at": "2026-12-25T15:19:27Z",
+ "contacts": {
+  "row_id": "r212",
+  "institution_name": "Lycée Professionnel Frédéric Bartholdi",
+  "institution_type": "school",
+  "official_website": "https://www.lpbartholdi93.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0930138v@ac-creteil.fr",
+  "generic_email_url": "https://www.lpbartholdi93.fr/",
+  "contact": {
+   "name": "Nathalie Monnin",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "01 49 71 32 00",
+   "source_url": "https://www.lpbartholdi93.fr/politique-de-confidentialite/",
+   "evidence_quote": "Nathalie Monnin ... Proviseure du lycée Frédéric Bartholdi"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Nathalie Monnin is the principal of the Lycée Professionnel Frédéric Bartholdi.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Fondation Fiminco",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lpbartholdi93.fr/",
+    "evidence_quote": "Fondation Fiminco à Romainville-->+infos<--",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Maison Fiorella Ciaboco",
+    "partner_country": "Italy",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.lpbartholdi93.fr/",
+    "evidence_quote": "Avant de commencer leur stage PFMP en entreprise, les élèves ont eu l’opportunité de participer à un atelier « mode & design » dans une maison renommée de la haute couture italienne, la Maison Fiorella Ciaboco. Les élèves découvrent les matières, styles…",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée professionnel Frédéric Bartholdi",
+    "city": "Saint-Denis",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.lpbartholdi93.fr/",
+    "evidence_quote": "Lycée professionnel Frédéric Bartholdi 93200 Saint-Denis"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 9,
+  "coverage_note": "The evidence mentions student mobility to companies in Barcelona and Milan but does not list specific partner institutions or a total number of partners. No individual staff members are named with their roles in the provided text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 29.4,
+  "crawl_s": 14.2,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "email_search_s": 1.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     106
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 73.4
+ }
+}
