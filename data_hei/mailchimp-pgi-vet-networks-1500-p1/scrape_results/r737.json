@@ -1,0 +1,88 @@
+{
+ "row_id": "r737",
+ "scraped_at": "2026-12-25T17:11:39Z",
+ "contacts": {
+  "row_id": "r737",
+  "institution_name": "Werner-Heisenberg-Schule",
+  "institution_type": "school",
+  "official_website": "https://www.whs-ruesselsheim.de/home",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "mail@whs-ruesselsheim.de",
+  "generic_email_url": "https://www.whs-ruesselsheim.de/home",
+  "contact": {
+   "name": "Sonja Schmithals",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "schmithals@whs-ruesselsheim.de",
+   "office_email": "",
+   "phone": "06142-91030",
+   "source_url": "https://www.whs-ruesselsheim.de/schulgemeinde/schulleitung",
+   "evidence_quote": "Sonja Schmithals ... Schulleiterin"
+  },
+  "alternates": [
+   {
+    "name": "Dana Aufleger",
+    "designation": "Head of Department (responsible for Erasmus+ and projects in the international area)",
+    "designation_local": "",
+    "email": "d.aufleger@whs-ruesselsheim.de",
+    "office_email": "",
+    "phone": "06142-9103 127",
+    "source_url": "https://www.whs-ruesselsheim.de/schulgemeinde/schulleitung",
+    "evidence_quote": "Dana Aufleger ... verantwortlich für Erasmus+ und Projekte im Internationalen Bereich sowie die Terminplanung",
+    "why_chosen": "Mobility coordinator. Dana Aufleger is explicitly responsible for Erasmus+ and international projects, making her the primary contact for mobility."
+   },
+   {
+    "name": "Thomas Hoffmann",
+    "designation": "Deputy Head of School",
+    "designation_local": "",
+    "email": "t.hoffmann@whs-ruesselsheim.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.whs-ruesselsheim.de/schulgemeinde/schulleitung",
+    "evidence_quote": "Thomas Hoffmann ... Stellvertretender Schulleiter",
+    "why_chosen": "Principal / director (no Erasmus contact found). Thomas Hoffmann is the deputy head of the school and serves as part of the executive leadership."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Sonja Schmithals is the head of the institution and is also currently on file as the primary contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Werner-Heisenberg-Schule",
+    "city": "Rüsselsheim",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.whs-ruesselsheim.de/home",
+    "evidence_quote": "Königstädter Straße 72"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides detailed internal departmental leadership and a contact specifically responsible for Erasmus+, but it does not contain a specific list of partner institutions or total partner counts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.5,
+  "crawl_s": 16.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 21.6
+ }
+}
