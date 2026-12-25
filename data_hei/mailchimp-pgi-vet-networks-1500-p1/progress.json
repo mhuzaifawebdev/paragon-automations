@@ -1,23 +1,23 @@
 {
  "batch": "mailchimp-pgi-vet-networks-1500-p1",
  "status": "running",
- "generated_at": "2026-12-25T15:56:59.685237+00:00",
+ "generated_at": "2026-12-25T15:58:04.056220+00:00",
  "chunk": 17,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 421,
- "pending": 579,
- "elapsed_seconds": 4096,
- "eta_seconds": 4388,
+ "done": 434,
+ "pending": 566,
+ "elapsed_seconds": 4160,
+ "eta_seconds": 3650,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 74,
+ "search_failures": 78,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 430,
+ "ai_calls": 441,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,16 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 55,
-  "medium": 73,
-  "low": 11,
-  "none": 282
+  "high": 59,
+  "medium": 76,
+  "low": 12,
+  "none": 287
  },
- "partners_found": 1323,
- "campuses_found": 232,
+ "partners_found": 1402,
+ "campuses_found": 240,
  "recent": [
-  "r766",
-  "r768",
   "r772",
   "r799",
   "r800",
@@ -65,7 +63,9 @@
   "r865",
   "r893",
   "r894",
-  "r916"
+  "r916",
+  "r945",
+  "r950"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/12lYaxcCerpnyuOhTlplp3aaCBvdaxYNo/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
