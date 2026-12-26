@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgi-staff-mobility-1500-p1",
  "status": "running",
- "generated_at": "2026-12-26T15:48:05.179854+00:00",
+ "generated_at": "2026-12-26T15:48:57.355408+00:00",
  "chunk": 9,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 247,
- "pending": 753,
- "elapsed_seconds": 2193,
- "eta_seconds": 2778,
+ "done": 251,
+ "pending": 749,
+ "elapsed_seconds": 2245,
+ "eta_seconds": 3575,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 68,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 302,
+ "ai_calls": 305,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,18 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 54,
+  "high": 55,
   "medium": 48,
   "low": 4,
-  "none": 141
+  "none": 144
  },
- "partners_found": 1479,
- "campuses_found": 149,
+ "partners_found": 1486,
+ "campuses_found": 150,
  "recent": [
-  "r183",
-  "r184",
-  "r185",
-  "r186",
   "r187",
   "r188",
   "r189",
@@ -58,6 +54,7 @@
   "r192",
   "r193",
   "r194",
+  "r195",
   "r196",
   "r198",
   "r200",
@@ -65,7 +62,10 @@
   "r202",
   "r204",
   "r205",
-  "r206"
+  "r206",
+  "r207",
+  "r208",
+  "r210"
  ],
  "drive_link": "https://docs.google.com/spreadsheets/d/1wYMv3UBvc8Wmuj1xH4qxWyv4EVZvuAW2/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
