@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgi-staff-mobility-1500-p1",
- "status": "running",
- "generated_at": "2026-12-26T16:10:46.610238+00:00",
+ "status": "waiting",
+ "generated_at": "2026-12-26T16:12:17.725890+00:00",
  "chunk": 16,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 420,
- "pending": 580,
- "elapsed_seconds": 3285,
- "eta_seconds": 2319,
+ "done": 421,
+ "pending": 579,
+ "elapsed_seconds": 3376,
+ "eta_seconds": 2882,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -41,13 +41,11 @@
   "high": 76,
   "medium": 81,
   "low": 6,
-  "none": 257
+  "none": 258
  },
  "partners_found": 1847,
  "campuses_found": 212,
  "recent": [
-  "r363",
-  "r364",
   "r365",
   "r366",
   "r367",
@@ -64,8 +62,13 @@
   "r378",
   "r380",
   "r383",
+  "r384",
+  "r385",
   "r386",
   "r739"
  ],
- "drive_link": "https://docs.google.com/spreadsheets/d/1wYMv3UBvc8Wmuj1xH4qxWyv4EVZvuAW2/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
+ "drive_link": "https://docs.google.com/spreadsheets/d/1wYMv3UBvc8Wmuj1xH4qxWyv4EVZvuAW2/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+ "waiting_kind": "daily",
+ "resume_at": "2026-12-27T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
