@@ -1,0 +1,104 @@
+{
+ "row_id": "r004",
+ "scraped_at": "2026-12-26T15:09:00Z",
+ "contacts": {
+  "row_id": "r004",
+  "institution_name": "GIPAL-FORMATION",
+  "institution_type": "college",
+  "official_website": "https://gipal.fr/",
+  "country": {
+   "value": "France",
+   "source_url": "https://gipal.fr/qui-sommes-nous/partenariat-de-cooperation-erasmus-ka2-sensevet/",
+   "evidence_quote": "Partenaires : Porté par le GIPAL et le CMQ auto-mobilisé il réunit au total 7 partenaires répartis dans 4 pays France, Allemagne, Grèce, Pays-Bas"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "dir-gipal@ac-lyon.fr",
+  "generic_email_url": "https://gipal.fr/",
+  "contact": {
+   "name": "Sabine Giroud-Sugden",
+   "designation": "Director of GIPAL FORMATION",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "04 37 91 25 50",
+   "source_url": "https://gipal.fr/mentions-legales/",
+   "evidence_quote": "Directrice de la publication : Sabine Giroud-Sugden (Directrice du GIPAL FORMATION)"
+  },
+  "alternates": [
+   {
+    "name": "Yassine Boucherit",
+    "designation": "Vocational Training Advisor - Head of Department",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "04 37 91 25 50",
+    "source_url": "https://gipal.fr/mentions-legales/",
+    "evidence_quote": "Responsable de rédaction : Yassine Boucherit (Conseiller en formation professionnelle – Responsable du département)",
+    "why_chosen": "Other role. Yassine Boucherit is listed as the Editorial Manager and Head of Department for GIPAL DABM."
+   },
+   {
+    "name": "Catherine Cochet",
+    "designation": "Vocational Training Advisor - Head of Department",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://gipal.fr/mentions-legales/",
+    "evidence_quote": "Responsable de rédaction : Catherine Cochet (Conseillère en formation professionnelle – Responsable du département)",
+    "why_chosen": "Other role. Catherine Cochet is listed as the Editorial Manager and Head of Department for GIPAL CAFOC."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Sabine Giroud-Sugden is named as the Director of GIPAL FORMATION in the legal notices.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "CMQ auto-mobilisé",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://gipal.fr/qui-sommes-nous/partenariat-de-cooperation-erasmus-ka2-sensevet/",
+    "evidence_quote": "Partenaires : Porté par le GIPAL et le CMQ auto-mobilisé il réunit au total 7 partenaires répartis dans 4 pays France, Allemagne, Grèce, Pays-Bas",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "GIPAL-Formation",
+    "city": "Villeurbanne",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://gipal.fr/",
+    "evidence_quote": "50 COURS DE LA RÉPUBLIQUE"
+   }
+  ],
+  "stated_total": 7,
+  "stated_total_quote": "Partenaires : Porté par le GIPAL et le CMQ auto-mobilisé il réunit au total 7 partenaires répartis dans 4 pays France, Allemagne, Grèce, Pays-Bas",
+  "stated_total_url": "https://gipal.fr/qui-sommes-nous/partenariat-de-cooperation-erasmus-ka2-sensevet/",
+  "truncated": true,
+  "total_seen": 7,
+  "pages_read": 9,
+  "coverage_note": "The evidence lists several Erasmus+ projects and project partner counts, but individual named partner institutions are mostly not named with specific names, except for CMQ auto-mobilisé. No individual staff names with explicit job titles are listed as contacts, only general department emails.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 26.7,
+  "crawl_s": 14.5,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 42.9,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 3,
+  "email_search_s": 1.2,
+  "total_seconds": 135.3
+ }
+}
