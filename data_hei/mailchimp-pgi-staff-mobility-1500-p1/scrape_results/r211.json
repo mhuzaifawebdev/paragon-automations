@@ -1,0 +1,86 @@
+{
+ "row_id": "r211",
+ "scraped_at": "2026-12-26T15:50:23Z",
+ "contacts": {
+  "row_id": "r211",
+  "institution_name": "Collège Jacques Monod LAVAL",
+  "institution_type": "school",
+  "official_website": "https://jmonod.lamayenne.e-lyco.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0530790w@ac-nantes.fr",
+  "generic_email_url": "https://jmonod.lamayenne.e-lyco.fr/",
+  "contact": {
+   "name": "M. Cointet",
+   "designation": "Teacher",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://jmonod.lamayenne.e-lyco.fr/actualites/erasmus-4c-sejour-en-sicile/",
+   "evidence_quote": "Lors de cette semaine, les élèves encadrés par trois professeurs (Mme Davaïc, Mme Venturi et M. Cointet), ont pu découvrir le village de Sferracavallo en Sicile."
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). M. Cointet is named as a teacher supervising students in an Erasmus exchange program.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: school registry. mode: gemini. 3 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Istituto comprensivo G. Mazzini",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://jmonod.lamayenne.e-lyco.fr/erasmus-2/",
+    "evidence_quote": "ERASMUS 4C : séjour en Italie (région des Marches) du 14 au 21 mars 2026 Lundi 16 mars L'école \"Istituto comprensivo G. Mazzini\" à Castelfidardo Mairie de Castelfidardo Monument National des Marches à Castelfidardo Mardi 17 mars Basilique de Lorette et \"santa...",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Gesamtschule Niederaula",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://jmonod.lamayenne.e-lyco.fr/erasmus-2/",
+    "evidence_quote": "Dans le cadre de l’échange France-Allemagne avec ERASMUS, les 4èmes et les 3èmes germanistes (LV2). ont effectué un séjour à Niederaula et à Leipzig (1 journée). L'école partenaire « Gesamtschule Niederaula » se situe en Hesse. Les élèves de 3ème ont été accueilli...",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Collège Jacques Monod",
+    "city": "Laval",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://jmonod.lamayenne.e-lyco.fr/",
+    "evidence_quote": "Collège Jacques Monod | Collège - Laval"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence lists several Erasmus partner schools from Italy, Spain, Germany, and Portugal in text passages, but lacks a complete consolidated partner list with email addresses for contacts. 3 page(s) could not be read. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 55.1,
+  "crawl_s": 16.8,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 19.6,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "email_search_s": 0.0,
+  "total_seconds": 104.8
+ }
+}
