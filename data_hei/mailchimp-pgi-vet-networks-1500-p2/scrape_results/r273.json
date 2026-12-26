@@ -1,0 +1,97 @@
+{
+ "row_id": "r273",
+ "scraped_at": "2026-12-26T14:15:32Z",
+ "contacts": {
+  "row_id": "r273",
+  "institution_name": "Stredná odborná škola techniky a služieb a Stredná priemyselná škola strojnícka a elektrotechnická, Pod amfiteátrom 7, Levice",
+  "institution_type": "school",
+  "official_website": "https://spslevice.sk/",
+  "country": {
+   "value": "Slovakia",
+   "source_url": "https://spslevice.sk/",
+   "evidence_quote": "Ul. Františka Hečku 25 93447 Levice Slovakia"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@spslevice.sk",
+  "generic_email_url": "https://spslevice.sk/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Stredná priemyselná škola Třebíč",
+    "partner_country": "Czech Republic",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://spslevice.sk/erasmus/",
+    "evidence_quote": "Stredná priemyselná škola Třebíč v Čechách",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Odborná škola strojárstva a obchodu Gyula Andrássy",
+    "partner_country": "Hungary",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://spslevice.sk/erasmus/",
+    "evidence_quote": "Odborná škola strojárstva a obchodu Gyula Andrássy v Miškolci",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Odborná škola v Tampere",
+    "partner_country": "Finland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://spslevice.sk/erasmus/",
+    "evidence_quote": "Odborná škola v Tampere vo Fínsku",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "LCKZiU",
+    "partner_country": "Poland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://spslevice.sk/erasmus/",
+    "evidence_quote": "LCKZiU z Poľska",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Stredná priemyselná škola strojnícka a elektrotechnická",
+    "city": "Levice",
+    "country": "Slovakia",
+    "role": "main",
+    "source_url": "https://spslevice.sk/",
+    "evidence_quote": "Ul. Františka Hečku 25 93447 Levice Slovakia"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides a list of specific Erasmus+ project partners but does not state a total number of institutional agreements. No specific Erasmus coordinator is named.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 9.0,
+  "crawl_s": 12.5,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 32.7
+ }
+}
