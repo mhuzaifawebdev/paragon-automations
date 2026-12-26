@@ -1,0 +1,106 @@
+{
+ "row_id": "r161",
+ "scraped_at": "2026-12-26T15:41:05Z",
+ "contacts": {
+  "row_id": "r161",
+  "institution_name": "Tesla-Schule (Gemeinschaftsschule)",
+  "institution_type": "school",
+  "official_website": "https://www.tesla-schule.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@tesla-schule.de",
+  "generic_email_url": "https://www.tesla-schule.de/kontakt/",
+  "contact": {
+   "name": "Maja Wessolowski",
+   "designation": "Acting Deputy Head",
+   "designation_local": "",
+   "email": "sekretariat@tesla-schule.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.tesla-schule.de/kontakt/",
+   "evidence_quote": "Frau Maja Wessolowski ... komm. stellv. Schulleitung"
+  },
+  "alternates": [
+   {
+    "name": "Sven Nötzel",
+    "designation": "Head",
+    "designation_local": "",
+    "email": "sekretariat@tesla-schule.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.tesla-schule.de/kontakt/",
+    "evidence_quote": "komm. stellv. Schulleitung ... Herr Sven Nötzel",
+    "why_chosen": "Principal / director (no Erasmus contact found). Sven Nötzel holds a leadership role at the school."
+   },
+   {
+    "name": "Dirk Medrow",
+    "designation": "Head of Primary Level",
+    "designation_local": "",
+    "email": "sekretariat-gs@tesla.schule.berlin.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.tesla-schule.de/kontakt/",
+    "evidence_quote": "Leitung Grundstufe ... Herr Dirk Medrow",
+    "why_chosen": "Principal / director (no Erasmus contact found). Dirk Medrow is the head of the primary level of the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Maja Wessolowski is listed as the acting deputy head of the school.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Landesförderverband",
+    "partner_country": "Germany",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.tesla-schule.de/foerderverein/",
+    "evidence_quote": "Der Förderverein ist Mitglied beim Landesförderverband www.lsfb.de.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Tesla-Schule (Sekundarstufe)",
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.tesla-schule.de/",
+    "evidence_quote": "Tesla-Schule (Sekundarstufe)"
+   },
+   {
+    "campus_name": "Tesla-Schule (Grundstufe)",
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "branch",
+    "source_url": "https://www.tesla-schule.de/",
+    "evidence_quote": "Tesla-Schule (Grundstufe)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides contact details for the school administration and mentions one network association, but no specific international student or staff mobility partners are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 10.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.0,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 23.6
+ }
+}
