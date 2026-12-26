@@ -1,0 +1,129 @@
+{
+ "row_id": "r263",
+ "scraped_at": "2026-12-26T14:11:48Z",
+ "contacts": {
+  "row_id": "r263",
+  "institution_name": "Vyšší odborná škola sociální a Střední pedagogická škola, Prachatice, Zahradní 249",
+  "institution_type": "school",
+  "official_website": "https://www.spgspt.cz/",
+  "country": {
+   "value": "Prachatice",
+   "source_url": "https://www.spgspt.cz/",
+   "evidence_quote": "Zahradní 249, 383 01 Prachatice"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "erasmus@spgspt.cz",
+  "generic_email_url": "https://www.spgspt.cz/erasmus-plus_prihlaseni.html",
+  "contact": {
+   "name": "Jiří Hudec",
+   "designation": "Erasmus Coordinator",
+   "designation_local": "",
+   "email": "erasmus@spgspt.cz",
+   "office_email": "",
+   "phone": "+420 777992984",
+   "source_url": "https://www.spgspt.cz/erasmus-plus_2024-2027.html",
+   "evidence_quote": "koordinátor Erasmus+: Jiří Hudec"
+  },
+  "alternates": [
+   {
+    "name": "Mgr. Marie Trnková",
+    "designation": "School Principal",
+    "designation_local": "",
+    "email": "krejsa@spgspt.cz",
+    "office_email": "",
+    "phone": "388 318 578",
+    "source_url": "https://www.spgspt.cz/kontakt.html",
+    "evidence_quote": "Mgr. Marie Trnková | ... ředitelka školy |",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the director of the institution, providing head-level administrative oversight."
+   },
+   {
+    "name": "Jana Sosnová",
+    "designation": "School Secretary",
+    "designation_local": "",
+    "email": "sekretariat@spgspt.cz",
+    "office_email": "",
+    "phone": "388 312 214",
+    "source_url": "https://www.spgspt.cz/kontakt.html",
+    "evidence_quote": "Jana Sosnová | ... sekretářka školy |",
+    "why_chosen": "Secretary / administration (last resort). She serves as the school secretary handling general administrative inquiries."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. He is explicitly listed as the Erasmus+ coordinator and is the primary contact on file for international mobilities.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lakelands Childcare",
+    "partner_country": "Ireland",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.spgspt.cz/erasmus-plus_destinace.html",
+    "evidence_quote": "Partnerská organizace: Lakelands Childcare (9 Lakelands Road, Stillorgan, Dublin 18)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "KOO Meppel – Kinderopvang Organisatie Meppel",
+    "partner_country": "Netherlands",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.spgspt.cz/erasmus-plus_destinace.html",
+    "evidence_quote": "Partnerská organizace: KOO Meppel – Kinderopvang Organisatie Meppel (De Kampen 2a, 7943 HE Meppel)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Børnehuset Frederiksvej",
+    "partner_country": "Denmark",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.spgspt.cz/erasmus-plus_destinace.html",
+    "evidence_quote": "Partnerská organizace: Børnehuset Frederiksvej (Frederiksvej 51, 2000 Frederiksberg, Kodaň)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Norlandia Valhall Barnehage",
+    "partner_country": "Norway",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.spgspt.cz/erasmus-plus_destinace.html",
+    "evidence_quote": "Partnerská organizace: Norlandia Valhall Barnehage (Vestre Haugen 48, 1054 Oslo)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "VOŠS a SPgŠ Prachatice",
+    "city": "Prachatice",
+    "country": "Czech Republic",
+    "role": "main",
+    "source_url": "https://www.spgspt.cz/",
+    "evidence_quote": "Zahradní 249, 383 01 Prachatice"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists four specific partner organizations in Ireland, the Netherlands, Denmark, and Norway for Erasmus+ student traineeships. No total number of global partners is stated.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 13.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.1,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 23.1
+ }
+}
