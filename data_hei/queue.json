@@ -8208,7 +8208,7 @@
    "source": "Mailchimp - PGI - VET Networks (1500)",
    "file_id": "1pq1o609dxUKrMZDJeeToC5ZXBIcLpkEWRG7hFijF24Q",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Today's free AI allowance is used up.",
@@ -8216,17 +8216,30 @@
    "last_start": "2026-12-25T17:53:05Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 413,
+   "no_number": 294,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1hHPe9tiquFSa6fGE3f1Qedt8cxuksLBZ/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 378,
+   "finished": "2026-12-26T15:05:24Z",
+   "reason": "500 institutes, 320 with a contact"
   },
   {
    "batch": "mailchimp-pgi-staff-mobility-1500-p1",
    "source": "Mailchimp - PGI - Staff Mobility (1500)",
    "file_id": "1k43L13Q-b2YZBZC1Zay8M9Z64KzX24wlmmnh6BiK5cI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1000,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PGI - Staff Mobilit'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-26T15:05:24Z",
+   "last_start": "2026-12-26T15:05:24Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgi-staff-mobility-1500-p2",
@@ -8414,7 +8427,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-26T15:01:55Z",
+ "updated": "2026-12-26T15:05:24Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
