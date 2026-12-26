@@ -1,0 +1,112 @@
+{
+ "row_id": "r387",
+ "scraped_at": "2026-12-26T14:43:53Z",
+ "contacts": {
+  "row_id": "r387",
+  "institution_name": "Katedralskolan",
+  "institution_type": "school",
+  "official_website": "https://katedralskolan.uppsala.se/",
+  "country": {
+   "value": "Sweden",
+   "source_url": "https://katedralskolan.uppsala.se/",
+   "evidence_quote": "Study at university in Sweden or abroad? Are you unsure of the fact ? The International Baccalaureate Diploma Programme exists in 162 countries worldwide with over 5800 schools. One of these IB world schools is at Katedralskolan."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kanslikatedral@uppsala.se",
+  "generic_email_url": "https://katedralskolan.uppsala.se/",
+  "contact": {
+   "name": "Maja Stjärndotter",
+   "designation": "Administrator",
+   "designation_local": "",
+   "email": "Maja.Stjarndotter@uppsala.se",
+   "office_email": "",
+   "phone": "018-727 98 32",
+   "source_url": "https://katedralskolan.uppsala.se/kontakt/kansli-och-administration/",
+   "evidence_quote": "Maja Stjärndotter ... Kartläggare IM"
+  },
+  "alternates": [
+   {
+    "name": "Andreas Widmark",
+    "designation": "Principal",
+    "designation_local": "",
+    "email": "andreas.widmark@uppsala.se",
+    "office_email": "",
+    "phone": "018-727 98 11",
+    "source_url": "https://katedralskolan.uppsala.se/kontakt/ledning/",
+    "evidence_quote": "Rektor ... Andreas Widmark",
+    "why_chosen": "Principal / director (no Erasmus contact found). As the principal, he is the head of the institution and the primary contact for institutional matters."
+   },
+   {
+    "name": "Mikael Sjöholm",
+    "designation": "Program Principal (International Baccalaureate)",
+    "designation_local": "",
+    "email": "mikael.sjoholm@uppsala.se",
+    "office_email": "",
+    "phone": "018-727 27 02",
+    "source_url": "https://katedralskolan.uppsala.se/kontakt/ledning/",
+    "evidence_quote": "International Baccalaureate, Humanistiska programmet ... Mikael Sjöholm",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is responsible for the International Baccalaureate program, which is the school's primary international-facing academic program."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). She is a named administrator currently on file for the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Uppsala universitet",
+    "partner_country": "Sweden",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://katedralskolan.uppsala.se/",
+    "evidence_quote": "Särskilt utvald skola för utbildning av Uppsala universitets lärarstudenter.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Katedralskolan",
+    "city": "Uppsala",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://katedralskolan.uppsala.se/",
+    "evidence_quote": "Katedralskolan, Skolgatan 2, Uppsala"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence does not provide a list of Erasmus+ or international mobility partners, only a partnership with Uppsala University for teacher training.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 12.3,
+  "crawl_s": 16.4,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 31.3
+ }
+}
