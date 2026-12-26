@@ -1,0 +1,89 @@
+{
+ "row_id": "r258",
+ "scraped_at": "2026-12-26T15:55:57Z",
+ "contacts": {
+  "row_id": "r258",
+  "institution_name": "IES ALBA LONGA-JUNTA DE ANDALUCÍA",
+  "institution_type": "school",
+  "official_website": "https://www.juntadeandalucia.es/",
+  "country": {
+   "value": "España",
+   "source_url": "https://www.juntadeandalucia.es/informacion/contacto.html",
+   "evidence_quote": "El Responsable del tratamiento de sus datos personales es la Viceconsejería de la Consejería de Presidencia, Sanidad y Emergencias, cuya dirección es Palacio de San Telmo Avd. De Roma s/n. 41013 Sevilla (España)"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "consejero.cfm@juntadeandalucia.es",
+  "generic_email_url": "https://www.juntadeandalucia.es/organismos/fomentoymovilidad.html",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "I.E.S. Albert Einstein",
+    "partner_country": "España",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.juntadeandalucia.es/organismos/transparencia/contratos-convenios/convenios.html",
+    "evidence_quote": "Convenio entre el centro docente I.E.S. Albert Einstein y la empresa Agencia de Medio Ambiente y Agua de Andalucía para la realización de la fase de formación en empresas u organismos equiparados de las enseñanzas de formación profesional",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Agencia de Medio Ambiente y Agua de Andalucía",
+    "partner_country": "España",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.juntadeandalucia.es/organismos/transparencia/contratos-convenios/convenios.html",
+    "evidence_quote": "Convenio entre el centro docente I.E.S. Albert Einstein y la empresa Agencia de Medio Ambiente y Agua de Andalucía para la realización de la fase de formación en empresas u organismos equiparados de las enseñanzas de formación profesional",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "I.E.S. Hozgarganta",
+    "partner_country": "España",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.juntadeandalucia.es/organismos/transparencia/contratos-convenios/convenios.html",
+    "evidence_quote": "Convenio entre el centro docente I.E.S. Hozgarganta y la empresa Agencia de Medio Ambiente y Agua de Andalucía para la realización de la fase de formación en empresas u organismos equiparados de las enseñanzas de formación profesional",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sede",
+    "city": "Sevilla",
+    "country": "España",
+    "role": "main",
+    "source_url": "https://www.juntadeandalucia.es/organismos/fomentoymovilidad.html",
+    "evidence_quote": "Sevilla, 41018"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence primarily covers regional government portals and general public administration pages rather than specific international mobility pages or partner lists for the named institution.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 13.4,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "total_seconds": 27.7
+ }
+}
