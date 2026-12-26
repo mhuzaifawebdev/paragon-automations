@@ -1,0 +1,88 @@
+{
+ "row_id": "r148",
+ "scraped_at": "2026-12-26T15:39:17Z",
+ "contacts": {
+  "row_id": "r148",
+  "institution_name": "Leifheit Campus",
+  "institution_type": "school",
+  "official_website": "https://www.leifheit-campus.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.leifheit-campus.de/",
+   "evidence_quote": "Der LC wurde als eine von 50 Schulen deutschlandweit mit dem Siegel für das Sozialkompetenzprogramm „Lions Quest Erwachsen werden“ ausgezeichnet."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "schulverwaltung@leifheit-campus.de",
+  "generic_email_url": "https://www.leifheit-campus.de/",
+  "contact": {
+   "name": "Manuel Blank",
+   "designation": "Principal / Headmaster",
+   "designation_local": "",
+   "email": "manuel.blank@leifheit-campus.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.leifheit-campus.de/das-team/schulleitung/",
+   "evidence_quote": "Manuel Blank ... Schulleiter"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Manuel Blank is the head of the institution (Schulleiter) and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "AstraDirekt Leasing & Service GmbH",
+    "partner_country": "Deutschland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.leifheit-campus.de/lerner-elterninfos/leifheit-campus-von-a-bis-z/",
+    "evidence_quote": "Alle Lernenden mieten für die Dauer ihres Schulbesuches ein Schließfach bei der Firma AstraDirekt Leasing & Service GmbH (www.astradirekt.de). Die Vertragsangelegenheiten, die Abrechnung und Vergabe der Schließfächer sowie die Ausgabe der Zahlencodes erfolgt über die Firma.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "K. Dörflinger Gesellschaft für Elektroplanung mbH & Co. KG",
+    "partner_country": "Deutschland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.leifheit-campus.de/partner-und-foerderer/",
+    "evidence_quote": "Gefördert durch das Bundesministerium für Umwelt, Naturschutz, Bau und Reaktorsicherheit hat der Leifheit-Campus die Beleuchtung im Schulgebäude mit LED-Leuchten modernisiert, insbesondere in den Klassenräumen und der neuen Mensa. Die Durchführung der Maßnahme erfolgte durch die K. Dörflinger Gesellschaft für Elektroplanung mbH & Co. KG, Bahnhofstr. 1, 56370 Allendorf.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Leifheit-Campus",
+    "city": "Nassau",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.leifheit-campus.de/",
+    "evidence_quote": "Leifheit-Campus"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not contain a dedicated list of international Erasmus partner universities or schools, only local project partners and suppliers.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 10.7,
+  "crawl_s": 36.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 23.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 70.8
+ }
+}
