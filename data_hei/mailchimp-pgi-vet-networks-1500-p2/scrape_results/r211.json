@@ -1,0 +1,75 @@
+{
+ "row_id": "r211",
+ "scraped_at": "2026-12-26T14:02:04Z",
+ "contacts": {
+  "row_id": "r211",
+  "institution_name": "Győri SZC Kossuth Lajos Technikum és Kollégium",
+  "institution_type": "school",
+  "official_website": "https://www.kliszi.hu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "titkarsag@kliszi.hu",
+  "generic_email_url": "https://www.kliszi.hu/",
+  "contact": {
+   "name": "Herczeg Irén",
+   "designation": "school secretary at the director's secretariat",
+   "designation_local": "",
+   "email": "titkarsag@kliszi.hu",
+   "office_email": "",
+   "phone": "96/321-024",
+   "source_url": "https://www.kliszi.hu/rolunk/munkatarsak",
+   "evidence_quote": "Herczeg Irén ... iskolatitkár igazgatói titkáságon"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). Herczeg Irén is the school secretary and is listed as a contact on the staff page.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Sopron Egyetem",
+    "partner_country": "Hungary",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kliszi.hu/",
+    "evidence_quote": "Február 12-én a Sopron Egyetemen egy kedves, bensőséges ünnepség keretei között sor került az óvodai nevelő okleveles technikus szakma képzési programjának ünnepélyes átadására.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Győri SZC Kossuth Lajos Technikum és Kollégium",
+    "city": "Győr",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://www.kliszi.hu/",
+    "evidence_quote": "OM kód: 203037/018 | 9025 Győr, Kossuth Lajos u. 7."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence provides information on dual training partners and Erasmus+ project participants, but does not contain a formal list of international Erasmus+ partner universities.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.1,
+  "crawl_s": 10.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.0,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 19.7
+ }
+}
