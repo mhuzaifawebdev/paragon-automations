@@ -1,0 +1,80 @@
+{
+ "row_id": "r459",
+ "scraped_at": "2026-12-26T14:55:46Z",
+ "contacts": {
+  "row_id": "r459",
+  "institution_name": "Patronato de la Juventud Obrera",
+  "institution_type": "school",
+  "official_website": "https://fundacionpjo.es/",
+  "country": {
+   "value": "España",
+   "source_url": "https://fundacionpjo.es/",
+   "evidence_quote": "46020 · Valencia, España"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "fundacionpjo@fundacionpjo.es",
+  "generic_email_url": "https://fundacionpjo.es/",
+  "contact": {
+   "name": "Jesús Martínez",
+   "designation": "coordinator",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://fundacionpjo.es/",
+   "evidence_quote": "Hemos recibido en nuestro centro la visita de Jesús Martínez, coordinador de la Xarxa…"
+  },
+  "alternates": [],
+  "rung": "Other role. Jesús Martínez is mentioned as the coordinator of the Xarxa d'Escoles UNESCO visiting the center.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Gesamtschule",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://fundacionpjo.es/erasmus-ltpptl-meeting-germany-25-29-11-2019/",
+    "evidence_quote": "Último día en Neuss, hemos avanzado mucho en el proyecto Éramos +: Learning to play, playing to learn. Además de hacer nuevos amigos y aprender en el Gesamtschule. Danke Neuss",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Colegio Sagrada Familia – Fundación PJO",
+    "city": "Valencia",
+    "country": "España",
+    "role": "main",
+    "source_url": "https://fundacionpjo.es/",
+    "evidence_quote": "c/ Ricard Sanmartin, 3"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions participation in Erasmus+ projects with European partners, but only names one specific partner institution (Gesamtschule in Neuss, Germany). No individual staff contacts with stated formal titles are listed on the website.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.6,
+  "crawl_s": 22.3,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 1.2,
+  "total_seconds": 34.3
+ }
+}
