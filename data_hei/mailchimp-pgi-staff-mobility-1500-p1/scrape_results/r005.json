@@ -1,0 +1,117 @@
+{
+ "row_id": "r005",
+ "scraped_at": "2026-12-26T15:10:35Z",
+ "contacts": {
+  "row_id": "r005",
+  "institution_name": "AMDB, Association Maisons Don Bosco",
+  "institution_type": "unknown",
+  "official_website": "https://www.fondationdonbosco.org/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.fondationdonbosco.org/contactez-nous/",
+   "evidence_quote": "393 bis rue des Pyrénées – 75020 Paris – France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "David Crépy",
+   "designation": "Project Manager",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.fondationdonbosco.org/nos-partenaires/mecenes/",
+   "evidence_quote": "David Crépy ... Directeur de projets"
+  },
+  "alternates": [
+   {
+    "name": "Patrick Loyer",
+    "designation": "Financial Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.fondationdonbosco.org/la-fondation/organisation-gouvernance/",
+    "evidence_quote": "M. Patrick Loyer, Directeur financier",
+    "why_chosen": "Secretary / administration (last resort). Patrick Loyer is the Financial Director and a key staff member managing the foundation's operations."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). David Crépy is the Project Manager for the foundation and is listed as a contact for projects.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Don Bosco Network",
+    "partner_country": "International",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.fondationdonbosco.org/nos-partenaires/mecenes/",
+    "evidence_quote": "Notre Fondation est membre du réseau Don Bosco Network : la fédération des « ONG Don Bosco » dans le monde qui soutiennent les projets dans 136 pays. Ensemble, ainsi, nous co-construisons des financements mutliples pour des projets d’envergures ou pour répondre aux « Appels d’urgence ».",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IECD",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.fondationdonbosco.org/nos-partenaires/mecenes/",
+    "evidence_quote": "Inscrit dans l’ADN de Don Bosco, le travail collaboratif se vit aussi avec d’autres structures fédératives comme l’IECD…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "SCOUTS ET GUIDES DE FRANCE (SGDF)",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.fondationdonbosco.org/projet/solidarite-careme-2027-reseau-des-maisons-don-bosco/",
+    "evidence_quote": "Pour un été sportif et créatif à Lakou Bosco, avec des jeux d’extérieur, des activités manuelles, des fournitures amenés par les scouts. LES SCOUTS ET GUIDES DE FRANCE (SGDF) Les […]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Fondation Don Bosco France",
+    "city": "Paris",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.fondationdonbosco.org/contactez-nous/",
+    "evidence_quote": "393 bis rue des Pyrénées – 75020 Paris – France"
+   },
+   {
+    "campus_name": "Fondation Don Bosco Belgique",
+    "city": "Woluwe-Saint-Lambert",
+    "country": "Belgium",
+    "role": "branch",
+    "source_url": "https://www.fondationdonbosco.org/contactez-nous/",
+    "evidence_quote": "Clos André Rappe, 8 – 1200 Woluwe-Saint-Lambert – Belgique"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The institution is a foundation that supports a network of schools and social houses rather than being a single university or college itself. No specific Erasmus+ mobility agreements are listed, only general collaborative networks.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.9,
+  "crawl_s": 29.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 195.2,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 230.7
+ }
+}
