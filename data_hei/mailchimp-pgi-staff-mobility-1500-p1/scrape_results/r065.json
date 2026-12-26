@@ -1,0 +1,87 @@
+{
+ "row_id": "r065",
+ "scraped_at": "2026-12-26T15:19:17Z",
+ "contacts": {
+  "row_id": "r065",
+  "institution_name": "Liceum Ogólnokształcące im. Marii Skłodowskiej-Curie",
+  "institution_type": "school",
+  "official_website": "https://www.sklodowska.edu.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@sklodowska.edu.pl",
+  "generic_email_url": "https://www.sklodowska.edu.pl/",
+  "contact": {
+   "name": "Paweł Pawlik",
+   "designation": "School Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.sklodowska.edu.pl/strona-3321-pracownicy.html",
+   "evidence_quote": "Dyrektor Szkoły | ... mgr Paweł Pawlik |"
+  },
+  "alternates": [
+   {
+    "name": "Grzegorz Tyroń",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.sklodowska.edu.pl/strona-3321-pracownicy.html",
+    "evidence_quote": "Zastępca dyrektora | ... mgr Grzegorz Tyroń |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Grzegorz Tyroń serves as the deputy director and assists in school leadership."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Paweł Pawlik is the principal of the school and the primary administrative head for institutional contacts.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "hiszpańskiej szkole",
+    "partner_country": "Hiszpania",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://www.sklodowska.edu.pl/strona-3356-erasmus.html",
+    "evidence_quote": "obserwacja pracy nauczycieli wychowania fizycznego („job shadowing”) w hiszpańskiej szkole.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Liceum Ogólnokształcące im. Marii Skłodowskiej-Curie",
+    "city": "Czechowice-Dziedzice",
+    "country": "Polska",
+    "role": "main",
+    "source_url": "https://www.sklodowska.edu.pl/strona-3356-erasmus.html",
+    "evidence_quote": "Erasmus+ w LO im. Marii Skłodowskiej-Curie w Czechowicach-Dziedzicach"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 8,
+  "coverage_note": "The specific names of partner schools in Spain and Italy are not explicitly listed in the text, only general references to partner schools in Spain and group mobility in Italy.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.6,
+  "crawl_s": 14.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.1,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 21.1
+ }
+}

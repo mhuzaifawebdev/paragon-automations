@@ -1,0 +1,70 @@
+{
+ "row_id": "r068",
+ "scraped_at": "2026-12-26T15:19:47Z",
+ "contacts": {
+  "row_id": "r068",
+  "institution_name": "Ufficio Scolastico Regionale Abruzzo",
+  "institution_type": "unknown",
+  "official_website": "https://www.inps.it/",
+  "country": {
+   "value": "Italia",
+   "source_url": "https://www.inps.it/it/it/sedi-e-contatti/contatti/contact-center-multicanale.html",
+   "evidence_quote": "Questo servizio fornisce informazioni e servizi online in otto lingue (italiano, tedesco, inglese, francese, arabo, polacco, spagnolo e russo), utilizzando operatori bilingue per i lavoratori stranieri, per gli extracomunitari e per cittadini residenti in paesi diversi dall’Italia. Il servizio in lingua straniera è attivo dal lunedì al venerdì dalle 9 alle 14, mentre non è disponibile il sabato."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Giuseppe Conte",
+   "designation": "Head of International Relations Directorate",
+   "designation_local": "",
+   "email": "dc.relazioniinternazionali@postacert.inps.gov.it",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.inps.it/it/it/l-istituto/struttura-organizzativa/direzioni-centrali/direzione-centrale-relazioni-internazionali.html",
+   "evidence_quote": "Responsabile: Giuseppe Conte"
+  },
+  "alternates": [],
+  "rung": "Head of international relations. Giuseppe Conte is the head of the international relations directorate and serves as the primary contact for international cooperation.",
+  "source": "web",
+  "confidence": 0.9,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "France Travail",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.inps.it/",
+    "evidence_quote": "A Bratislava i risultati dell’intesa tra l’Istituto e France Travail",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The institution is INPS, a national social security institute rather than a school or university, and the evidence lists general public services and internal directorates with few external international mobility partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.1,
+  "crawl_s": 16.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 21.2
+ }
+}
