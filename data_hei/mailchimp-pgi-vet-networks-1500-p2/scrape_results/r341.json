@@ -1,0 +1,77 @@
+{
+ "row_id": "r341",
+ "scraped_at": "2026-12-26T14:36:26Z",
+ "contacts": {
+  "row_id": "r341",
+  "institution_name": "Landesberufsschule Zell am See",
+  "institution_type": "college",
+  "official_website": "https://lbs-zell.salzburg.at/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@lbs-zell.salzburg.at",
+  "generic_email_url": "https://lbs-zell.salzburg.at/",
+  "contact": {
+   "name": "Mühlberger Salome",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "direktion@lbs-zell.salzburg.at",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://lbs-zell.salzburg.at/schule/team/verwaltung",
+   "evidence_quote": "Mühlberger Salome ... Schulleiterin"
+  },
+  "alternates": [
+   {
+    "name": "Haas Nadine",
+    "designation": "Head of Administration",
+    "designation_local": "",
+    "email": "sekretariat@lbs-zell.salzburg.at",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://lbs-zell.salzburg.at/schule/team/verwaltung",
+    "evidence_quote": "Haas Nadine ... Kanzleileiterin",
+    "why_chosen": "Secretary / administration (last resort). Haas Nadine is the Kanzleileiterin and handles administrative matters."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Mühlberger Salome is the Schulleiterin (Principal) of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Landesberufsschule Zell am See",
+    "city": "Zell am See",
+    "country": "Austria",
+    "role": "main",
+    "source_url": "https://lbs-zell.salzburg.at/",
+    "evidence_quote": "Landesberufsschule Zell am See"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The website does not provide a list of international partners or Erasmus+ agreements, although it mentions student internships in Malta.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 7.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 12.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 24.0
+ }
+}
