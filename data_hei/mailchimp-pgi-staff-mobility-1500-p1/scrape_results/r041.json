@@ -1,0 +1,77 @@
+{
+ "row_id": "r041",
+ "scraped_at": "2026-12-26T15:16:23Z",
+ "contacts": {
+  "row_id": "r041",
+  "institution_name": "Commune de Saint Philippe",
+  "institution_type": "unknown",
+  "official_website": "https://saintphilippe.re/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Olivier RIVIÈRE",
+   "designation": "Director of Publication",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://saintphilippe.re/les-mentions-legales/",
+   "evidence_quote": "Directeur de la publication : Olivier RIVIÈRE, Maire de Saint-Philippe"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Olivier Rivière is identified as the director of publication for the municipality.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Run Games",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://saintphilippe.re/",
+    "evidence_quote": "[Jeux de société à la bibliothèque de Saint-Philippe le 19 décembre]Petits et grands, à vos dés ! L’association Run Games, en partenariat avec la Ville de Saint-Philippe, vous invite à un après-midi et une soirée consacrés aux jeux de société.…",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Mairie de Saint-Philippe",
+    "city": "Saint-Philippe",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://saintphilippe.re/",
+    "evidence_quote": "Mairie de Saint-Philippe"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence comes from a French municipality's website and does not contain higher education mobility agreements or an international partner directory.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.5,
+  "crawl_s": 16.3,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 34.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "email_search_s": 1.1,
+  "total_seconds": 70.9
+ }
+}
