@@ -1,0 +1,103 @@
+{
+ "row_id": "r380",
+ "scraped_at": "2026-12-26T14:42:59Z",
+ "contacts": {
+  "row_id": "r380",
+  "institution_name": "Hagagymnasiet",
+  "institution_type": "school",
+  "official_website": "https://www.borlange.se/barn-och-utbildning/gymnasium/gymnasieskolor/alicelundsgymnasiet",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kommun@borlange.se",
+  "generic_email_url": "https://www.borlange.se/kommun-och-politik/kommunens-organisation/kontakta-kommunen",
+  "contact": {
+   "name": "Camilla Areteg",
+   "designation": "Skoladministratör",
+   "designation_local": "",
+   "email": "camilla.areteg@borlange.se",
+   "office_email": "",
+   "phone": "0243-648 81",
+   "source_url": "https://www.borlange.se/barn-och-utbildning/gymnasium/gymnasieskolor/alicelundsgymnasiet/kontakta-oss",
+   "evidence_quote": "Camilla Areteg ... Skoladministratör"
+  },
+  "alternates": [
+   {
+    "name": "Carolina Axelsson Svedjeland",
+    "designation": "Rektor",
+    "designation_local": "",
+    "email": "carolina.svedjeland@borlange.se",
+    "office_email": "",
+    "phone": "0243-744 80",
+    "source_url": "https://www.borlange.se/barn-och-utbildning/gymnasium/gymnasieskolor/alicelundsgymnasiet/kontakta-oss",
+    "evidence_quote": "Rektor ... Carolina Axelsson Svedjeland",
+    "why_chosen": "Principal / director (no Erasmus contact found). Carolina Axelsson Svedjeland is the principal of the school."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). Camilla Areteg is a school administrator and was the contact on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata (an item with exactly this name). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Alice Lundsgymnasiet",
+    "city": "Borlänge",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://www.borlange.se/barn-och-utbildning/gymnasium/gymnasieskolor/alicelundsgymnasiet/kontakta-oss",
+    "evidence_quote": "Adress: Röda vägen 3, 781 70 Borlänge"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides contact details for staff at Alice Lundsgymnasiet but does not contain a list of international partners or Erasmus+ agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 8.3,
+  "crawl_s": 16.8,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.0,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     561,
+     700
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     701,
+     840
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 33.0
+ }
+}
