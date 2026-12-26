@@ -1,0 +1,138 @@
+{
+ "row_id": "r378",
+ "scraped_at": "2026-12-26T16:10:36Z",
+ "contacts": {
+  "row_id": "r378",
+  "institution_name": "Hochrhein-Gymnasium Waldshut",
+  "institution_type": "school",
+  "official_website": "https://www.hgwt.de/",
+  "country": {
+   "value": "DE-79761 Waldshut-Tiengen",
+   "source_url": "https://www.hgwt.de/",
+   "evidence_quote": "Hochrhein-Gymnasium Waldshut Waldtorstraße 8 DE-79761 Waldshut-Tiengen"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@hochrhein-gymnasium.de",
+  "generic_email_url": "https://www.hgwt.de/kontakt.html",
+  "contact": {
+   "name": "Dr. Markus T. Funck",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "markus.funck@hochrhein-gymnasium.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.hgwt.de/das-hgwt/schulleitung.html",
+   "evidence_quote": "Schulleiter: ... OStD Dr. Markus T. Funck"
+  },
+  "alternates": [
+   {
+    "name": "Simone Padovan",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "simone.padovan@hochrhein-gymnasium.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.hgwt.de/das-hgwt/schulleitung.html",
+    "evidence_quote": "Stellvertreterin des Schulleiters: ... StD'in Simone Padovan",
+    "why_chosen": "Principal / director (no Erasmus contact found). Simone Padovan is the deputy head of the institution."
+   },
+   {
+    "name": "Samuel Graf",
+    "designation": "Erasmus+ Contact",
+    "designation_local": "",
+    "email": "Samuel.Graf@hochrhein-gymnasium.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.hgwt.de/erasmus-plus.html",
+    "evidence_quote": "Bei Fragen dürfen Sie sich gerne an Samuel Graf (Samuel.Graf@hochrhein-gymnasium.de <Samuel.Graf@hochrhein-gymnasium.de>) wenden.",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Samuel Graf is explicitly named as the contact person for questions regarding Erasmus+."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Dr. Markus T. Funck is the head of the institution (Schulleiter).",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "liceo classico Carducci",
+    "partner_country": "Italien",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.hgwt.de/erasmus-plus.html",
+    "evidence_quote": "Dank eines persönlichen Kontakts meines Kollegen Ottmar Gerlinger kam dann die Möglichkeit zustande, ans liceo classico Carducci zu kommen, was für mich als Lateinlehrerin auch fachlich sehr spannend war, da alle Schüler*innen Latein und Griechisch lernen. Und da die Italiener lediglich sechs Tage Osterferien haben, wir jedoch zwei Wochen, war dies der ideale Zeitpunkt für meinen Aufenthalt.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Gimnazija Želimlje",
+    "partner_country": "Slowenien",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.hgwt.de/erasmus-plus.html",
+    "evidence_quote": "Karen Elsäßer verbringt zwei Wochen am Gimnazija Želimlje",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Guadix",
+    "partner_country": "Spanien",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.hgwt.de/erasmus-plus.html",
+    "evidence_quote": "Vom 29.10. – 08.12.2023 war Teresa Roosmann aus der 10b des Hochrhein-Gymnasiums mit Erasmus+ in Guadix (Andalusien, Spanien). Hier ihr Erfahrungsbericht vom Aufenthalt und eine Präsentation ...",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hochrhein-Gymnasium Waldshut",
+    "city": "Waldshut-Tiengen",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://www.hgwt.de/",
+    "evidence_quote": "Hochrhein-Gymnasium Waldshut Waldtorstraße 8 DE-79761 Waldshut-Tiengen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 8,
+  "coverage_note": "The evidence lists specific partner schools mentioned in student Erasmus reports (such as liceo classico Carducci and Gimnazija Želimlje), but does not provide an exhaustive standalone partner institution list. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.3,
+  "crawl_s": 13.9,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     203
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 26.5
+ }
+}
