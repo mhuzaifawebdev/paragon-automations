@@ -1,0 +1,98 @@
+{
+ "row_id": "r225",
+ "scraped_at": "2026-12-26T15:53:20Z",
+ "contacts": {
+  "row_id": "r225",
+  "institution_name": "Lycée Victor Hugo",
+  "institution_type": "school",
+  "official_website": "https://www.vhugo.eu/",
+  "country": {
+   "value": "Italie",
+   "source_url": "https://www.vhugo.eu/",
+   "evidence_quote": "Enseignement de 2 cultures, les cultures françaises et italiennes."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Mission laïque française",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.vhugo.eu/",
+    "evidence_quote": "Le lycée Victor Hugo appartient au réseau de la Mission laïque française (Mlf)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Im Nomade",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.vhugo.eu/it/contacts/",
+    "evidence_quote": "Sito web creato da Im Nomade",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Victor Hugo",
+    "city": "Florence",
+    "country": "Italie",
+    "role": "main",
+    "source_url": "https://www.vhugo.eu/",
+    "evidence_quote": "50123 Florence"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 7,
+  "coverage_note": "No named staff members with explicit roles or specific external partner institutions are listed in the provided evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 56.4,
+  "crawl_s": 13.8,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 18.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     273
+    ],
+    "returned": 2,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 100.2
+ }
+}
