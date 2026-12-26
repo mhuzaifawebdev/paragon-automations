@@ -1,0 +1,125 @@
+{
+ "row_id": "r282",
+ "scraped_at": "2026-12-26T15:58:17Z",
+ "contacts": {
+  "row_id": "r282",
+  "institution_name": "LYCEE POLYVALENT PASTEUR",
+  "institution_type": "school",
+  "official_website": "https://www.lyceepasteurleblanc.fr/",
+  "country": {
+   "value": "FRANCE",
+   "source_url": "https://www.lyceepasteurleblanc.fr/",
+   "evidence_quote": "Adresse: 12 boulevard François Mitterrand, 36300 Le Blanc FRANCE"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0360005k@ac-orleans-tours.fr",
+  "generic_email_url": "https://www.lyceepasteurleblanc.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Sorbonne-Université",
+    "partner_country": "France",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "- la collection de minéraux de Sorbonne-Université :",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Institut du monde arabe",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "- l'Institut du monde arabe",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Muséum national d'histoire naturelle",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "- Muséum national d'histoire naturelle (avec la Grande galerie de l'évolution et la Galerie de paléontologie et d'anatomie comparée) :",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Région Centre-Val de Loire",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "Nos élèves hellénistes préparent un voyage d'études en Grèce pour explorer sur le terrain le berceau de notre culture européenne. Déjà soutenu par la Région Centre-Val de Loire et la Maison des Lycéens, ce projet est ouvert au mécénat citoyen sur la Trousse à projets.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Maison des Lycéens",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "Nos élèves hellénistes préparent un voyage d'études en Grèce pour explorer sur le terrain le berceau de notre culture européenne. Déjà soutenu par la Région Centre-Val de Loire et la Maison des Lycéens, ce projet est ouvert au mécénat citoyen sur la Trousse à projets.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Trousse à projets",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lyceepasteurleblanc.fr/rss.xml",
+    "evidence_quote": "Découvrir le projet et contribuer : https://trousseaprojets.fr/projet/25025-les-hellenistes-du-lycee-pasteur-a-la-decouverte-de-la-grece",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Pasteur",
+    "city": "Le Blanc",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.lyceepasteurleblanc.fr/",
+    "evidence_quote": "Lycée Pasteur, 12 boulevard François Mitterrand, 36300 Le Blanc"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 5,
+  "coverage_note": "No named staff or specific Erasmus+ mobility coordinators are listed in the evidence. Partner institutions mentioned are cultural and educational sites visited during student trips rather than formal Erasmus partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.8,
+  "crawl_s": 8.0,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 6,
+    "accepted": 6
+   }
+  ],
+  "total_seconds": 27.3
+ }
+}
