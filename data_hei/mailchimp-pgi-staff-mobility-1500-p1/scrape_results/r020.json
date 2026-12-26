@@ -1,0 +1,67 @@
+{
+ "row_id": "r020",
+ "scraped_at": "2026-12-26T15:11:09Z",
+ "contacts": {
+  "row_id": "r020",
+  "institution_name": "DEPARTEMENT DU VAL DE MARNE",
+  "institution_type": "unknown",
+  "official_website": "https://www.val-de-marne.gouv.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Emmanuel Dupuis",
+   "designation": "Director of Cabinet of the Prefect of Val-de-Marne",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.val-de-marne.gouv.fr/index.php/Mentions-legales",
+   "evidence_quote": "Emmanuel Dupuis, directeur de cabinet du préfet du Val-de-Marne"
+  },
+  "alternates": [],
+  "rung": "Other role. Emmanuel Dupuis is listed as the director of the cabinet of the prefect of Val-de-Marne.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Préfecture du Val-de-Marne",
+    "city": "CRETEIL",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.val-de-marne.gouv.fr/Vos-demarches/Centres-de-stages-de-sensibilisation-a-la-securite-routiere-Examen-psychotechnique-pour-l-aptitude-a-la-conduite",
+    "evidence_quote": "94000 CRETEIL"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 9,
+  "coverage_note": "The institution is a public administration office (Préfecture), so no academic staff, Erasmus coordinators, or partner institutions are listed in the evidence. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 13.6,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "email_search_s": 1.1,
+  "total_seconds": 25.0
+ }
+}
