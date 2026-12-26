@@ -1,0 +1,120 @@
+{
+ "row_id": "r090",
+ "scraped_at": "2026-12-26T15:27:01Z",
+ "contacts": {
+  "row_id": "r090",
+  "institution_name": "Ville de Caen",
+  "institution_type": "school",
+  "official_website": "https://caen.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ccas-caen@caen.fr",
+  "generic_email_url": "https://caen.fr/annuaire?tid=118",
+  "contact": {
+   "name": "Nicolas Escach",
+   "designation": "Deputy Mayor in charge of student life, international relations and tourism",
+   "designation_local": "",
+   "email": "n.escach@caen.fr",
+   "office_email": "",
+   "phone": "02 31 30 41 39",
+   "source_url": "https://caen.fr/le-programme-erasmus",
+   "evidence_quote": "Nicolas Escach ... Vie étudiante, relations internationales et tourisme"
+  },
+  "alternates": [],
+  "rung": "Vice-rector for international affairs. Nicolas Escach is the elected official responsible for international relations.",
+  "source": "web",
+  "confidence": 0.75,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Alexandria",
+    "partner_country": "États-unis",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Alexandria, États-unis (depuis le 28 octobre 1991)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lévis",
+    "partner_country": "Québec",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Lévis, Québec (depuis le 4 juin 2019)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Nashville",
+    "partner_country": "États-Unis",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Nashville, États-Unis (depuis le 11 avril 1991)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Portsmouth",
+    "partner_country": "Royaume-Uni",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Portsmouth, Royaume-Uni (depuis le 6 juin 1987)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Thiès",
+    "partner_country": "Sénégal",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Thiès, Sénégal (depuis juin 1992)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Würzburg",
+    "partner_country": "Allemagne",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://caen.fr/les-villes-partenaires",
+    "evidence_quote": "Würzburg, Allemagne (depuis le 29 mai 1962)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hôtel de Ville",
+    "city": "Caen",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://caen.fr/",
+    "evidence_quote": "Hôtel de Ville, Esplanade J.-M. Louvel"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 10,
+  "coverage_note": "The evidence covers the municipality of Caen and its international city partnerships, but lacks a complete list of specific partner schools or universities involved in Erasmus mobility.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.7,
+  "crawl_s": 11.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 18.9
+ }
+}
