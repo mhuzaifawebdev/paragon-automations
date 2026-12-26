@@ -1,0 +1,108 @@
+{
+ "row_id": "r298",
+ "scraped_at": "2026-12-26T16:00:37Z",
+ "contacts": {
+  "row_id": "r298",
+  "institution_name": "IES NUEVO SCALA",
+  "institution_type": "school",
+  "official_website": "https://www.iesnuevoscala.es/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Juan José Caballero",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.iesnuevoscala.es/equipo-directivo/",
+   "evidence_quote": "DIRECTOR: Juan José Caballero"
+  },
+  "alternates": [
+   {
+    "name": "Araceli Alba",
+    "designation": "Head of Studies",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.iesnuevoscala.es/equipo-directivo/",
+    "evidence_quote": "JEFATURA DE ESTUDIOS: Araceli Alba, Ana Belén Ariza, María José",
+    "why_chosen": "Secretary / administration (last resort). Araceli Alba is part of the studies management team."
+   },
+   {
+    "name": "Diego Arenas",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.iesnuevoscala.es/equipo-directivo/",
+    "evidence_quote": "SECRETARIO: Diego Arenas",
+    "why_chosen": "Secretary / administration (last resort). Diego Arenas is the secretary of the institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Juan José Caballero is listed as the Director of the institution and serves as the head contact.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Universidad de Granada",
+    "partner_country": "Spain",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.iesnuevoscala.es/category/campus-cientificos/",
+    "evidence_quote": "Durante el mes de julio de 2018, la Universidad de Granada ha desarrollado un campus llamado “SERÉ INGENIERA”,",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES Nuevo Scala",
+    "city": "Rute",
+    "country": "España",
+    "role": "main",
+    "source_url": "https://www.iesnuevoscala.es/",
+    "evidence_quote": "El Departamento de la Familia Profesional de Administración y Gestión del I.E.S. Nuevo Scalade Rute (Córdoba) agradece y reconoce públicamente la desinteresada labor de las empresasprivadas y entidades públicas que han colaborado en la realización del período de Formaciónen Centros de Trabajo de nuestro alumnado de 2º de F.P.I.G.M. de Gestión Administrativa yde 2º de […]"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not contain a dedicated list of Erasmus+ partner institutions or specific international mobility coordinator emails.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 19.8,
+  "crawl_s": 20.6,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     141,
+     228
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 44.0
+ }
+}
