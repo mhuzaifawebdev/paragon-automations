@@ -1,0 +1,79 @@
+{
+ "row_id": "r201",
+ "scraped_at": "2026-12-26T15:47:49Z",
+ "contacts": {
+  "row_id": "r201",
+  "institution_name": "Friedrich-Wilhelm Gymnasium Trier",
+  "institution_type": "school",
+  "official_website": "https://www.fwg-trier.de/",
+  "country": {
+   "value": "Trier",
+   "source_url": "https://www.fwg-trier.de/",
+   "evidence_quote": "54295 Trier"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "verwaltung@fwg-trier.com",
+  "generic_email_url": "https://www.fwg-trier.de/",
+  "contact": {
+   "name": "Karin Udelhoven",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.fwg-trier.de/fileadmin/99-downloads/Organigramm/Organigramm_04-09-2026__neu_.pdf",
+   "evidence_quote": "Schulleiterin ... OStD‘ Karin Udelhoven"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Karin Udelhoven is the head of the institution (Schulleiterin).",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 9,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Friedrich-Wilhelm-Gymnasium",
+    "city": "Trier",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.fwg-trier.de/",
+    "evidence_quote": "Friedrich-Wilhelm-Gymnasium"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 9,
+  "coverage_note": "The evidence does not contain any partner institutions or cooperation networks.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 9.7,
+  "crawl_s": 18.7,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 33.5
+ }
+}
