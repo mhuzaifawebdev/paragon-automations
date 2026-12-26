@@ -1,0 +1,111 @@
+{
+ "row_id": "r143",
+ "scraped_at": "2026-12-26T15:38:19Z",
+ "contacts": {
+  "row_id": "r143",
+  "institution_name": "Gustav-Heinemann-Oberschule",
+  "institution_type": "school",
+  "official_website": "https://gho.berlin/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://gho.berlin/",
+   "evidence_quote": "Hoher Besuch an der GHO: Mit Ihrer Exzellenz, Frau Mitsuko Shino, war erstmals die japanische Botschafterin in Deutschland an unserer Schule zu Gast. In Gesprächen mit Schüler:innen berichtete sie über ihren diplomatischen Werdegang, ihre Arbeit bei den Vereinten Nationen und…"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@ghoberlin.de",
+  "generic_email_url": "https://gho.berlin/homepage-ansprechpartner/",
+  "contact": {
+   "name": "Felix Fischer",
+   "designation": "Erasmus Coordinator",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://gho.berlin/erasmusprojekt-speak-up-kick-off-and-der-heinemann/",
+   "evidence_quote": "Das Projekt „Speak Up!“ entstand aus der Arbeit eines internationalen Teams, das von Felix Fischer, Erasmuskoordinator der Gustav-Heinemann-Oberschule, Sara Brunno, Erasmuskoordinatorin des Liceo Scientifico „O.M. Corbino“ in Italien, Andrie Kontozi, Erasmuskoordinatorin des Paralimni Lyceum in Zypern und Anja Chelminska, Schulleiterin einer Schule in Slone, Polen, gebildet wurde."
+  },
+  "alternates": [
+   {
+    "name": "Carsten Hintze",
+    "designation": "Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://gho.berlin/schulleitung/",
+    "evidence_quote": "Schulleiter: | Hr. Carsten Hintze |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Carsten Hintze is the head of the school (Schulleiter)."
+   },
+   {
+    "name": "Sven Schmidt",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://gho.berlin/schulleitung/",
+    "evidence_quote": "Schulleiter: | Hr. Sven Schmidt |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Sven Schmidt serves as the deputy head of the school."
+   }
+  ],
+  "rung": "Mobility coordinator. Felix Fischer is explicitly named as the Erasmus coordinator managing the international mobility and projects.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Liceo Scientifico „O.M. Corbino“",
+    "partner_country": "Italien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://gho.berlin/erasmusprojekt-speak-up-kick-off-and-der-heinemann/",
+    "evidence_quote": "Das Projekt „Speak Up!“ entstand aus der Arbeit eines internationalen Teams, das von Felix Fischer, Erasmuskoordinator der Gustav-Heinemann-Oberschule, Sara Brunno, Erasmuskoordinatorin des Liceo Scientifico „O.M. Corbino“ in Italien, Andrie Kontozi, Erasmuskoordinatorin des Paralimni Lyceum in Zypern und Anja Chelminska, Schulleiterin einer Schule in Slone, Polen, gebildet wurde.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Paralimni Lyceum",
+    "partner_country": "Zypern",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://gho.berlin/erasmusprojekt-speak-up-kick-off-and-der-heinemann/",
+    "evidence_quote": "Das Projekt „Speak Up!“ entstand aus der Arbeit eines internationalen Teams, das von Felix Fischer, Erasmuskoordinator der Gustav-Heinemann-Oberschule, Sara Brunno, Erasmuskoordinatorin des Liceo Scientifico „O.M. Corbino“ in Italien, Andrie Kontozi, Erasmuskoordinatorin des Paralimni Lyceum in Zypern und Anja Chelminska, Schulleiterin einer Schule in Slone, Polen, gebildet wurde.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gustav-Heinemann-Oberschule",
+    "city": "Berlin",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://gho.berlin/kontakt/",
+    "evidence_quote": "Tirschenreuther Ring 48"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists a few specific partner schools involved in Erasmus and exchange programs, but does not provide an exhaustive total partner list or direct email addresses for the listed contacts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.4,
+  "crawl_s": 13.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 58.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 76.9
+ }
+}

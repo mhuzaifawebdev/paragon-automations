@@ -1,0 +1,112 @@
+{
+ "row_id": "r140",
+ "scraped_at": "2026-12-26T15:38:21Z",
+ "contacts": {
+  "row_id": "r140",
+  "institution_name": "Staatliche Realschule Hoechstadt",
+  "institution_type": "school",
+  "official_website": "https://web3.realschule-hoechstadt.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "verwaltung@realschule-hoechstadt.de",
+  "generic_email_url": "https://web3.realschule-hoechstadt.de/",
+  "contact": {
+   "name": "Markus Ott",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "verwaltung@realschule-hoechstadt.de",
+   "office_email": "",
+   "phone": "09193 508190",
+   "source_url": "https://web3.realschule-hoechstadt.de/",
+   "evidence_quote": "Ihr/Euer Schulleiter ... Markus Ott"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Markus Ott is the headmaster of Staatliche Realschule Höchstadt.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini. 16 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Eco-Schools",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://web3.realschule-hoechstadt.de/erasmus.html",
+    "evidence_quote": "Als ausgezeichnete „Umweltschule in Europa“ möchten wir als Teil des weltweiten Eco-Schools-Netzwerkes Kontakt zu anderen Schulen aufnehmen und unsere Arbeit innerhalb der Bienen und Garten AG im Austausch mit anderen europäischen Schulen fortsetzen.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Davitt College",
+    "partner_country": "Ireland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://web3.realschule-hoechstadt.de/erasmus.html",
+    "evidence_quote": "Durch die äußeren Umstände der letzten Jahre haben wir den Kontakt zu unserer Partnerschule Davitt College in Castlebar / Irland nur virtuell aufrechterhalten können. Mit ErasmusPlus konnten wir diese Partnerschaft wieder im Austausch und in der Projektarbeit aufleben lassen.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Collège Joliot Curie",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://web3.realschule-hoechstadt.de/-erasmusplus-accreditation-2021-2027.html",
+    "evidence_quote": "International partnerships: The school collaborates with partner schools across Europe. We have a sister school in the West of Ireland, Davitt College Castlebar as well as environmental projects and visits with the Collège Joliot Curie in Tergnier, France. But we are always open to meet new friends!",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Davitt College Castlebar",
+    "partner_country": "Ireland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://web3.realschule-hoechstadt.de/-erasmusplus-accreditation-2021-2027.html",
+    "evidence_quote": "International partnerships: The school collaborates with partner schools across Europe. We have a sister school in the West of Ireland, Davitt College Castlebar as well as environmental projects and visits with the Collège Joliot Curie in Tergnier, France. But we are always open to meet new friends!",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Staatliche Realschule Höchstadt",
+    "city": "Höchstadt",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://web3.realschule-hoechstadt.de/",
+    "evidence_quote": "Rothenburger Straße 10, 91315 Höchstadt"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 3,
+  "coverage_note": "No dedicated Erasmus+ coordinator is named in the evidence, so the principal is returned. Specific mobility counts or full list of international partners are not provided. 16 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.1,
+  "crawl_s": 21.4,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 63.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     91
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 89.1
+ }
+}
