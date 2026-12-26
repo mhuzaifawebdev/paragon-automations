@@ -1,0 +1,130 @@
+{
+ "row_id": "r099",
+ "scraped_at": "2026-12-26T13:44:51Z",
+ "contacts": {
+  "row_id": "r099",
+  "institution_name": "Felcsúti Letenyey Lajos Gimnázium Technikum és Szakképző Iskola",
+  "institution_type": "school",
+  "official_website": "https://letenyeyiskola.hu/",
+  "country": {
+   "value": "Hungary",
+   "source_url": "https://letenyeyiskola.hu/english/Contact",
+   "evidence_quote": "Hungary"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "titkarsag@letenyeyiskola.hu",
+  "generic_email_url": "https://letenyeyiskola.hu/english/home",
+  "contact": {
+   "name": "Bányai György",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "banyai.gyorgy@letenyeyiskola.hu",
+   "office_email": "",
+   "phone": "+36 30 883-85-14",
+   "source_url": "https://letenyeyiskola.hu/english/Contact",
+   "evidence_quote": "Headmaster: Bányai György"
+  },
+  "alternates": [
+   {
+    "name": "Kiss Annamária",
+    "designation": "Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "+36 (30) 883-85-14",
+    "source_url": "https://letenyeyiskola.hu/",
+    "evidence_quote": "Kiss Annamária ... igazgató",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the director of the institution."
+   },
+   {
+    "name": "Ágnes Kazinczy-Jámbor",
+    "designation": "German teacher",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://letenyeyiskola.hu/english/home",
+    "evidence_quote": "Ágnes Kazinczy-Jámbor ... German teacher",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is a language teacher at the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the headmaster of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Puskás Ferenc Football Academy",
+    "partner_country": "Hungary",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://letenyeyiskola.hu/english/home",
+    "evidence_quote": "Letenyey is a general high school, vocational high school and vocational school. The students are between ages 14-19. We also teach many football players, who play at the Puskás Ferenc Football Academy in Felcsút.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Hotel Posseidon Palace",
+    "partner_country": "Greece",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://letenyeyiskola.hu/english/home",
+    "evidence_quote": "A 2025-ös tanév sem telhet el Erasmus utazás nélkül. 2025.10.07-én 22 fős diáksereg indult Hellász területére, hogy újra szakmába illő gyakorlatokban legyen részük. Majd 2025.10.20-án fognak hazaérkezni, addig is rengeteg élmény és lehetőség vár rájuk. Már az első hét is igen mozgalmasan telt. Hosszú utazás után Szmolkáné Bene Ibolya és Jánosovits Miklós tanárurak kíséretében megérkeztek Leptokarya Hotel Posseidon Palaceba, ahol első nap felfedezték a környéket, pihentek, eligazítást kaptak a kö",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Olympos villas",
+    "partner_country": "Greece",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://letenyeyiskola.hu/english/home",
+    "evidence_quote": "Külhonba szakadt diákjainknak holnap hazafelé veszik az irányt. Zsúfolt, kalandokkal teli volt ez a hét is számukra. A mezőgazdászok egész héten az Olympos villas kertjét, udvarát tették rendbe, a tereprendezéstől a medence takarításig mindent ők végeztek.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Felcsúti Letenyey Lajos Gimnázium Technikum és Szakképző Iskola",
+    "city": "Felcsút",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://letenyeyiskola.hu/",
+    "evidence_quote": "Cím: 8086 Felcsút, Fő út 191."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 7,
+  "coverage_note": "The evidence mentions Erasmus+ mobility programs in Greece but does not provide a list of partner institutions. No specific Erasmus coordinator is named.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.7,
+  "crawl_s": 9.2,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     281,
+     385
+    ],
+    "returned": 7,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 14.0
+ }
+}

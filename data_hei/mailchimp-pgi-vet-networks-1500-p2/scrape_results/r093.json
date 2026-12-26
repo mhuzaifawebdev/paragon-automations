@@ -1,0 +1,137 @@
+{
+ "row_id": "r093",
+ "scraped_at": "2026-12-26T13:44:39Z",
+ "contacts": {
+  "row_id": "r093",
+  "institution_name": "Hotelschool Ter Duinen",
+  "institution_type": "college",
+  "official_website": "https://www.hotelschoolkoksijde.be/",
+  "country": {
+   "value": "Belgium",
+   "source_url": "https://www.hotelschoolkoksijde.be/",
+   "evidence_quote": "Belgium"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@hotelschoolkoksijde.be",
+  "generic_email_url": "https://www.hotelschoolkoksijde.be/",
+  "contact": {
+   "name": "André Bertrem",
+   "designation": "Alumnus",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.hotelschoolkoksijde.be/",
+   "evidence_quote": "André Bertrem ... commercieel directeur château La Haye"
+  },
+  "alternates": [
+   {
+    "name": "Olivier Willaert",
+    "designation": "Media and website contact",
+    "designation_local": "",
+    "email": "olivier.willaert@hotelschoolkoksijde.be",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.hotelschoolkoksijde.be/partners",
+    "evidence_quote": "Ziet u een fout in onze website? Laat het ons hier weten <olivier.willaert@hotelschoolkoksijde.be>.",
+    "why_chosen": "Secretary / administration (last resort). Olivier Willaert is listed as the contact person for website inquiries and alumni updates."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. André Bertrem is a listed alumnus of the institution.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Universiteit Trier",
+    "partner_country": "Germany",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hotelschoolkoksijde.be/",
+    "evidence_quote": "docent Universiteit Trier",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Happag Lloyd",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hotelschoolkoksijde.be/alumni",
+    "evidence_quote": "Happag Lloyd",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Jan De Nul",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hotelschoolkoksijde.be/alumni",
+    "evidence_quote": "hotelmanager &chef-kok baggerschip Jan De Nul",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Katholiek Onderwijs Vlaanderen",
+    "partner_country": "Belgium",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hotelschoolkoksijde.be/alumni",
+    "evidence_quote": "Pedagogisch begeleider en domeinverantwoordelijke voeding en horeca Katholiek Onderwijs Vlaanderen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Martin's Brugge & Brussels EU",
+    "partner_country": "Belgium",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.hotelschoolkoksijde.be/alumni",
+    "evidence_quote": "GM Martin's Brugge & Brussels EU",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Hotelschool Ter Duinen",
+    "city": "Koksijde",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.hotelschoolkoksijde.be/",
+    "evidence_quote": "Houtsaegerlaan 40, 8670 Koksijde, Belgium"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 5,
+  "coverage_note": "The website mentions Erasmus+ projects but does not provide a list of partner institutions or a dedicated international office contact.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 10.3,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 21.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 5
+   }
+  ],
+  "total_seconds": 33.2
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "row_id": "r096",
+ "scraped_at": "2026-12-26T13:44:37Z",
+ "contacts": {
+  "row_id": "r096",
+  "institution_name": "GO! Ensorinstituut Oostende",
+  "institution_type": "school",
+  "official_website": "https://www.ensorinstituut.be/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@ensorinstituut.be",
+  "generic_email_url": "https://www.ensorinstituut.be/contactvoltijdsduaal",
+  "contact": {
+   "name": "Barbara Himpens",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "barbara.himpens@ensorinstituut.be",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ensorinstituut.be/contactvoltijdsduaal",
+   "evidence_quote": "Barbara Himpens ... Directeur"
+  },
+  "alternates": [
+   {
+    "name": "Charlot Vercruysse",
+    "designation": "Coordinator Internationalization & Language Policy",
+    "designation_local": "",
+    "email": "charlot.vercruysse@ensorinstituut.be",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.ensorinstituut.be/contactvoltijdsduaal",
+    "evidence_quote": "Charlot Vercruysse ... Coördinator Internationalisering & taalbeleid",
+    "why_chosen": "Mobility coordinator. She is the designated coordinator for internationalization and language policy at the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). She is the director of the institution and was the contact on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "stad Oostende",
+    "partner_country": "Belgium",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ensorinstituut.be/zorgteamvoltijds",
+    "evidence_quote": "In ons team hebben we ook 1 brugfiguur van de stad Oostende. Deze bieden een luisterend oor, gaan mee op stap of komen op huisbezoek, geven informatie, bemiddelen, zoeken mee naar een oplossing voor jouw hulpvraag.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CLB",
+    "partner_country": "Belgium",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ensorinstituut.be/zorgteamvoltijds",
+    "evidence_quote": "Het zorgteam van de school schakelt de hulp van het CLB in.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "de Box",
+    "city": "Oostende",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.ensorinstituut.be/",
+    "evidence_quote": "Onze school bestaat uit drie campussen: de Box, de BeBox en de FoodBox."
+   },
+   {
+    "campus_name": "de BeBox",
+    "city": "Oostende",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.ensorinstituut.be/",
+    "evidence_quote": "Onze school bestaat uit drie campussen: de Box, de BeBox en de FoodBox."
+   },
+   {
+    "campus_name": "de FoodBox",
+    "city": "Oostende",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.ensorinstituut.be/",
+    "evidence_quote": "Onze school bestaat uit drie campussen: de Box, de BeBox en de FoodBox."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 6,
+  "coverage_note": "The institution mentions having partner schools in Finland and Portugal and a network of companies in Italy and Spain, but does not provide a specific list of names for these partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.5,
+  "crawl_s": 9.3,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 15.4
+ }
+}
