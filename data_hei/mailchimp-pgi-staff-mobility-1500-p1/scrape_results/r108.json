@@ -1,0 +1,101 @@
+{
+ "row_id": "r108",
+ "scraped_at": "2026-12-26T15:35:47Z",
+ "contacts": {
+  "row_id": "r108",
+  "institution_name": "Erasmus-Gymnasium Grevenbroich",
+  "institution_type": "school",
+  "official_website": "https://www.erasmus.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.erasmus.de/erasmusplus",
+   "evidence_quote": "Belgien, Deutschland, Frankreich, Griechenland, Italien, Malta, Niederlande, Österreich, Portugal, Spanien, Zypern |"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "erasgym@grevenbroich.de",
+  "generic_email_url": "https://www.erasmus.de/",
+  "contact": {
+   "name": "Renate Glees",
+   "designation": "Managing Director",
+   "designation_local": "",
+   "email": "pro.erasmus@t-online.de",
+   "office_email": "",
+   "phone": "02181 - 49 50 720",
+   "source_url": "https://www.erasmus.de/pro-erasmus",
+   "evidence_quote": "Renate Glees ... (Geschäftsführerin)"
+  },
+  "alternates": [
+   {
+    "name": "Christian Portleroi",
+    "designation": "Project Management Europaschule and Erasmus+",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.erasmus.de/erasmusplus",
+    "evidence_quote": "Christian Portleroi (Projektleitung Europaschule und Erasmus+)",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). He is explicitly listed as a contact for Erasmus+ projects."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. She is the contact person for the Pro-Erasmus association and was requested by the client.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Schülern aus Panningen (NL)",
+    "partner_country": "Netherlands",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.erasmus.de/",
+    "evidence_quote": "Begegnung zwischen Schülern aus Panningen (NL) und Grevenbroich",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Erasmus-Gymnasium",
+    "city": "Grevenbroich",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.erasmus.de/",
+    "evidence_quote": "Erasmus-Gymnasium in Grevenbroich"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The website section for partnerships is currently under construction, so a full list of partners is not available.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.7,
+  "crawl_s": 12.0,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 184.7,
+  "mode": "gemini",
+  "email_search_s": 1.3,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 203.7
+ }
+}
