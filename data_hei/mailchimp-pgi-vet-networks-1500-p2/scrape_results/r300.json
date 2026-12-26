@@ -1,0 +1,93 @@
+{
+ "row_id": "r300",
+ "scraped_at": "2026-12-26T14:20:05Z",
+ "contacts": {
+  "row_id": "r300",
+  "institution_name": "Dunaújvárosi SZC Szabolcs Vezér Technikum",
+  "institution_type": "school",
+  "official_website": "https://www.szabolcsvezer.hu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "iskola@szabolcsvezer.hu",
+  "generic_email_url": "https://www.szabolcsvezer.hu/",
+  "contact": {
+   "name": "Rákóczi Andrea",
+   "designation": "school secretary",
+   "designation_local": "",
+   "email": "titkarsag@szabolcsvezer.hu",
+   "office_email": "",
+   "phone": "+36704002686",
+   "source_url": "https://www.szabolcsvezer.hu/rolunk/munkatarsak",
+   "evidence_quote": "Rákóczi Andrea ... iskola titkár"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). As the school secretary, she is the primary administrative contact for the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 4,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Hotel Nautis",
+    "partner_country": "HU",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.szabolcsvezer.hu/kepzeseink/dualis",
+    "evidence_quote": "https://www.hotelnautis.hu/hu",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Velence Spa",
+    "partner_country": "HU",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.szabolcsvezer.hu/kepzeseink/dualis",
+    "evidence_quote": "https://velencespa.com/",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Jankovich Hotel",
+    "partner_country": "HU",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.szabolcsvezer.hu/kepzeseink/dualis",
+    "evidence_quote": "https://jankovichhotel.hu/hotel?gad_source=1&gclid=CjwKCAiApY-7BhBjEiwAQMrrEYNYMV8YII8YHjgZB10M1Q-OLThH52-oM8pgyEftm8gswml-ZnxRPRoC7IYQAvD_BwE",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Dunaújvárosi SZC Szabolcs Vezér Technikum",
+    "city": "Pusztaszabolcs",
+    "country": "HU",
+    "role": "main",
+    "source_url": "https://www.szabolcsvezer.hu/",
+    "evidence_quote": "Pusztaszabolcs, Mátyás király út 14-16."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 4,
+  "coverage_note": "The evidence mentions Erasmus+ projects but does not provide a specific list of international academic partners. The listed partners are dual training company partners. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 9.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 15.3
+ }
+}
