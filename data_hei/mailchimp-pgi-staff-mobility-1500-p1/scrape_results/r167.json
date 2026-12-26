@@ -1,0 +1,91 @@
+{
+ "row_id": "r167",
+ "scraped_at": "2026-12-26T15:44:44Z",
+ "contacts": {
+  "row_id": "r167",
+  "institution_name": "Nikolaus-August-Otto-Schule",
+  "institution_type": "school",
+  "official_website": "https://nao-schule.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://nao-schule.de/schulleitung/",
+   "evidence_quote": "Ein bis zwei Intensiv-Klassen, in denen Schülerinnen und Schüler, die noch nicht lange in Deutschland leben und eine nichtdeutsche Herkunftssprache haben, vor allem in Deutsch unterrichtet werden, runden den Blumenstrauß an Möglichkeiten des Lernens ab."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@nao-schule.de",
+  "generic_email_url": "https://nao-schule.de/",
+  "contact": {
+   "name": "Kirsten Klug",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "klug@nao-schule.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://nao-schule.de/schulleitung/",
+   "evidence_quote": "Schulleiterin ... Kirsten Klug"
+  },
+  "alternates": [
+   {
+    "name": "Sabine Theis",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "theis@nao-schule.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://nao-schule.de/schulleitung/",
+    "evidence_quote": "Sabine Theis ... Stellvertretende Schulleiterin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Sabine Theis is the deputy head of the institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Kirsten Klug is the head of the institution (Schulleiterin).",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Futuraskolan International Stockholm",
+    "partner_country": "Sweden",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://nao-schule.de/",
+    "evidence_quote": "Als erste Lehrkräfte unserer Schule nahmen Frau Mir Ahmad und Frau Neubeck die Möglichkeit wahr, im Rahmen des Erasmus+-Programms ein Job Shadowing im europäischen Ausland zu absolvieren. Vier Tage lang besuchten sie die Futuraskolan International Stockholm und lernten dort den schwedischen Schulalltag kennen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Nikolaus-August-Otto-Schule",
+    "city": "Bad Schwalbach",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://nao-schule.de/",
+    "evidence_quote": "Nikolaus-August-Otto-Schule Bad Schwalbach – Kooperative Gesamtschule des Rheingau-Taunus-Kreises"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions a few partner schools visited for job shadowing or mobility (such as Futuraskolan International Stockholm), but does not provide a complete standalone partner list. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.3,
+  "crawl_s": 15.8,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 197.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 218.5
+ }
+}
