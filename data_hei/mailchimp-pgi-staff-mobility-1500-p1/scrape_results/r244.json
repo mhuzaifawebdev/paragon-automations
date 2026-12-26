@@ -1,0 +1,84 @@
+{
+ "row_id": "r244",
+ "scraped_at": "2026-12-26T15:54:57Z",
+ "contacts": {
+  "row_id": "r244",
+  "institution_name": "Maria-Ward-Schule Bad Homburg",
+  "institution_type": "school",
+  "official_website": "https://mws-hg.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@mws-hg.de",
+  "generic_email_url": "https://mws-hg.de/",
+  "contact": {
+   "name": "Dr. Leonie Fuhrmann",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "schulleitung@mws-hg.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://mws-hg.de/schulgemeinschaft/schulleitung/",
+   "evidence_quote": "Dr. Leonie Fuhrmann ... Schulleiterin"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Dr. Leonie Fuhrmann is the head of the institution as the principal and is listed as the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Loreto College",
+    "partner_country": "Australia",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://mws-hg.de/partnerschulen/",
+    "evidence_quote": "Partnerschule: Loreto College",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Collège St-Jean",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://mws-hg.de/partnerschulen/",
+    "evidence_quote": "Partnerschule: Collège St-Jean",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Maria-Ward-Schule Bad Homburg",
+    "city": "Bad Homburg",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://mws-hg.de/",
+    "evidence_quote": "Weinbergsweg 60 | 61348 Bad Homburg v.d.H."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists partner schools for exchanges in Australia and France, as well as Erasmus+ activities, but does not provide a full separate partner list or institutional Erasmus coordinator.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.2,
+  "crawl_s": 23.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 33.4
+ }
+}
