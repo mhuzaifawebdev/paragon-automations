@@ -1,0 +1,112 @@
+{
+ "row_id": "r075",
+ "scraped_at": "2026-12-26T15:25:36Z",
+ "contacts": {
+  "row_id": "r075",
+  "institution_name": "O.G.E.C du Sacré Coeur",
+  "institution_type": "school",
+  "official_website": "https://www.sacrecoeuraix.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "secretariat.ecole@sacrecoeuraix.com",
+  "generic_email_url": "https://www.sacrecoeuraix.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "scuola media Bonazzi - Lilli di Perugia",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.sacrecoeuraix.fr/",
+    "evidence_quote": "Dans le cadre du projet Erasmus avec la scuola media Bonazzi - Lilli di Perugia, les élèves ... (en voir +)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erasmus",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "study",
+    "source_url": "https://www.sacrecoeuraix.fr/LYCEE.htm",
+    "evidence_quote": "18 fév. 2026 – Mobilité Erasmus",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "UNESCO",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sacrecoeuraix.fr/LYCEE.htm",
+    "evidence_quote": "2 février 2026 – Semaine du son (UNESCO)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Mine de rien",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sacrecoeuraix.fr/COLLEGE.htm",
+    "evidence_quote": "Une belle découverte pour 4 classes de troisième. La compagnie \"Mine de rien\" leur a fait découvrir ... (en voir +)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ensemble scolaire du Sacré-Cœur",
+    "city": "Aix-en-Provence",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.sacrecoeuraix.fr/",
+    "evidence_quote": "Aix-en-Provence"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 5,
+  "coverage_note": "The evidence lists general school information, news about international trips and a specific Erasmus project partner school in Perugia, but lacks a comprehensive partner list or direct contact emails for specific international coordinators. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.3,
+  "crawl_s": 8.5,
+  "ai_calls": 6,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 324.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     281,
+     388
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 349.2
+ }
+}
