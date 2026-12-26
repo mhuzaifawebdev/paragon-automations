@@ -1,0 +1,93 @@
+{
+ "row_id": "r368",
+ "scraped_at": "2026-12-26T14:41:51Z",
+ "contacts": {
+  "row_id": "r368",
+  "institution_name": "Tehnička škola Ruđera Boškovića",
+  "institution_type": "school",
+  "official_website": "https://www.tsrb.hr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "tsrb@tsrb.hr",
+  "generic_email_url": "https://www.tsrb.hr/",
+  "contact": {
+   "name": "Josip Kličinović",
+   "designation": "Erasmus Coordinator",
+   "designation_local": "",
+   "email": "josip.klicinovic@skole.hr",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.tsrb.hr/kontakt-2/",
+   "evidence_quote": "ERASMUS KOORDINATOR ... Josip Kličinović, prof."
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. He is explicitly listed as the Erasmus Coordinator for the institution.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lycée Henri Loritz",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.tsrb.hr/erasmus/ka22sch/",
+    "evidence_quote": "Lycée Henri Loritz",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Šolski center Velenje",
+    "partner_country": "Slovenia",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.tsrb.hr/erasmus/ka22sch/",
+    "evidence_quote": "Šolski center Velenje",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Srednja škola „Marija Kiri Sklodovska“",
+    "partner_country": "North Macedonia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.tsrb.hr/memorandum-suradnja/",
+    "evidence_quote": "MEMORANDUM O SURADNJI SA SREDNJOM ŠKOLOM „MARIJA KIRI SKLODOVSKA“ IZ SKOPJA",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Tehnička škola Ruđera Boškovića",
+    "city": "Zagreb",
+    "country": "HR",
+    "role": "main",
+    "source_url": "https://www.tsrb.hr/",
+    "evidence_quote": "TEHNIČKA ŠKOLA RUĐERA BOŠKOVIĆA, ZAGREB"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides specific Erasmus+ project partners and a memorandum partner, but does not provide a comprehensive list of all institutional partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.3,
+  "crawl_s": 16.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 26.5
+ }
+}
