@@ -1,0 +1,107 @@
+{
+ "row_id": "r500",
+ "scraped_at": "2026-12-26T15:01:51Z",
+ "contacts": {
+  "row_id": "r500",
+  "institution_name": "Martin-Behaim-Schule",
+  "institution_type": "college",
+  "official_website": "https://behaimschule.org/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Heike Schwehn",
+   "designation": "Head of Department / Erasmus+ Coordinator",
+   "designation_local": "",
+   "email": "hschwehn@mbs-darmstadt.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://behaimschule.org/category/ueberuns/ansprechpartner/",
+   "evidence_quote": "Studiendirektorin Heike Schwehn ... Austauschprogramme „Erasmus +“"
+  },
+  "alternates": [
+   {
+    "name": "Dr. Gerald Hubacek",
+    "designation": "Principal",
+    "designation_local": "",
+    "email": "ghubacek@mbs-darmstadt.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://behaimschule.org/category/ueberuns/ansprechpartner/",
+    "evidence_quote": "Schulleiter ... Oberstudiendirektor Dr. Gerald Hubacek",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the principal of the institution."
+   },
+   {
+    "name": "Claudia Bärsch",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "cbaersch@mbs-darmstadt.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://behaimschule.org/category/ueberuns/ansprechpartner/",
+    "evidence_quote": "Stellvertretende Schulleiterin ... Studiendirektorin Claudia Bärsch",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the deputy principal of the institution."
+   }
+  ],
+  "rung": "Institutional Erasmus+ coordinator. She is explicitly listed as the contact for Erasmus+ exchange programs.",
+  "source": "web",
+  "confidence": 0.95,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "HEMS",
+    "partner_country": "unknown",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://behaimschule.org/page/2/?id=teamslot",
+    "evidence_quote": "Konsortiumstreffen MBS / HEMS / LGS in Bregenz und Dornbirn im Rahmen von Erasmus+",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "LGS",
+    "partner_country": "unknown",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://behaimschule.org/page/2/?id=teamslot",
+    "evidence_quote": "Konsortiumstreffen MBS / HEMS / LGS in Bregenz und Dornbirn im Rahmen von Erasmus+",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Martin-Behaim-Schule",
+    "city": "Darmstadt",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://behaimschule.org/",
+    "evidence_quote": "Martin-Behaim-Schule"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 8,
+  "coverage_note": "The institution mentions being part of a consortium with two other schools in Darmstadt-Dieburg but does not provide a comprehensive list of all international partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 9.9,
+  "crawl_s": 11.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 27.9
+ }
+}
