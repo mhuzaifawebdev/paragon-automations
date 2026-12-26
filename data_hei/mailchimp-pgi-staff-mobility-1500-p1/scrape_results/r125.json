@@ -1,0 +1,75 @@
+{
+ "row_id": "r125",
+ "scraped_at": "2026-12-26T15:34:33Z",
+ "contacts": {
+  "row_id": "r125",
+  "institution_name": "Waldorfschulverein Oldenburg  e.V.",
+  "institution_type": "school",
+  "official_website": "https://waldorf-oldenburg.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@fws-oldenburg.de",
+  "generic_email_url": "https://waldorf-oldenburg.de/",
+  "contact": {
+   "name": "Andreas Sprick",
+   "designation": "Administration Staff",
+   "designation_local": "",
+   "email": "a.sprick@fws-oldenburg.de",
+   "office_email": "",
+   "phone": "0441) 361618-15",
+   "source_url": "https://waldorf-oldenburg.de/kontakt/raeume-mieten/",
+   "evidence_quote": "Zudem werden Verwaltungsräume und Büroflächen angeboten, die gerne auch von Sportvereinen genutzt werden können. ... Herr Andreas Sprick"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Andreas Sprick handles administrative space rentals and general management matters.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "IES Santo Reino",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://waldorf-oldenburg.de/erasmus-plus/",
+    "evidence_quote": "Im laufenden Schuljahr wurde erstmals ein Spanien-Austausch an unserer Schule durchgeführt, nachdem Spanisch bereits seit vielen Jahren unterrichtet wird. Dank der Förderung durch Erasmus+ konnten Schülerinnen und Schüler der Klassen 11 und 12 unsere Partnerschule IES Santo Reino in Torredonjimeno (Andalusien) besuchen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Freie Waldorfschule Oldenburg",
+    "city": "Oldenburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://waldorf-oldenburg.de/",
+    "evidence_quote": "Freie Waldorfschule Oldenburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The website provides general school details, contact persons in administration, and mentions an Erasmus+ partner school in Spain, but does not list a comprehensive partner institution directory.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 12.5,
+  "crawl_s": 38.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 52.0
+ }
+}

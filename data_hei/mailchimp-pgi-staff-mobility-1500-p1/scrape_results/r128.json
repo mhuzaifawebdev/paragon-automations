@@ -1,0 +1,116 @@
+{
+ "row_id": "r128",
+ "scraped_at": "2026-12-26T15:34:35Z",
+ "contacts": {
+  "row_id": "r128",
+  "institution_name": "Geschwister-Prenski-Schule",
+  "institution_type": "school",
+  "official_website": "https://prenski.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sebvorstand@prenskineo.de",
+  "generic_email_url": "https://prenski.de/kontakt/ansprechpartnerinnen-duplicate/",
+  "contact": {
+   "name": "Kai Kuchenbecker",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://prenski.de/kontakt/ansprechpartnerinnen-duplicate/",
+   "evidence_quote": "Kai Kuchenbecker ... Schulleitung"
+  },
+  "alternates": [
+   {
+    "name": "Silvia Nulle",
+    "designation": "Erasmus+ Contact Person",
+    "designation_local": "",
+    "email": "silvia.nulle@schule-sh.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://prenski.de/erasmus-interkulturelle-projekte/",
+    "evidence_quote": "Silvia Nulle ... Ansprechpartnerin Erasmus+",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Silvia Nulle is explicitly named as the Erasmus+ contact person with her email provided."
+   },
+   {
+    "name": "Michèle Cau",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "+49451-12284811",
+    "source_url": "https://prenski.de/",
+    "evidence_quote": "Sekretariat I ... Michèle Cau",
+    "why_chosen": "Secretary / administration (last resort). Michèle Cau is a named administrative secretary at the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Kai Kuchenbecker is the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "La Rochelle",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://prenski.de/erasmus-interkulturelle-projekte/",
+    "evidence_quote": "La Rochelle (Frankreich)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Paris",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://prenski.de/erasmus-interkulturelle-projekte/",
+    "evidence_quote": "Paris (Frankreich)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Danzig",
+    "partner_country": "Poland",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://prenski.de/erasmus-gefoerderte-austauschprogramme/",
+    "evidence_quote": "An der Geschwister-Prenski-Schule kommen wir in vielfältigen Austauschprogrammen mit Schüler:innen anderer Nationalitäten zusammen. So gibt es regelmäßige Fahrten nach Danzig (8. Jahrgang), La Rochelle und Paris (10./11. Jahrgang).",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Geschwister-Prenski-Schule",
+    "city": "Lübeck",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://prenski.de/",
+    "evidence_quote": "Die Geschwister-Prenski-Schule ist eine Gemeinschaftsschule mit Oberstufe, die innenstadtnah am Gustav-Radbruch-Platz gelegen ist."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions exchange programs with schools in La Rochelle, Paris, and Danzig, but a dedicated partner list page is currently under construction.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 9.4,
+  "crawl_s": 24.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.4,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 41.2
+ }
+}
