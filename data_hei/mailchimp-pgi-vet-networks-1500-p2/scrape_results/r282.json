@@ -1,0 +1,109 @@
+{
+ "row_id": "r282",
+ "scraped_at": "2026-12-26T14:15:51Z",
+ "contacts": {
+  "row_id": "r282",
+  "institution_name": "FGU Nordvest",
+  "institution_type": "school",
+  "official_website": "https://fgunordvest.dk/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "fgu@fgunordvest.dk",
+  "generic_email_url": "https://fgunordvest.dk/",
+  "contact": {
+   "name": "Mikael Hansen",
+   "designation": "Development & Project Coordinator",
+   "designation_local": "",
+   "email": "mih@fgunordvest.dk",
+   "office_email": "",
+   "phone": "92 72 40 43",
+   "source_url": "https://fgunordvest.dk/om-fgu-nordvest/personale/",
+   "evidence_quote": "Mikael Hansen ... Udviklings- & projektkoordinator"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Mobility coordinator. Mikael Hansen is the Development & Project Coordinator and is the contact currently on file for international mobility projects.",
+  "source": "web",
+  "confidence": 0.85,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "VAAO",
+    "partner_country": "Finland",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://fgunordvest.dk/nyheder/",
+    "evidence_quote": "FGU Nordvest og VAAO bygger videre på stærkt Erasmus+-samarbejde",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Kragerø VGS",
+    "partner_country": "Norway",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://fgunordvest.dk/nyheder/",
+    "evidence_quote": "Forbesøg i Norge baner vejen for Erasmus+-udveksling mellem FGU Nordvest og Kragerø VGS",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Spesia",
+    "partner_country": "Finland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://fgunordvest.dk/nyheder/",
+    "evidence_quote": "Besøg fra Finland: Spesia gæster FGU Nordvest",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "FGU Nordvest - Morsø",
+    "city": "Nykøbing Mors",
+    "country": "Denmark",
+    "role": "branch",
+    "source_url": "https://fgunordvest.dk/",
+    "evidence_quote": "FGU Nordvest - Morsø"
+   },
+   {
+    "campus_name": "FGU Nordvest - Thisted",
+    "city": "Thisted",
+    "country": "Denmark",
+    "role": "branch",
+    "source_url": "https://fgunordvest.dk/",
+    "evidence_quote": "FGU Nordvest - Thisted"
+   },
+   {
+    "campus_name": "FGU Nordvest - Jammerbugt",
+    "city": "Aabybro",
+    "country": "Denmark",
+    "role": "branch",
+    "source_url": "https://fgunordvest.dk/",
+    "evidence_quote": "FGU Nordvest - Jammerbugt"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides news articles mentioning several Erasmus+ partners, but there is no formal list of all institutional agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 7.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 17.9
+ }
+}
