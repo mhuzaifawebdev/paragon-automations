@@ -1,0 +1,138 @@
+{
+ "row_id": "r353",
+ "scraped_at": "2026-12-26T16:07:24Z",
+ "contacts": {
+  "row_id": "r353",
+  "institution_name": "Fundación Educativa Santo Domingo",
+  "institution_type": "school",
+  "official_website": "https://fesd.es/",
+  "country": {
+   "value": "España",
+   "source_url": "https://fesd.es/",
+   "evidence_quote": "28015 - Madrid (España)"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Julia Moreno Rojo",
+   "designation": "General Director and Head of the Legal Area",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://fesd.es/equipo-de-gestion/",
+   "evidence_quote": "Dª Julia Moreno Rojo - Directora General y Responsable del Área Jurídica"
+  },
+  "alternates": [
+   {
+    "name": "Iván Calvo Alonso",
+    "designation": "Head of the Administrative Area",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://fesd.es/equipo-de-gestion/",
+    "evidence_quote": "D. Iván Calvo Alonso- Responsable del Área Administrativa",
+    "why_chosen": "Secretary / administration (last resort). He is responsible for the administrative area of the foundation."
+   },
+   {
+    "name": "María José Fernández Galleguillos",
+    "designation": "Head of the Pedagogical Area",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://fesd.es/equipo-de-gestion/",
+    "evidence_quote": "Dª. María José Fernández Galleguillos - Responsable del Área Pedagógica",
+    "why_chosen": "Other role. She leads the pedagogical area, which is central to the institution's educational mission."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). As the General Director, she is the head of the institution and oversees the management team.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "partners externos",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://fesd.es/",
+    "evidence_quote": "FUNDACIÓN EDUCATIVA SANTO DOMINGO y nuestros partners externos emplean cookies con finalidades técnicas y analíticas. Si desea continuar accediendo a nuestra página, debe otorgarnos su consentimiento expreso para su uso haciendo click en ACEPTAR. Puede obtener más información sobre las mismas y su configuración",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "empresas",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://fesd.es/wp-content/uploads/2023/06/PLAN-ESTRATEGICO-FESD.pdf",
+    "evidence_quote": "● Estudiar las posibles alianzas con empresas acordes a nuestro proyecto.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Centro Elemental de Música Loreto FESD",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://fesd.es/wp-content/uploads/2023/06/PLAN-ESTRATEGICO-FESD.pdf",
+    "evidence_quote": "Madrid, con la colaboración del Centro Elemental de Música Loreto FESD,",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Fundación Educativa Santo Domingo",
+    "city": "unknown",
+    "country": "España",
+    "role": "main",
+    "source_url": "https://fesd.es/",
+    "evidence_quote": "La Fundación Educativa Santo Domingo dispone en la actualidad de 38 Colegios y un Centro de Música en 29 ciudades y 10 Comunidades Autónomas."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides a strategic plan and organizational structure but does not list specific Erasmus+ or international mobility partners. The institution operates 38 schools across Spain.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 8.1,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1121,
+     1260
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     1261,
+     1298
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 22.0
+ }
+}
