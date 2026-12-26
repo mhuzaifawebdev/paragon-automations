@@ -1,0 +1,116 @@
+{
+ "row_id": "r106",
+ "scraped_at": "2026-12-26T15:30:09Z",
+ "contacts": {
+  "row_id": "r106",
+  "institution_name": "Oswald von Nell Breuning Schule Rödermark",
+  "institution_type": "school",
+  "official_website": "https://nellbreuningschule.de/home",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "nbs@nellbreuningschule.de",
+  "generic_email_url": "https://nellbreuningschule.de/home",
+  "contact": {
+   "name": "Fionna Schilling",
+   "designation": "European School Coordinator",
+   "designation_local": "",
+   "email": "f.schilling@nellbreuningschule.eu",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://nellbreuningschule.de/schulgemeinde/ansprechpartnerinnen",
+   "evidence_quote": "Europaschulkoordination ... Fionna Schilling"
+  },
+  "alternates": [
+   {
+    "name": "Christine Döbert",
+    "designation": "Principal",
+    "designation_local": "",
+    "email": "c.doebert@nellbreuningschule.eu",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://nellbreuningschule.de/schulgemeinde/schulleitung/team",
+    "evidence_quote": "Schulleiterin ... Christine Döbert",
+    "why_chosen": "Principal / director (no Erasmus contact found). Christine Döbert is the head (Schulleiterin) of the school."
+   },
+   {
+    "name": "Sonja Vallée-Tensnière",
+    "designation": "Erasmus+ Coordinator",
+    "designation_local": "",
+    "email": "s.vallee-tesniere@nellbreuningschule.eu",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://nellbreuningschule.de/schulgemeinde/ansprechpartnerinnen",
+    "evidence_quote": "Erasmus+ Koordination ... Sonja Vallée-Tensnière",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Sonja Vallée-Tensnière is the designated Erasmus+ coordinator handling international mobility projects."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. English / language or EU-project teacher (no Erasmus contact found). Fionna Schilling is listed as a coordinator for European School activities and was explicitly on file as the contact person.",
+  "source": "web",
+  "confidence": 0.55,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Partnerschulen der NBS (Spanien, Italien, Frankreich, Griechenland)",
+    "partner_country": "Spain, Italy, France, Greece",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://nellbreuningschule.de/unterricht-projekte/erasmus/langzeitmobilitaeten-fuer-schuelerinnen-und-schueler",
+    "evidence_quote": "Schulpartnerschaften: Schülerinnen und Schüler können an Partnerschulen der NBS (Spanien, Italien, Frankreich, Griechenland) in anderen europäischen Ländern lernen und dort den Schulalltag erleben. Sie leben vor Ort in einer Gastfamilie.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "DIPF | Leibniz-Instituts für Bildungsforschung und Bildungsinformation",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://nellbreuningschule.de/unterricht-projekte/qualitaetsentwicklung/campusschulprogramm-uni-frankfurt",
+    "evidence_quote": "Weitere Informationen zum Campusschulprogramm finden Sie unter diesem Link. An dem Programm beteiligt sind unter anderem das DIPF | Leibniz-Instituts für Bildungsforschung und Bildungsinformation und die Goethe-Universität Frankfurt am Main.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Goethe-Universität Frankfurt am Main",
+    "partner_country": "Germany",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://nellbreuningschule.de/unterricht-projekte/qualitaetsentwicklung/campusschulprogramm-uni-frankfurt",
+    "evidence_quote": "Weitere Informationen zum Campusschulprogramm finden Sie unter diesem Link. An dem Programm beteiligt sind unter anderem das DIPF | Leibniz-Instituts für Bildungsforschung und Bildungsinformation und die Goethe-Universität Frankfurt am Main.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Oswald-von-Nell-Breuning-Schule",
+    "city": "Rödermark",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://nellbreuningschule.de/home",
+    "evidence_quote": "Home: Oswald-von-Nell-Breuning-Schule, Rödermark"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions partner schools in Spain, Italy, France, and Greece generally, but does not provide a specific list containing the names of all individual partner institutions. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 9.1,
+  "crawl_s": 28.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 42.1
+ }
+}
