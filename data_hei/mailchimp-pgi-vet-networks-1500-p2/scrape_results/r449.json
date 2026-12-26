@@ -1,0 +1,133 @@
+{
+ "row_id": "r449",
+ "scraped_at": "2026-12-26T14:54:57Z",
+ "contacts": {
+  "row_id": "r449",
+  "institution_name": "MEDIZINISCHE HOCHSCHULE HANNOVER",
+  "institution_type": "university",
+  "official_website": "https://www.mhh.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.mhh.de/fwt2/ansprechpartnerinnen",
+   "evidence_quote": "OE 9110, Carl-Neuberg-Str. 1, 30625 Hannover, Deutschland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "buchroth.ina@mh-hannover.de",
+  "generic_email_url": "https://www.mhh.de/pflege/erasmus",
+  "contact": {
+   "name": "Axel Werres",
+   "designation": "General counseling, enrollment, Erasmus, student statistics",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "0511 532-6018",
+   "source_url": "https://www.mhh.de/studierendensekretariat/kontakt",
+   "evidence_quote": "Axel Werres ... Allgemeine Beratung, Einschreibung Promotions- und Masterstudiengänge, Erasmus, Studierendenstatistik, Befreiung Verwaltungskosten (Stipendium), Multicard"
+  },
+  "alternates": [],
+  "rung": "Mobility coordinator. He is listed as the contact person for Erasmus matters within the student secretariat.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Charta der Vielfalt",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "[Link zur Website von Charta der Vielfalt öffnet im neuen Fenster]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Initiative Wissenschaft Hannover",
+    "partner_country": "Germany",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "[Link zur Website von Initiative Wissenschaft Hannover öffnet im neuen Fenster]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "TÜV-Nord",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "[TÜV-Nord-Zertifikat mit weißer Schrift auf blauen Hintergrund]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Aktion Saubere Hände",
+    "partner_country": "Germany",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "[Link zur Website von Aktion Saubere Hände öffnet im neuen Fenster.]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Verband der Universitätsklinika Deutschlands",
+    "partner_country": "Germany",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "[Das Logo des Verbands der Universitätsklinika Deutschlands]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Medizinische Hochschule Hannover",
+    "city": "Hannover",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.mhh.de/",
+    "evidence_quote": "Medizinische Hochschule Hannover"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides specific contacts for Erasmus+ mobility but does not contain a list of partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.2,
+  "crawl_s": 20.8,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.7,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 5,
+    "accepted": 5
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 28.9
+ }
+}
