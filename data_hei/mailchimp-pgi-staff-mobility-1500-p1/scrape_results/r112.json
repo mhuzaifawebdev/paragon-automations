@@ -1,0 +1,66 @@
+{
+ "row_id": "r112",
+ "scraped_at": "2026-12-26T15:32:53Z",
+ "contacts": {
+  "row_id": "r112",
+  "institution_name": "Deutsche Schule Athen",
+  "institution_type": "school",
+  "official_website": "https://www.dsathen.gr/el",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@dsathen.gr",
+  "generic_email_url": "https://www.dsathen.gr/el",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Novo Nordisk",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.dsathen.gr/el/alles-draseis/dsa-running-team",
+    "evidence_quote": "Η ομάδα μας προσπαθεί να ευαισθητοποιήσει τον κόσμο και όσον αφορά την πάθηση του σακχαρώδη διαβήτη. Χορηγός της ομάδας είναι η εταιρία Novo Nordisk, η μεγαλύτερη εταιρία παραγωγής ινσουλίνης. Το Running Team της Γερμανικής Σχολής Αθηνών τρέχει, έχοντας στο στήθος του το μήνυμα Run to change diabetes!",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Deutsche Schule Athen",
+    "city": "Maroussi",
+    "country": "Greece",
+    "role": "main",
+    "source_url": "https://www.dsathen.gr/el",
+    "evidence_quote": "Δημοκρίτου 6 & Γερμανικής Σχολής Αθηνών, 151 23 Μαρούσι"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not provide a list of Erasmus+ or academic mobility partners. The institution is a German school abroad, and the provided contacts are for general school administration and specific projects rather than Erasmus+ coordination.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.1,
+  "crawl_s": 15.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 29.0
+ }
+}

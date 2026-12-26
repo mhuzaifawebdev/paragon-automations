@@ -1,0 +1,98 @@
+{
+ "row_id": "r117",
+ "scraped_at": "2026-12-26T15:33:20Z",
+ "contacts": {
+  "row_id": "r117",
+  "institution_name": "Bischöfliches Maria-Montessori-Schulzentrum Leipzig",
+  "institution_type": "school",
+  "official_website": "https://www.montessori-leipzig.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "l.jahn@montessori-leipzig.de",
+  "generic_email_url": "https://www.montessori-leipzig.de/unser-schulzentrum/beratungsteam/download/5349/1308/26",
+  "contact": {
+   "name": "Uta Conrady",
+   "designation": "Head of Primary School",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "0341 415707-0",
+   "source_url": "https://www.montessori-leipzig.de/lehrer-kontakte-grundschule",
+   "evidence_quote": "Uta Conrady ... Schulleiterin"
+  },
+  "alternates": [
+   {
+    "name": "Sebastian Heider",
+    "designation": "Head of the School Centre and Principal of Secondary School and Gymnasium",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "0341 415707-60",
+    "source_url": "https://www.montessori-leipzig.de/oberschule#kontakte",
+    "evidence_quote": "Sebastian Heider ... Leiter des Schulzentrums und Schulleiter von Oberschule und Gymnasium",
+    "why_chosen": "Principal / director (no Erasmus contact found). Sebastian Heider is the overall head of the school centre."
+   },
+   {
+    "name": "Andrea Bergner",
+    "designation": "Acting Head of the School Centre and Principal of Secondary School and Gymnasium",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.montessori-leipzig.de/lehrer-kontakte",
+    "evidence_quote": "Bergner, Andrea | ... Kommissarische Leiterin des Schulzentrums 2026/27 |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Andrea Bergner is the acting head of the school centre."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Uta Conrady is the head of the primary school at the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Le Faouët",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.montessori-leipzig.de/erasmus-internationale-kontakte",
+    "evidence_quote": "Vom 25. März bis 1. April besuchte ein Teil des 9. Jahrgangs ihre Austauschpartner*innen in der Bretagne, in der kleinen Stadt \"Le Faouet\". Die Austauschwoche begann mit zwei Ausflügen:",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Bischöfliches Montessori-Schulzentrum Leipzig",
+    "city": "Leipzig",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://www.montessori-leipzig.de/",
+    "evidence_quote": "Bischöfliches Montessori-Schulzentrum Leipzig"
+   }
+  ],
+  "stated_total": 3,
+  "stated_total_quote": "Unsere Schule hat bereits drei Partnerschulen im Ausland und auch viele Kontakte zu anderen Schulen. Das Erasmus+Team fragt diese Schulen gerne für dich an.",
+  "stated_total_url": "https://www.montessori-leipzig.de/erasmus-internationale-kontakte",
+  "truncated": true,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The website mentions that the school has three partner schools abroad, but only names the partner in Le Faouët, France.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 14.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.5,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 22.2
+ }
+}

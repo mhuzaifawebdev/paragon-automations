@@ -1,0 +1,101 @@
+{
+ "row_id": "r115",
+ "scraped_at": "2026-12-26T15:33:11Z",
+ "contacts": {
+  "row_id": "r115",
+  "institution_name": "Martin-Luther-Gymnnasium Frankenberg",
+  "institution_type": "school",
+  "official_website": "https://www.gymnasium-frankenberg.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.gymnasium-frankenberg.de/erasmus.html?file=files/aktuelles/Erasmus%2B/2026-09-17%20Pr%C3%A4sentation%20Erasmus%20Polen.pdf&cid=1786",
+   "evidence_quote": "Frankenberg, Deutschland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@gymnasium-frankenberg.de",
+  "generic_email_url": "https://www.gymnasium-frankenberg.de/",
+  "contact": {
+   "name": "Carsten Bittmann",
+   "designation": "Deputy Headmaster",
+   "designation_local": "",
+   "email": "c.bittmann@gymnasium-frankenberg.de",
+   "office_email": "",
+   "phone": "037206 2765",
+   "source_url": "https://www.gymnasium-frankenberg.de/leitung.html",
+   "evidence_quote": "Carsten Bittmann ... stellvertretender Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Ingo Pezold",
+    "designation": "Headmaster",
+    "designation_local": "",
+    "email": "i.pezold@gymnasium-frankenberg.de",
+    "office_email": "",
+    "phone": "037206 2765",
+    "source_url": "https://www.gymnasium-frankenberg.de/leitung.html",
+    "evidence_quote": "Ingo Pezold",
+    "why_chosen": "Principal / director (no Erasmus contact found). Ingo Pezold is the principal (Schulleiter) of the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Carsten Bittmann is the deputy head of the institution and is also the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Publiczna Szkoła Podstawowa nr 5 im. Bolka I Świdnickiego w Strzelinie",
+    "partner_country": "Poland",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.gymnasium-frankenberg.de/erasmus.html",
+    "evidence_quote": "seit drei Jahren Schüleraustausch mit polnischer Partnerschule „Publiczna Szkoła Podstawowa nr 5 im. Bolka I Świdnickiego w Strzelinie“ in Klasse 6",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Martin-Luther-Gymnasium Frankenberg/Sa.",
+    "city": "Frankenberg/Sa.",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.gymnasium-frankenberg.de/",
+    "evidence_quote": "Martin-Luther-Gymnasium Frankenberg/Sa."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 9,
+  "coverage_note": "The evidence lists one main partner school in Poland for student exchanges, but does not provide a comprehensive list of all Erasmus+ or international partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 12.4,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 18.7
+ }
+}
