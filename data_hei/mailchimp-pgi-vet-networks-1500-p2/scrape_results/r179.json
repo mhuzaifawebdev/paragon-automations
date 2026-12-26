@@ -1,0 +1,114 @@
+{
+ "row_id": "r179",
+ "scraped_at": "2026-12-26T13:56:34Z",
+ "contacts": {
+  "row_id": "r179",
+  "institution_name": "Sint-Cordula-instituut",
+  "institution_type": "school",
+  "official_website": "https://www.sintcordula.be/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "directie@sintcordula.be",
+  "generic_email_url": "https://www.sintcordula.be/",
+  "contact": {
+   "name": "Kathleen Van Bakel",
+   "designation": "General Director",
+   "designation_local": "",
+   "email": "directie@sintcordula.be",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.sintcordula.be/contact-6/",
+   "evidence_quote": "kathleen van bakel ... Algemeen directeur"
+  },
+  "alternates": [
+   {
+    "name": "Inge De Wachter",
+    "designation": "Pedagogical Director",
+    "designation_local": "",
+    "email": "dwain@sintcordula.be",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.sintcordula.be/contact-6/",
+    "evidence_quote": "INGE DE WACHTER ... Pedagogisch directeur",
+    "why_chosen": "Principal / director (no Erasmus contact found). Inge De Wachter is the Pedagogical Director and holds a leadership role within the school."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Kathleen Van Bakel is the General Director of the institution and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "eTwinning",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sintcordula.be/",
+    "evidence_quote": "Buitenlandse reizen, eTwinning waarbij je een project uitwerkt met",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erasmus+",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.sintcordula.be/",
+    "evidence_quote": "het Erasmus+-programma, ... Het zijn maar enkele voorbeelden van hoe we",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sint-Cordula-instituut",
+    "city": "Schoten",
+    "country": "Belgium",
+    "role": "main",
+    "source_url": "https://www.sintcordula.be/",
+    "evidence_quote": "Wilgendaalstraat 7"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The website mentions participation in Erasmus+ and eTwinning projects but does not provide a list of specific partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.8,
+  "crawl_s": 15.9,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     243
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 23.1
+ }
+}
