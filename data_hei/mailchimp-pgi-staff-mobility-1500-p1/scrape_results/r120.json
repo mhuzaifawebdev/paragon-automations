@@ -1,0 +1,79 @@
+{
+ "row_id": "r120",
+ "scraped_at": "2026-12-26T15:33:25Z",
+ "contacts": {
+  "row_id": "r120",
+  "institution_name": "Gymnasium Leopoldinum",
+  "institution_type": "school",
+  "official_website": "https://www.gymnasium-leopoldinum-detmold.de/",
+  "country": {
+   "value": "Detmold",
+   "source_url": "https://www.gymnasium-leopoldinum-detmold.de/",
+   "evidence_quote": "Gymnasium Leopoldinum in Detmold"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "schulpflegschaft@gymnasium-leopoldinum-detmold.de",
+  "generic_email_url": "https://www.gymnasium-leopoldinum-detmold.de/kontakt1",
+  "contact": {
+   "name": "Sabine Ruppel",
+   "designation": "Secretariat",
+   "designation_local": "",
+   "email": "sekretariat@leopoldinum.nrw.schule",
+   "office_email": "",
+   "phone": "05231-7092-0",
+   "source_url": "https://www.gymnasium-leopoldinum-detmold.de/kontakt1",
+   "evidence_quote": "Sekretariat ... Sabine Ruppel und Tanja Schneuing"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Sabine Ruppel works in the school secretariat which handles general and administrative contact.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Leopoldinum",
+    "city": "Detmold",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.gymnasium-leopoldinum-detmold.de/",
+    "evidence_quote": "Gymnasium Leopoldinum in Detmold"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 6,
+  "coverage_note": "The evidence contains details about the school administration, staff, and contact options, but does not mention any international partners or Erasmus+ agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 8.8,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 13.6
+ }
+}

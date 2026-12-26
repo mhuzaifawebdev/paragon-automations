@@ -1,0 +1,106 @@
+{
+ "row_id": "r121",
+ "scraped_at": "2026-12-26T15:33:41Z",
+ "contacts": {
+  "row_id": "r121",
+  "institution_name": "Willibald-Gymnasium",
+  "institution_type": "school",
+  "official_website": "https://www.willibald-gymnasium.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@willibald-gymnasium.de",
+  "generic_email_url": "https://www.willibald-gymnasium.de/",
+  "contact": {
+   "name": "Claus Schredl",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.willibald-gymnasium.de/ansprechpartner/schulleitung/",
+   "evidence_quote": "Schulleiter ... OStD Claus Schredl"
+  },
+  "alternates": [
+   {
+    "name": "Elisabeth Bayerschmidt",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.willibald-gymnasium.de/ansprechpartner/sekretariat/",
+    "evidence_quote": "Sekretariat: ... Elisabeth Bayerschmidt",
+    "why_chosen": "Secretary / administration (last resort). Elisabeth Bayerschmidt is a named administrative contact in the school secretariat."
+   },
+   {
+    "name": "Maria Frey",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.willibald-gymnasium.de/ansprechpartner/sekretariat/",
+    "evidence_quote": "Sekretariat: ... Maria Frey",
+    "why_chosen": "Secretary / administration (last resort). Maria Frey is a named administrative contact in the school secretariat."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Claus Schredl is the head of the institution (Schulleiter).",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Willibald-Gymnasium",
+    "city": "Eichstätt",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.willibald-gymnasium.de/",
+    "evidence_quote": "Willibald Gymnasium Eichstätt"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The website provides general administrative and school counseling contacts, but does not list international or Erasmus+ partners. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 14.0,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.8,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 20.3
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "row_id": "r119",
+ "scraped_at": "2026-12-26T15:33:32Z",
+ "contacts": {
+  "row_id": "r119",
+  "institution_name": "Integrierte Gesamtschule Buxtehude",
+  "institution_type": "school",
+  "official_website": "https://igs-buxtehude.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D295c7b12-bed3-42fa-ab67-f924119690c2%26nonce%3Dbd6a3093-0a20-46f8-ab27-61856184fbea%26redirect_uri%3Dhttps%253A%2F%2Figs-buxtehude.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2lncy1idXh0ZWh1ZGUuZGUvaXNlcnYvIiwibm9uY2UiOiJiZDZhMzA5My0wYTIwLTQ2ZjgtYWIyNy02MTg1NjE4NGZiZWEiLCJhZG1pbiI6ZmFsc2UsImlzcyI6Imh0dHBzOi8vaWdzLWJ1eHRlaHVkZS5kZS9pc2Vydi8iLCJleHAiOjE4MDYwNzUxOTYsIm5iZiI6MTc5ODI5OTEzNiwiaWF0IjoxNzk4Mjk5MTk2LCJzaWQiOiIifQ.gG45h2kfhFErh7UuqyxU4lSP6_1UNV8N1MbO39l9ic8TaBkhN9m7_elnyvnFnuJWj0IApHcN-xY1MuMPtUm0kg",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@gesamtschule-buxtehude.de",
+  "generic_email_url": "https://gesamtschule-buxtehude.de/impressum",
+  "contact": {
+   "name": "Kirstin Wermbter",
+   "designation": "Headmistress",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "04161 - 644 150",
+   "source_url": "https://gesamtschule-buxtehude.de/impressum",
+   "evidence_quote": "Kirstin Wermbter ... Schulleiterin"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Kirstin Wermbter is the head of the institution (Schulleiterin) and appears in the evidence as the contact currently on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Trnava University",
+    "partner_country": "",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://gesamtschule-buxtehude.de/impressum",
+    "evidence_quote": "- Trnava University",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Integrierte Gesamtschule Buxtehude",
+    "city": "Buxtehude",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://gesamtschule-buxtehude.de/impressum",
+    "evidence_quote": "Integrierte Gesamtschule Buxtehude"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 3,
+  "coverage_note": "The evidence provides the school imprint and contact details, but there is no dedicated Erasmus+ or international partnerships page.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.1,
+  "crawl_s": 11.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 21.2
+ }
+}
