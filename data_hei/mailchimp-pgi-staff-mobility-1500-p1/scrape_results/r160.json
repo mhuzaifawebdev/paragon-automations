@@ -1,0 +1,119 @@
+{
+ "row_id": "r160",
+ "scraped_at": "2026-12-26T15:42:29Z",
+ "contacts": {
+  "row_id": "r160",
+  "institution_name": "Werner-Heisenberg-Gymnasium Riesa",
+  "institution_type": "school",
+  "official_website": "https://www.whg-riesa.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Susanne Bode",
+   "designation": "Principal / Headmaster",
+   "designation_local": "",
+   "email": "schulleitung@whg-rie.lernsax.de",
+   "office_email": "",
+   "phone": "0 35 25) 6180450",
+   "source_url": "https://www.whg-riesa.de/imprint",
+   "evidence_quote": "Susanne Bode (Schulleiterin)"
+  },
+  "alternates": [
+   {
+    "name": "Nico Stiffel",
+    "designation": "Designer and Content Manager",
+    "designation_local": "",
+    "email": "schulleitung@whg-rie.lernsax.de",
+    "office_email": "",
+    "phone": "0 35 25) 6180450",
+    "source_url": "https://www.whg-riesa.de/imprint",
+    "evidence_quote": "Nico Stiffel (Designer, Content Manager)",
+    "why_chosen": "Secretary / administration (last resort). Nico Stiffel is listed as a designer and content manager in the legal notice."
+   },
+   {
+    "name": "Kasimir Holz",
+    "designation": "Content Manager",
+    "designation_local": "",
+    "email": "schulleitung@whg-rie.lernsax.de",
+    "office_email": "",
+    "phone": "0 35 25) 6180450",
+    "source_url": "https://www.whg-riesa.de/imprint",
+    "evidence_quote": "Kasimir Holz (Content Manager)﻿",
+    "why_chosen": "Secretary / administration (last resort). Kasimir Holz is listed as a content manager in the imprint of the school's website."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Susanne Bode is identified as the head teacher (Schulleiterin) of the institution in the legal notice.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Alain Borne Gymnasium",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.whg-riesa.de/erasmus-franzoesische-austauschschueler-am-whg-11-2024",
+    "evidence_quote": "Vom 10.-15.11.24 waren zehn Schüler und Schülerinnen, sowie zwei Lehrerinnen vom Alain Borne Gymnasium aus Montélimar/Frankreich zu Gast am WHG. Sie wohnten bei Gastfamilien von Mädchen und Jungen aus den Klassen 10b und 10s.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Verein mathematisch-naturwissenschaftlicher Excellence-Center an Schulen e.V. (Verein MINT-EC)",
+    "partner_country": "Germany",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.whg-riesa.de/",
+    "evidence_quote": "Wir sind Mitglied im Verein mathematisch-naturwissenschaftlicher Excellence-Center an Schulen e.V. (Verein MINT-EC).",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Werner-Heisenberg-Gymnasium Riesa",
+    "city": "Riesa-Gröba",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.whg-riesa.de/",
+    "evidence_quote": "Werner-Heisenberg-Gymnasium Riesa"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence details several Erasmus+ student mobility destinations such as Parkano, Granada, and Montélimar, but only one explicit partner school (Alain Borne Gymnasium) is formally named.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 33.8,
+  "crawl_s": 11.8,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 50.4,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 7,
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 107.8
+ }
+}

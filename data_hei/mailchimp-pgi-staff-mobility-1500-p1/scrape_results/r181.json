@@ -1,0 +1,113 @@
+{
+ "row_id": "r181",
+ "scraped_at": "2026-12-26T15:42:41Z",
+ "contacts": {
+  "row_id": "r181",
+  "institution_name": "IGS Betzdorf-Kirchen",
+  "institution_type": "school",
+  "official_website": "https://igs-betzdorf-kirchen.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat-betzdorf@igs-betzdorf-kirchen.de",
+  "generic_email_url": "https://igs-betzdorf-kirchen.de/kontakt-2/",
+  "contact": {
+   "name": "Andreas Glöckner",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "andreas.gloeckner@schulen.rlp.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://igs-betzdorf-kirchen.de/unsere-schulleitung/",
+   "evidence_quote": "Andreas Glöckner ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Dr. Kirsten Seelbach",
+    "designation": "Didactic Coordinator",
+    "designation_local": "",
+    "email": "kirsten.seelbach@schulen.rlp.de",
+    "office_email": "",
+    "phone": "02741-93502-213",
+    "source_url": "https://igs-betzdorf-kirchen.de/unsere-schulleitung/",
+    "evidence_quote": "Dr. Kirsten Seelbach ... Didaktische Koordinatorin",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Dr. Kirsten Seelbach coordinates international projects including Erasmus+ at the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Andreas Glöckner is the head of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 6,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Dänemark",
+    "partner_country": "Denmark",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://igs-betzdorf-kirchen.de/unser-schulprofil/erasmus/",
+    "evidence_quote": "Nachhaltigkeitsprojekt in Kooperation mit Dänemark und Zypern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Zypern",
+    "partner_country": "Cyprus",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://igs-betzdorf-kirchen.de/unser-schulprofil/erasmus/",
+    "evidence_quote": "Nachhaltigkeitsprojekt in Kooperation mit Dänemark und Zypern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Polen",
+    "partner_country": "Poland",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://igs-betzdorf-kirchen.de/unser-schulprofil/erasmus/",
+    "evidence_quote": "Demokratieprojekt in Kooperation mit Polen",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Standort Betzdorf",
+    "city": "Betzdorf",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://igs-betzdorf-kirchen.de/kontakt-2/",
+    "evidence_quote": "Standort Betzdorf"
+   },
+   {
+    "campus_name": "Standort Kirchen",
+    "city": "Kirchen",
+    "country": "Deutschland",
+    "role": "branch",
+    "source_url": "https://igs-betzdorf-kirchen.de/kontakt-2/",
+    "evidence_quote": "Standort Kirchen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 6,
+  "coverage_note": "The evidence mentions partnerships with schools in Denmark, Cyprus, and Poland for Erasmus+ projects, but specific partner institution names are not provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.8,
+  "crawl_s": 12.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 19.2
+ }
+}
