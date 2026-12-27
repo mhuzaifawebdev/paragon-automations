@@ -1,0 +1,106 @@
+{
+ "row_id": "r772",
+ "scraped_at": "2026-12-27T16:08:52Z",
+ "contacts": {
+  "row_id": "r772",
+  "institution_name": "Publiczna Szkoła Podstawowa im. Bohaterskich Harcerzy Cegłowa",
+  "institution_type": "school",
+  "official_website": "https://zsceglow.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@zsceglow.pl",
+  "generic_email_url": "https://zsceglow.pl/kontakt/",
+  "contact": {
+   "name": "Magdalena Sujak",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://zsceglow.pl/kadra/",
+   "evidence_quote": "Dyrektor : Magdalena Sujak"
+  },
+  "alternates": [
+   {
+    "name": "Anna Stelmaszczyk",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://zsceglow.pl/kadra/",
+    "evidence_quote": "Wicedyrektor : Anna Stelmaszczyk",
+    "why_chosen": "Principal / director (no Erasmus contact found). As a deputy director, she holds a leadership role within the school administration."
+   },
+   {
+    "name": "Monika Wąsowska",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://zsceglow.pl/kadra/",
+    "evidence_quote": "Wicedyrektor : Monika Wąsowska",
+    "why_chosen": "Principal / director (no Erasmus contact found). As a deputy director, she holds a leadership role within the school administration."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). As the director of the school, she is the head of the institution and oversees the project and staff.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "uczniami z Sewilli",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://zsceglow.pl/wp-content/uploads/2020/10/2020/instrukcje-moodle/Regulamin_rekrutacji_Erasmus-1.pdf",
+    "evidence_quote": "merytorycznych wspólnie z uczniami z Sewilli.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Publiczna Szkoła Podstawowa",
+    "city": "Cegłów",
+    "country": "PL",
+    "role": "main",
+    "source_url": "https://zsceglow.pl/kontakt/",
+    "evidence_quote": "ul. Poprzeczna 27"
+   },
+   {
+    "campus_name": "Publiczna Szkoła Podstawowa – Filia w Piasecznie",
+    "city": "Piaseczno",
+    "country": "PL",
+    "role": "branch",
+    "source_url": "https://zsceglow.pl/kontakt/",
+    "evidence_quote": "PUBLICZNA SZKOŁA PODSTAWOWA – Filia w Piasecznie (klasy I-III)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions a project with partners in Seville, Spain, but does not provide a formal list of partner institutions. Contact emails for specific individuals are not provided, only a general secretariat email.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.0,
+  "crawl_s": 9.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.4,
+  "mode": "gemini",
+  "email_search_s": 1.7,
+  "total_seconds": 23.3
+ }
+}
