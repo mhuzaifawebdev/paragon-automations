@@ -1,0 +1,65 @@
+{
+ "row_id": "r064",
+ "scraped_at": "2026-12-27T21:24:05Z",
+ "contacts": {
+  "row_id": "r064",
+  "institution_name": "Gymnasium Burgdorf",
+  "institution_type": "school",
+  "official_website": "https://gymbu.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D0dcc9198-3d7a-4879-b4c5-0eee0b1c7aa5%26nonce%3Dee28fed2-5fca-49c2-a8ec-9481c659f1f7%26redirect_uri%3Dhttps%253A%2F%2Fgymbu.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2d5bWJ1LmRlL2lzZXJ2LyIsIm5vbmNlIjoiZWUyOGZlZDItNWZjYS00OWMyLWE4ZWMtOTQ4MWM2NTlmMWY3IiwiYWRtaW4iOmZhbHNlLCJpc3MiOiJodHRwczovL2d5bWJ1LmRlL2lzZXJ2LyIsImV4cCI6MTgwNjE4MjYzNCwibmJmIjoxNzk4NDA2NTc0LCJpYXQiOjE3OTg0MDY2MzQsInNpZCI6IiJ9.uOultRsyax8u72YaWWQ9jT1grTczwAjNZA47ua7nHH84uftoqw5jQ2du52TcgJae9zwEdSGDtwtZhmQ61MVX4g",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@gymbu.de",
+  "generic_email_url": "https://gymbu.de/iserv/app/legal",
+  "contact": {
+   "name": "Tobias Freischmidt",
+   "designation": "Editor",
+   "designation_local": "",
+   "email": "tobias.freischmidt@gymbu.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://gymbu.de/iserv/app/legal",
+   "evidence_quote": "Redaktion: ... Herr Tobias Freischmidt"
+  },
+  "alternates": [],
+  "rung": "Other role. Tobias Freischmidt is listed as responsible for the website editorial team and has an email address provided on the legal page.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Burgdorf",
+    "city": "Burgdorf",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://gymbu.de/iserv/app/legal",
+    "evidence_quote": "Gymnasium Burgdorf"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The provided evidence pages are limited to the login page, legal notice (Impressum), and password reset page, which do not contain any information about Erasmus+ partners, international mobility, or specific administrative staff.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 8.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 13.9
+ }
+}
