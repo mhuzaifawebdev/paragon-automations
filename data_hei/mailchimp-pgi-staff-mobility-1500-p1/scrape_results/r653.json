@@ -1,0 +1,98 @@
+{
+ "row_id": "r653",
+ "scraped_at": "2026-12-27T15:48:00Z",
+ "contacts": {
+  "row_id": "r653",
+  "institution_name": "Mittelschule Veitshöchheim",
+  "institution_type": "school",
+  "official_website": "https://mittelschule-vhh.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@mittelschule-vhh.de",
+  "generic_email_url": "https://mittelschule-vhh.de/",
+  "contact": {
+   "name": "Katja Kiesel",
+   "designation": "School Management",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "0931 452326-0",
+   "source_url": "https://mittelschule-vhh.de/uber-unsere-schule/kontakt/",
+   "evidence_quote": "Katja Kiesel, Schulleitung"
+  },
+  "alternates": [
+   {
+    "name": "Christian Rauschert",
+    "designation": "Deputy School Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "0931 452326-0",
+    "source_url": "https://mittelschule-vhh.de/uber-unsere-schule/kontakt/",
+    "evidence_quote": "Christian Rauschert, stellvertretender Schulleiter",
+    "why_chosen": "Principal / director (no Erasmus contact found). Christian Rauschert is the deputy school principal and part of the school leadership team."
+   },
+   {
+    "name": "Susann Schenk",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "sekretariat@mittelschule-vhh.de",
+    "office_email": "",
+    "phone": "0931 452326-0",
+    "source_url": "https://mittelschule-vhh.de/uber-unsere-schule/kontakt/",
+    "evidence_quote": "Sekretärin: Frau Susann Schenk,",
+    "why_chosen": "Secretary / administration (last resort). Susann Schenk is the school secretary and handles administrative inquiries."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Katja Kiesel is listed as part of the school management and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Insituto Comprensivo Greve in Chianti",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://mittelschule-vhh.de/uber-unsere-schule/erasmus/",
+    "evidence_quote": "Wir haben uns über den Pädagogischen Austauschdienst der Kultusministerkonferenz mit einer Projektidee für eine Förderung der EU beworben. Da unser Antrag erfolgreich war, werden wir uns in den Schuljahren 2020/21und 2021/22 gemeinsam mit unserer Italienischen Partnerschule „Insituto Comprensivo Greve in Chianti“ unserem Projekt „Schutz der Umwelt und Artenvielfalt am Beispiel der Bienen“ widmen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Mittelschule Veitshöchheim",
+    "city": "Veitshöchheim",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://mittelschule-vhh.de/",
+    "evidence_quote": "Mittelschule Veitshöchheim - Günterslebener Str. 41 - 97209 Veitshöchheim"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides information about one specific Erasmus+ project partner but does not list a comprehensive directory of all institutional partnerships.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.7,
+  "crawl_s": 15.8,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 25.2
+ }
+}
