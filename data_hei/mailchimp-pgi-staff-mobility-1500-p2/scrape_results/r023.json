@@ -1,0 +1,84 @@
+{
+ "row_id": "r023",
+ "scraped_at": "2026-12-27T21:17:10Z",
+ "contacts": {
+  "row_id": "r023",
+  "institution_name": "Verein der Waldorfschulgemeinschaft Leipzig e.V.",
+  "institution_type": "school",
+  "official_website": "https://www.waldorfschule-leipzig.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kontakt@waldorfschule-leipzig.de",
+  "generic_email_url": "https://www.waldorfschule-leipzig.de/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Bund der Freien Waldorfschulen",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.waldorfschule-leipzig.de/",
+    "evidence_quote": "Bund der Freien Waldorfschulen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Rainforest Waldorfschool Gore",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.waldorfschule-leipzig.de/",
+    "evidence_quote": "Rainforest Waldorfschool Gore",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Bund der Freien Waldorfschulen e.V.",
+    "partner_country": "Stuttgart",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.waldorfschule-leipzig.de/infos/satzung",
+    "evidence_quote": "Bei Auflösung des Vereins oder bei Wegfall steuerbegünstigter Zwecke fällt das Vereinsvermögen an den Bund der Freien Waldorfschulen e.V. in Stuttgart, der es unmittelbar und ausschließlich für gemeinnützige Zwecke zu verwenden hat.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Campus Mitte Ost",
+    "city": "Leipzig",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.waldorfschule-leipzig.de/",
+    "evidence_quote": "Campus Mitte Ost"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "No specific individual staff members with designated roles and emails are named in the evidence. Partner institutions and networks mentioned include the Bund der Freien Waldorfschulen and Rainforest Waldorfschool Gore.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 8.6,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 24.0
+ }
+}
