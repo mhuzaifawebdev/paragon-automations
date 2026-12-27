@@ -1,0 +1,87 @@
+{
+ "row_id": "r813",
+ "scraped_at": "2026-12-27T16:15:39Z",
+ "contacts": {
+  "row_id": "r813",
+  "institution_name": "III Liceum Ogolnoksztalcace im. C.K. Norwida w Koninie",
+  "institution_type": "school",
+  "official_website": "https://www.3lokonin.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "3lo@3lokonin.pl",
+  "generic_email_url": "https://www.3lokonin.pl/",
+  "contact": {
+   "name": "Michał Wanjas",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "michal.wanjas@3lokonin.pl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.3lokonin.pl/14,dyrekcja",
+   "evidence_quote": "MICHAŁ WANJAS ... dyrektor III LO"
+  },
+  "alternates": [
+   {
+    "name": "Anna Bobrowska",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "anna.bobrowska@3lokonin.pl",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.3lokonin.pl/14,dyrekcja",
+    "evidence_quote": "ANNA BOBROWSKA ... wicedyrektor III LO",
+    "why_chosen": "Principal / director (no Erasmus contact found). Anna Bobrowska is the deputy director of the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Michał Wanjas is the director of the institution and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Liceo Scientifico Statale Ernesto Basile",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.3lokonin.pl/aktualnosci/825,erasmus+-w-palermo-dobiegl-konca",
+    "evidence_quote": "dyrekcji szkoły czas spędzony we włoskim Liceo Scientifico Statale Ernesto",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "III Liceum Ogólnokształcące im. C.K. Norwida w Koninie",
+    "city": "Konin",
+    "country": "Poland",
+    "role": "main",
+    "source_url": "https://www.3lokonin.pl/kontakt",
+    "evidence_quote": "III Liceum Ogólnokształcące im. C.K. Norwida w Koninie, ul. Szymanowskiego 5, 62-510 Konin"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions a partner school in Cyprus and a school in Italy, but does not provide a comprehensive list of all institutional partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 12.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 22.1
+ }
+}

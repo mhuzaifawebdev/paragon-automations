@@ -1,0 +1,60 @@
+{
+ "row_id": "r823",
+ "scraped_at": "2026-12-27T16:16:05Z",
+ "contacts": {
+  "row_id": "r823",
+  "institution_name": "Holderbergschule",
+  "institution_type": "school",
+  "official_website": "https://holderbergschule-ldk.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D85c4bf16-256b-4448-8cea-a6a918fb2d4c%26nonce%3D0ef518f7-691b-4e95-864c-ddb32d37208b%26redirect_uri%3Dhttps%253A%2F%2Fholderbergschule-ldk.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2hvbGRlcmJlcmdzY2h1bGUtbGRrLmRlL2lzZXJ2LyIsIm5vbmNlIjoiMGVmNTE4ZjctNjkxYi00ZTk1LTg2NGMtZGRiMzJkMzcyMDhiIiwiYWRtaW4iOmZhbHNlLCJpc3MiOiJodHRwczovL2hvbGRlcmJlcmdzY2h1bGUtbGRrLmRlL2lzZXJ2LyIsImV4cCI6MTgwNjE2NDE0NSwibmJmIjoxNzk4Mzg4MDg1LCJpYXQiOjE3OTgzODgxNDUsInNpZCI6IiJ9.HqOVb7aKW5FUBvzRtd524M6I1MkEAFTtKtnLW-Owwe-8RazdGk6JSHms_TZXx51vS7z9ACr54kDOsLYl9ZLS5A",
+  "country": {
+   "value": "Eschenburg-Eilbelshausen",
+   "source_url": "https://holderbergschule-ldk.de/iserv/app/legal",
+   "evidence_quote": "35713 Eschenburg-Eilbelshausen"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Holderbergschule",
+    "city": "Escheburg-Eilbelshausen",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://holderbergschule-ldk.de/iserv/app/legal",
+    "evidence_quote": "Holderbergschule"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The evidence only provides the basic login and legal notice pages for Holderbergschule, lacking staff directories, contact persons, and partner lists.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.0,
+  "crawl_s": 8.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 24.2
+ }
+}

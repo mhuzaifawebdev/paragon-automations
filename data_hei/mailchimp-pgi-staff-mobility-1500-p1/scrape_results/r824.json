@@ -1,0 +1,101 @@
+{
+ "row_id": "r824",
+ "scraped_at": "2026-12-27T16:16:15Z",
+ "contacts": {
+  "row_id": "r824",
+  "institution_name": "Holderbergschule",
+  "institution_type": "school",
+  "official_website": "https://www.holderbergschule-online.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.holderbergschule-online.de/",
+   "evidence_quote": "Großes Europa-Treffen an der Holderbergschule Gäste aus drei europäischen EU-Staaten erleben die Adventszeit in Deutschland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "verwaltung@holderbergschule-online.de",
+  "generic_email_url": "https://www.holderbergschule-online.de/kontakt/",
+  "contact": {
+   "name": "Patrick Zapf",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "patrick.zapf@holderbergschule-ldk.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.holderbergschule-online.de/das-sind-wir/schulleitung/",
+   "evidence_quote": "Patrick Zapf ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Nils Krautwald",
+    "designation": "Deputy Head",
+    "designation_local": "",
+    "email": "nils.krautwald@holderbergschule-ldk.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.holderbergschule-online.de/das-sind-wir/schulleitung/",
+    "evidence_quote": "Nils Krautwald ... Stellv. Schulleiter",
+    "why_chosen": "Other role. Nils Krautwald is listed as the deputy head of the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Patrick Zapf is identified as the headmaster (Schulleiter) of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Nordbygda Skule",
+    "partner_country": "Norwegen",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.holderbergschule-online.de/erasmus-gruppenmobilitaet-nach-norwegen/",
+    "evidence_quote": "An der Nordbygda Skule in Hosteland lernten die deutschen Jugendlichen das norwegische Schulsystem kennen, nahmen am Unterricht teil und erkundeten die beeindruckende Natur rund um die Schule. Ein weiterer Schwerpunkt lag auf dem Thema Nachhaltigkeit: Bei einem Besuch einer Fischfarm setzten sie sich mit nachhaltiger Fischzucht, regionaler Beschäftigung und den Nachhaltigkeitszielen der UN auseinander.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "BUDAÖRSI SZÁMÚ ÁLTALÁNOS ISKOLA",
+    "partner_country": "Ungarn",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.holderbergschule-online.de/austauschfahrt-nach-budaoers-ungarn-im-rahmen-von-erasmus-18-jugendliche-der-holderbergschule-erkunden-land-und-leute/",
+    "evidence_quote": "In der letzten Septemberwoche besuchten 10 Schülerinnen und 8 Schüler der Holderbergschule als Gegenbesuch die BUDAÖRSI SZÁMÚ ÁLTALÁNOS ISKOLA im ungarischen Budaörs für sechs Tage. Die Anreise erfolgte mit dem Zug über Wien, verbunden mit einer kurzen Stadterkundung. Der Austausch mit der Schule in Budaörs, eine ehemalige schwabendeutsche Siedlung, besteht seit nunmehr acht Jahren. Thematisch stand das diesjährige Projekt unter dem Motto „Nachhaltigkeit“. Vor Ort wurden somit verschiedene kreat",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Holderbergschule",
+    "city": "Eschenburg",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.holderbergschule-online.de/",
+    "evidence_quote": "Holderbergschule Eschenburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists partner schools involved in Erasmus+ group mobilities in Norway and Hungary, but does not contain a comprehensive partner list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.8,
+  "crawl_s": 21.0,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.7,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 0.0,
+  "total_seconds": 33.2
+ }
+}
