@@ -1,0 +1,103 @@
+{
+ "row_id": "r071",
+ "scraped_at": "2026-12-27T21:25:17Z",
+ "contacts": {
+  "row_id": "r071",
+  "institution_name": "Johannes-Heidenhain-Gymnasium Traunreut",
+  "institution_type": "school",
+  "official_website": "https://www.jhg-traunreut.schule/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@jhg-traunreut.de",
+  "generic_email_url": "https://www.jhg-traunreut.schule/",
+  "contact": {
+   "name": "Matthias Schmid",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.jhg-traunreut.schule/unsere-schule/schulleitung.html",
+   "evidence_quote": "OStD Matthias Schmid ... Schulleiter"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Matthias Schmid is the head of the school and the primary contact for institutional leadership.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Zöldliget Magyar-Angol Két Tanítási Nyelvü Baptista Általános Iskola és Gimnázium",
+    "partner_country": "Ungarn",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.jhg-traunreut.schule/unterricht/erasmus.html",
+    "evidence_quote": "Unsere erste Partnerschule ist das Zöldliget Magyar-Angol Két Tanítási Nyelvü Baptista Általános Iskola és Gimnázium in Velence, Ungarn. https://www.zoldligetsuli.hu/index.php/1.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "TUM Schulcluster AÖ/TS",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.jhg-traunreut.schule/",
+    "evidence_quote": "[TUM Schulcluster AÖ/TS]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "delf",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.jhg-traunreut.schule/",
+    "evidence_quote": "[delf Partnerschule]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Johannes-Heidenhain-Gymnasium Traunreut",
+    "city": "Traunreut",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.jhg-traunreut.schule/",
+    "evidence_quote": "Johannes-Heidenhain-Gymnasium * Adalbert-Stifter-Str. 36 * 83301 Traunreut"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 8,
+  "coverage_note": "The website lists general school information, leadership details, and a primary Erasmus partner school in Hungary, but does not provide a comprehensive list of all international partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 10.9,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 10.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     118
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 26.3
+ }
+}
