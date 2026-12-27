@@ -1,0 +1,89 @@
+{
+ "row_id": "r890",
+ "scraped_at": "2026-12-27T16:29:08Z",
+ "contacts": {
+  "row_id": "r890",
+  "institution_name": "IES Rey Carlos III",
+  "institution_type": "school",
+  "official_website": "http://www.iescarlosiii.net/",
+  "country": {
+   "value": "España",
+   "source_url": "http://www.iescarlosiii.net/",
+   "evidence_quote": "IES Carlos III – IES Carlos III · Prado del Rey (Cádiz, España)"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "11700500.edu@juntadeandalucia.es",
+  "generic_email_url": "http://www.iescarlosiii.net/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Ayuntamiento de Prado del Rey",
+    "partner_country": "España",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "http://www.iescarlosiii.net/",
+    "evidence_quote": "El pasado 16 de abril se celebró en Prado del Rey la VII Feria de Ciclos Formativos de la Sierra de Cádiz, organizada por el IES Carlos III y con la estrecha colaboración del ayuntamiento de Prado del Rey y […]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Academia Pradoventura",
+    "partner_country": "España",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "http://www.iescarlosiii.net/uncategorized/visita-de-alumnado-norteamericano/",
+    "evidence_quote": "A través de la Academia Pradoventura y de las actividades que nuestro centro ha programado a través del programa de Innovación y Bilingüismo, estos jóvenes han podido conocer nuestro entorno, nuestra historia e incluso disfrutar de un paseo por el río Majaceite.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Asociación de Estudios Iptucitanos",
+    "partner_country": "España",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "http://www.iescarlosiii.net/uncategorized/visita-de-alumnado-norteamericano/",
+    "evidence_quote": "El jueves 20, gracias a la colaboración de la Asociación de Estudios Iptucitanos, recorrieron las calles de nuestra localidad, el museo, el ayuntamiento y la iglesia.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES Carlos III",
+    "city": "Prado del Rey",
+    "country": "España",
+    "role": "main",
+    "source_url": "http://www.iescarlosiii.net/",
+    "evidence_quote": "IES Carlos III – IES Carlos III · Prado del Rey (Cádiz, España)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not contain a dedicated international or Erasmus partner list, but mentions local collaborative entities such as the town council and external academies.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.6,
+  "crawl_s": 18.8,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 8,
+  "total_seconds": 41.2
+ }
+}

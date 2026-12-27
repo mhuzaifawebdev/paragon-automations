@@ -1,0 +1,60 @@
+{
+ "row_id": "r895",
+ "scraped_at": "2026-12-27T16:28:56Z",
+ "contacts": {
+  "row_id": "r895",
+  "institution_name": "IGS Wardenburg",
+  "institution_type": "school",
+  "official_website": "https://igs-wardenburg.eu/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D2496c797-8314-4b7d-b582-ba723507355b%26nonce%3D4f7a2e9a-83f2-4bb2-b46d-76b520288125%26redirect_uri%3Dhttps%253A%2F%2Figs-wardenburg.eu%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2lncy13YXJkZW5idXJnLmV1L2lzZXJ2LyIsIm5vbmNlIjoiNGY3YTJlOWEtODNmMi00YmIyLWI0NmQtNzZiNTIwMjg4MTI1IiwiYWRtaW4iOmZhbHNlLCJpc3MiOiJodHRwczovL2lncy13YXJkZW5idXJnLmV1L2lzZXJ2LyIsImV4cCI6MTgwNjE2NDkxMSwibmJmIjoxNzk4Mzg4ODUxLCJpYXQiOjE3OTgzODg5MTEsInNpZCI6IiJ9.ggc70hK8k6DAr9T_jafGxGc0xMx98haBLKJ6iZXQqFNe0Uck9WLMkDWFm9CyXYnElK3vte8JYvHLgUAfLE-ccQ",
+  "country": {
+   "value": "Wardenburg",
+   "source_url": "https://igs-wardenburg.eu/iserv/app/legal",
+   "evidence_quote": "26203 Wardenburg"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "IGS Wardenburg",
+    "city": "Wardenburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://igs-wardenburg.eu/iserv/app/legal",
+    "evidence_quote": "IGS Wardenburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The evidence only provides a login page and a legal notice (Impressum) containing general contact details for the school, but no named staff members or Erasmus partners are listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.0,
+  "crawl_s": 8.9,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.8,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 28.8
+ }
+}
