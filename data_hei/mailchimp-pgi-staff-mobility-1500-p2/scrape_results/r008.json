@@ -1,0 +1,75 @@
+{
+ "row_id": "r008",
+ "scraped_at": "2026-12-27T21:15:59Z",
+ "contacts": {
+  "row_id": "r008",
+  "institution_name": "lycée Lucie Aubrac",
+  "institution_type": "school",
+  "official_website": "https://abcdavaye.com/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Karine Boullay",
+   "designation": "Teacher",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://coopinter.abcdavaye.com/lequipe-abc-davaye/",
+   "evidence_quote": "Karine Boullay ... Enseignante"
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). She is a teacher at the institution and is listed as part of the international cooperation team.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata (an item with exactly this name). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Agro Bio Campus Davayé",
+    "city": "Davayé",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://coopinter.abcdavaye.com/contact/",
+    "evidence_quote": "Agro Bio Campus Davayé"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions that a list of partners is available on the website, but the actual list of partner names is not provided in the text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.4,
+  "crawl_s": 10.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 10.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     105
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 26.9
+ }
+}

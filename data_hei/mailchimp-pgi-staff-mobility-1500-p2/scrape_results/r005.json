@@ -1,0 +1,98 @@
+{
+ "row_id": "r005",
+ "scraped_at": "2026-12-27T21:15:32Z",
+ "contacts": {
+  "row_id": "r005",
+  "institution_name": "Verdener Campus - Oberschule",
+  "institution_type": "school",
+  "official_website": "https://www.verdener-campus.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "christian.piechot@obs-verden.de",
+  "generic_email_url": "https://www.verdener-campus.de/verdener-campus-als-arbeitgeber.html",
+  "contact": {
+   "name": "Christian Piechot",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "christian.piechot@obs-verden.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.verdener-campus.de/schulleitung-und-sekretariat.html",
+   "evidence_quote": "Christian Piechot ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Frauke Büscher",
+    "designation": "1st Vice Principal",
+    "designation_local": "",
+    "email": "frauke.buescher@obs-verden.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.verdener-campus.de/schulleitung-und-sekretariat.html",
+    "evidence_quote": "Frauke Büscher ... 1. Konrektorin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Frauke Büscher is a member of the school leadership team."
+   },
+   {
+    "name": "Antje Inselmann",
+    "designation": "2nd Vice Principal",
+    "designation_local": "",
+    "email": "antje.inselmann@obs-verden.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.verdener-campus.de/schulleitung-und-sekretariat.html",
+    "evidence_quote": "Antje Inselmann ... 2. Konrektorin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Antje Inselmann is a member of the school leadership team."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Christian Piechot is the principal of the institution and the primary contact for administrative inquiries.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Die Likedeeler Schule",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.verdener-campus.de/partner-slomo-logo.html",
+    "evidence_quote": "Die Likedeeler Schule - staatlich anerkannte Tagesbildungsstätte der Lebenshilfe Verden",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Verdener Campus",
+    "city": "Verden (Aller)",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.verdener-campus.de/schulleitung-und-sekretariat.html",
+    "evidence_quote": "[Campus Verden: Trift 1]"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence does not mention any Erasmus+ or international mobility programs or specific international partners. The listed partner is a local special education school.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.4,
+  "crawl_s": 14.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.9,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 21.4
+ }
+}
