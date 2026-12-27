@@ -1,0 +1,105 @@
+{
+ "row_id": "r492",
+ "scraped_at": "2026-12-27T15:14:21Z",
+ "contacts": {
+  "row_id": "r492",
+  "institution_name": "Ursulinenschule Fritzlar",
+  "institution_type": "school",
+  "official_website": "https://www.ursulinenschule.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "holger.braun@ursulinenschule.de",
+  "generic_email_url": "https://www.ursulinenschule.de/",
+  "contact": {
+   "name": "Uwe Jüngst",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "uwe.juengst@ursulinenschule.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ursulinenschule.de/kontakt-1",
+   "evidence_quote": "Schulleiter Uwe Jüngst:  uwe.juengst@ursulinenschule.de <uwe.juengst@ursulinenschule.de>"
+  },
+  "alternates": [
+   {
+    "name": "Birgit Anders",
+    "designation": "Erasmus Project Coordinator",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.ursulinenschule.de/oeffnung-der-schule/erasmus",
+    "evidence_quote": "Birgit Anders (Erasmus-Projektkoordinatorin an der Ursulinenschule)",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Birgit Anders is explicitly listed as the Erasmus project coordinator at the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Uwe Jüngst is the head of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Bertolt Brecht-Gymnasium/Pazardzhik",
+    "partner_country": "Bulgarien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ursulinenschule.de/oeffnung-der-schule/erasmus/erasmus-bildergalerien",
+    "evidence_quote": "Bertolt Brecht-Gymnasium/Pazardzhik (Bulgarien) zu Gast in der Ursulinenschule",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Montijo",
+    "partner_country": "Spanien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ursulinenschule.de/b/open-minds-open-doors-erasmus-in-finnland-freundschaften-abenteuer-und-eiskalte-uberraschungen-246297",
+    "evidence_quote": "Eine Zeit voller neuer Begegnungen, spannender Erlebnisse und unvergesslicher Momente liegt hinter unseren 10 Schülerinnen und Schülern der Jahrgänge 10 bis Q1. Unter dem Motto „Open Minds, Open Doors“ verbrachten sie mit Jugendlichen unserer Partnerschulen aus Montijo/Spanien, San Miniato/Italien und den finnischen Gastgebern eine erlebnisreiche Woche in Laitila, im Südwesten Finnlands. Im Mittelpunkt dieser Begegnung standen Toleranz, Akzeptanz, Vielfalt und Zusammenhalt – aber natürlich auch ",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "San Miniato",
+    "partner_country": "Italien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ursulinenschule.de/b/open-minds-open-doors-erasmus-in-finnland-freundschaften-abenteuer-und-eiskalte-uberraschungen-246297",
+    "evidence_quote": "Eine Zeit voller neuer Begegnungen, spannender Erlebnisse und unvergesslicher Momente liegt hinter unseren 10 Schülerinnen und Schülern der Jahrgänge 10 bis Q1. Unter dem Motto „Open Minds, Open Doors“ verbrachten sie mit Jugendlichen unserer Partnerschulen aus Montijo/Spanien, San Miniato/Italien und den finnischen Gastgebern eine erlebnisreiche Woche in Laitila, im Südwesten Finnlands. Im Mittelpunkt dieser Begegnung standen Toleranz, Akzeptanz, Vielfalt und Zusammenhalt – aber natürlich auch ",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ursulinenschule Fritzlar",
+    "city": "Fritzlar",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://www.ursulinenschule.de/kontakt-1",
+    "evidence_quote": "Ursulinenschule Fritzlar"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists a few specific partner locations from recent Erasmus mobility projects, but does not provide an exhaustive list or total count of all partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.4,
+  "crawl_s": 12.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 20.7
+ }
+}
