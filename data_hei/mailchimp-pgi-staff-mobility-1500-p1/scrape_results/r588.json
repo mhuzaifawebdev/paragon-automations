@@ -1,0 +1,135 @@
+{
+ "row_id": "r588",
+ "scraped_at": "2026-12-27T15:36:53Z",
+ "contacts": {
+  "row_id": "r588",
+  "institution_name": "Sankt Raphael Schulen",
+  "institution_type": "school",
+  "official_website": "https://raphael-schulen.de/?_fwdid=2",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@raph-hd.de",
+  "generic_email_url": "https://raphael-schulen.de/?_fwdid=2",
+  "contact": {
+   "name": "Tobias Kampmann",
+   "designation": "Deputy Headmaster",
+   "designation_local": "",
+   "email": "tobias.kampmann@raph-hd.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://raphael-schulen.de/schulgemeinschaft/schulleitung/",
+   "evidence_quote": "[Tobias Kampmann Eberle]Tobias Kampmann ... Stellvertretender Schulleiter StD"
+  },
+  "alternates": [
+   {
+    "name": "Steffen Englert",
+    "designation": "Headmaster",
+    "designation_local": "",
+    "email": "steffen.englert@raph-hd.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://raphael-schulen.de/schulgemeinschaft/schulleitung/",
+    "evidence_quote": "[Steffen Englert Eberle]Steffen Englert ... Schulleiter OStD",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the head of the institution."
+   },
+   {
+    "name": "Marianna Bieser",
+    "designation": "Teacher (English, Italian)",
+    "designation_local": "",
+    "email": "marianna.bieser@raph-hd.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://raphael-schulen.de/schulgemeinschaft/kollegium/",
+    "evidence_quote": "Bieser, Marianna (Bi) ... Englisch, Italienisch",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is explicitly credited with the organization of the Erasmus+ mobility exchange to Novara."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). He is the deputy head of the institution and was specifically requested as a contact on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "English-College Prag",
+    "partner_country": "Czech Republic",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://raphael-schulen.de/unser/erasmus/",
+    "evidence_quote": "19. Mai 2026Wie jedes Jahr fand auch diesen Januar 2026 und März 2026 der Hin- und Rückaustausch zum English-College Prag statt.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Liceo Curiel",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://raphael-schulen.de/unser/erasmus/",
+    "evidence_quote": "4. März 2026Das Italienisch Profil der 10 Klassen der St. Raphael Gymnasiums nahm an einem Italienisch Austausch mit dem Liceo Curiel in Padua teil.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Istituto professionale di stato Giuseppe Ravizza",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://raphael-schulen.de/aktuelles/austausch-erasmusmobility-nach-novara-italien-vom-01-11-2026-bis-06-11-2026/",
+    "evidence_quote": "Am Dienstag besuchten wir die Schule unserer Austauschpartner, eine staatliche Berufsschule namens Istituto professionale di stato Giuseppe Ravizza. An dieser Schule werden berufsorientiert die Schwerpunkte Gesundheits- und Sozialdienste (Servizi per la sanità e l’assistenza sociale), kaufmännische Dienstleistungen (Servizi commerciali) und Gastronomie- und Gastgewerbeservice(Servizi per l’enogastronomia e l’ospitalità alberghiera) unterrichtet. Unsere Austauschpartner waren Schüler der Fachrich",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Theater und Orchester Heidelberg",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://raphael-schulen.de/aktivitaet/theater-kooperation/",
+    "evidence_quote": "Seit dem Schuljahr 2012/13 gehört das St. Raphael Gymnasium zu den Kooperationsschulen des „Theater und Orchester Heidelberg“.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "St. Raphael Schulen",
+    "city": "Heidelberg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://raphael-schulen.de/?_fwdid=2",
+    "evidence_quote": "St. Raphael Schulen in Heidelberg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 8,
+  "coverage_note": "The institution does not provide a comprehensive list of all Erasmus+ partners, only specific examples mentioned in news articles. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.8,
+  "crawl_s": 14.6,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 34.8
+ }
+}
