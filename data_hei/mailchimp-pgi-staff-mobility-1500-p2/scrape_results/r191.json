@@ -1,0 +1,105 @@
+{
+ "row_id": "r191",
+ "scraped_at": "2026-12-27T21:42:48Z",
+ "contacts": {
+  "row_id": "r191",
+  "institution_name": "Zespół Szkół nr 9 we Wrocławiu",
+  "institution_type": "school",
+  "official_website": "https://zs9.wroclaw.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "muzyczna@zs9.wroclaw.pl",
+  "generic_email_url": "https://zs9.wroclaw.pl/kontakt/",
+  "contact": {
+   "name": "Beata Duda",
+   "designation": "Director of the School Complex",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://zs9.wroclaw.pl/kadra/",
+   "evidence_quote": "Dyrektor Zespołu Szkół nr 9: ... Beata Duda"
+  },
+  "alternates": [
+   {
+    "name": "Joanna Popek",
+    "designation": "Secretary of Primary School No. 45",
+    "designation_local": "",
+    "email": "joanna.popek@wroclawskaedukacja.pl",
+    "office_email": "",
+    "phone": "71 7986906",
+    "source_url": "https://zs9.wroclaw.pl/kadra/",
+    "evidence_quote": "Sekretariat Szkoły Podstawowej nr 45: Joanna Popek",
+    "why_chosen": "Secretary / administration (last resort). Joanna Popek is the named secretary for the primary school with direct contact details provided."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Beata Duda is the Director of Zespół Szkół nr 9, making her the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Collège Katia et Maurice Krafft",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://zs9.wroclaw.pl/erasmus/",
+    "evidence_quote": "W tym tygodniu gościmy w naszej szkole uczniów i nauczycieli z Collège Katia et Maurice Krafft z Béziers we Francji, w ramach projektu Erasmus+.Pierwszy dzień",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vilniaus Vydūno progimnazija",
+    "partner_country": "Lithuania",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://zs9.wroclaw.pl/erasmus/",
+    "evidence_quote": "Wtorek w Wilnie rozpoczęliśmy od zajęć w naszej szkole partnerskiej Vilniaus Vydūno progimnazija. Tym razem pochyliliśmy się nad odżywianiem i jego wpływem na samopoczucie- zarówno",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "szkoła muzyczna z Węgier",
+    "partner_country": "Hungary",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://zs9.wroclaw.pl/erasmus/",
+    "evidence_quote": "W dniach 06.05.2024-10.05.2024 gościmy w naszej szkole uczniów i nauczycieli ze szkoły muzycznej z Węgier w ramach programu Erasmus+. Dzień 1 Zapoznanie, prezentacje o szkole,",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Zespół Szkół nr 9 we Wrocławiu",
+    "city": "Wrocław",
+    "country": "Polska",
+    "role": "main",
+    "source_url": "https://zs9.wroclaw.pl/kontakt/",
+    "evidence_quote": "Zespół Szkół nr 9 we Wrocławiu,"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists a few specific partner schools involved in Erasmus+ projects in France, Lithuania, and Hungary, but does not provide a comprehensive master list of all partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.1,
+  "crawl_s": 14.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.1,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 25.1
+ }
+}
