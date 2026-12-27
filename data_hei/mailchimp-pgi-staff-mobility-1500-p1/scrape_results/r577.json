@@ -1,0 +1,102 @@
+{
+ "row_id": "r577",
+ "scraped_at": "2026-12-27T15:35:03Z",
+ "contacts": {
+  "row_id": "r577",
+  "institution_name": "Gymnasium Langen",
+  "institution_type": "school",
+  "official_website": "https://www.gymnasium-langen.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@gymnasium-langen.de",
+  "generic_email_url": "https://www.gymnasium-langen.de/",
+  "contact": {
+   "name": "Isabella Grüninger",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.gymnasium-langen.de/",
+   "evidence_quote": "Isabella Grüninger ... Schulleiterin"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). She is the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Erasmus+",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymnasium-langen.de/",
+    "evidence_quote": "Erasmus+ Budapest |",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Margot-Friedländer-Gymnasium Geestland",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymnasium-langen.de/index.php/unsere-schule/personen-der-schule/lehrkraefte",
+    "evidence_quote": "Margot-Friedländer-Gymnasium Geestland - Lehrkräfte am Gymnasium Langen",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Margot-Friedländer-Gymnasium Geestland",
+    "city": "Geestland",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://www.gymnasium-langen.de/",
+    "evidence_quote": "Lankenweg 15"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions an Erasmus+ project in Budapest but does not provide a formal list of partner institutions. No specific partner names are listed in the provided text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.4,
+  "crawl_s": 11.5,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 45.1,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     274
+    ],
+    "returned": 3,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 59.0
+ }
+}
