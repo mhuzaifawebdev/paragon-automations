@@ -1,0 +1,94 @@
+{
+ "row_id": "r030",
+ "scraped_at": "2026-12-27T21:20:13Z",
+ "contacts": {
+  "row_id": "r030",
+  "institution_name": "IES PINTOR RAFAEL REQUENA",
+  "institution_type": "school",
+  "official_website": "https://pintorrafaelrequena.centros.castillalamancha.es/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "02004367.ies@educastillalamancha.es",
+  "generic_email_url": "https://pintorrafaelrequena.centros.castillalamancha.es/",
+  "contact": {
+   "name": "José Antonio Alejo Valdelvira",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://pintorrafaelrequena.centros.castillalamancha.es/sites/pintorrafaelrequena.centros.castillalamancha.es/files/documentos/BASES%20IES%20actividad%20grupo%202026%20.pdf",
+   "evidence_quote": "Fdo. D. José Antonio Alejo Valdelvira ... Director IES Pintor Rafael Requena de Caudete"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). He is the director of the institution and signed the Erasmus+ project regulations.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "HLWM Annahof Salzburg",
+    "partner_country": "Austria",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://pintorrafaelrequena.centros.castillalamancha.es/sites/pintorrafaelrequena.centros.castillalamancha.es/files/documentos/BASES%20IES%20actividad%20grupo%202026%20.pdf",
+    "evidence_quote": "conjuntamamente con estudiantes de FP del centro HLWM Annahof Salzburg (Austria), centro en el que",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "John Deere",
+    "partner_country": "Spain",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://pintorrafaelrequena.centros.castillalamancha.es/",
+    "evidence_quote": "El Gobierno regional y los concesionarios de John Deere se alían para impulsar la Formación Profesional vinculada al sector agroindustrial",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES Pintor Rafael Requena",
+    "city": "Caudete",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://pintorrafaelrequena.centros.castillalamancha.es/",
+    "evidence_quote": "Calle Poeta Evaristo Bañón, 2. 02660, Caudete (Albacete)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides details about an Erasmus+ VET group mobility project including one partner school, and contact details for the institution's director. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 33.8,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 45.0
+ }
+}
