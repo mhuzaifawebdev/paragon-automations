@@ -1,0 +1,98 @@
+{
+ "row_id": "r549",
+ "scraped_at": "2026-12-27T15:28:15Z",
+ "contacts": {
+  "row_id": "r549",
+  "institution_name": "Haupt- und Realschule Saterland",
+  "institution_type": "school",
+  "official_website": "https://hrs-saterland.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@hrs-saterland.de",
+  "generic_email_url": "https://hrs-saterland.de/",
+  "contact": {
+   "name": "Astrid Fedorowicz",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "leitung@hrs-saterland.de",
+   "office_email": "",
+   "phone": "04498 70685-10",
+   "source_url": "https://hrs-saterland.de/schulzentrum/personen/verwaltung/",
+   "evidence_quote": "Astrid Fedorowicz ... Schulleiterin (Realschulrektorin)"
+  },
+  "alternates": [
+   {
+    "name": "Sven Hannstein",
+    "designation": "1st Vice Principal",
+    "designation_local": "",
+    "email": "sven.hannstein@hrs-saterland.eu",
+    "office_email": "",
+    "phone": "04498 70685-12",
+    "source_url": "https://hrs-saterland.de/schulzentrum/personen/verwaltung/",
+    "evidence_quote": "Sven Hannstein ... 1. Konrektor",
+    "why_chosen": "Principal / director (no Erasmus contact found). Sven Hannstein is the 1st Vice Principal and part of the school leadership team."
+   },
+   {
+    "name": "Johann Wallenstein",
+    "designation": "2nd Vice Principal",
+    "designation_local": "",
+    "email": "johann.wallenstein@hrs-saterland.eu",
+    "office_email": "",
+    "phone": "04498 70685-13",
+    "source_url": "https://hrs-saterland.de/schulzentrum/personen/verwaltung/",
+    "evidence_quote": "Johann Wallenstein ... 2. Konrektor",
+    "why_chosen": "Principal / director (no Erasmus contact found). Johann Wallenstein is the 2nd Vice Principal and part of the school leadership team."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Astrid Fedorowicz is the principal of the school and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Laurentius-Siemer-Gymnasium",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://hrs-saterland.de/schulleben/sportturniere/",
+    "evidence_quote": "Einige dieser Angebote werden gemeinsam mit dem benachbarten Laurentius-Siemer-Gymnasium organisiert.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Haupt- und Realschule Saterland",
+    "city": "Saterland / Ramsloh",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://hrs-saterland.de/",
+    "evidence_quote": "Schulstraße 3"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The website mentions the school has an 'Europaschule' profile, but no specific list of international Erasmus+ partners is provided in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.9,
+  "crawl_s": 13.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.3,
+  "mode": "gemini",
+  "email_search_s": 1.9,
+  "total_seconds": 21.0
+ }
+}
