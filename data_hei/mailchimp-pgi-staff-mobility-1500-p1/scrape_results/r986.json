@@ -1,0 +1,157 @@
+{
+ "row_id": "r986",
+ "scraped_at": "2026-12-27T16:41:56Z",
+ "contacts": {
+  "row_id": "r986",
+  "institution_name": "Norbert-Gymnasium Knechtsteden",
+  "institution_type": "school",
+  "official_website": "https://www.norbert-gymnasium.de/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.norbert-gymnasium.de/norbert-campus/",
+   "evidence_quote": "Das Sportinternat Knechtsteden bietet Talenten aus ganz Deutschland „ein Zuhause, nur nicht zuhause“ (Zitat des ehemaligen Bewohners und NGK-Schülers Stefan Friedheim)"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@norbert-gymnasium.de",
+  "generic_email_url": "https://www.norbert-gymnasium.de/",
+  "contact": {
+   "name": "Sigrid Kemper",
+   "designation": "Teacher and Erasmus Project Leader",
+   "designation_local": "",
+   "email": "kemper@norbert-gymnasium.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.norbert-gymnasium.de/wir-am-ngk/kollegium/ansprechpartner/",
+   "evidence_quote": "Sigrid Kemper"
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). Sigrid Kemper participated as a teacher leader in the Erasmus exchange program.",
+  "source": "web",
+  "confidence": 0.55,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Stadtbibliothek Dormagen",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.norbert-gymnasium.de/norbert-campus/norbert-bibliothek/bildungspartner/",
+    "evidence_quote": "Die Stadtbibliothek Dormagen wird Bildungspartner des Norbert-Gymnasiums Knechtsteden",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Collège St. Charles",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.norbert-gymnasium.de/bleu-blanc-rouge-erasmusgruppe-in-brest/archiv-europa/",
+    "evidence_quote": "Erasmus-Austausch zwischen dem NGK und dem Collège St. Charles in Guipavas sowie dem Collège St. Michel in Plouzané",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Collège St. Michel",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.norbert-gymnasium.de/bleu-blanc-rouge-erasmusgruppe-in-brest/archiv-europa/",
+    "evidence_quote": "Erasmus-Austausch zwischen dem NGK und dem Collège St. Charles in Guipavas sowie dem Collège St. Michel in Plouzané",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AstraDirect - Leasing & Service GmbH",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.norbert-gymnasium.de/",
+    "evidence_quote": "[AstraDirect - Leasing & Service GmbH]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Erzbistum Köln - Schulabteilung",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.norbert-gymnasium.de/",
+    "evidence_quote": "[Erzbistum Köln - Schulabteilung]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Norbert-Gymnasium Knechtsteden",
+    "city": "Dormagen",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.norbert-gymnasium.de/",
+    "evidence_quote": "Norbert-Gymnasium Knechtsteden"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The evidence includes information on Erasmus exchanges with specific French colleges and a local library partnership, alongside basic school organisation details.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.0,
+  "crawl_s": 16.2,
+  "ai_calls": 6,
+  "partner_calls": 5,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.2,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     421,
+     560
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     561,
+     700
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 24.3
+ }
+}
