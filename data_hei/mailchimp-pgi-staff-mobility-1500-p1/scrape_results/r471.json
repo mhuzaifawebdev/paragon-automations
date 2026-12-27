@@ -1,0 +1,85 @@
+{
+ "row_id": "r471",
+ "scraped_at": "2026-12-27T15:12:48Z",
+ "contacts": {
+  "row_id": "r471",
+  "institution_name": "Gymnasium Blankenese",
+  "institution_type": "school",
+  "official_website": "https://gymbla.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D04d9b712-b853-4862-bac5-5dd92ae0a6f2%26nonce%3D36936e53-380a-419f-9f35-6f416e12f90a%26redirect_uri%3Dhttps%253A%2F%2Fgymbla.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2d5bWJsYS5kZS9pc2Vydi8iLCJub25jZSI6IjM2OTM2ZTUzLTM4MGEtNDE5Zi05ZjM1LTZmNDE2ZTEyZjkwYSIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9neW1ibGEuZGUvaXNlcnYvIiwiZXhwIjoxODA2MTYwMzU3LCJuYmYiOjE3OTgzODQyOTcsImlhdCI6MTc5ODM4NDM1Nywic2lkIjoiIn0.CP1OooFbyuWp8EJAfphpNB2VfZ0kbiH32EbeoX9F0ivDQ2M1bH78PdaaVXNqikG0KfIRS6Ev3aVNbXi0519LjA",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Michael Koops",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "gymnasium-blankenese@bsb.hamburg.de",
+   "office_email": "",
+   "phone": "+49 40 428 971",
+   "source_url": "https://gymbla.de/iserv/app/legal",
+   "evidence_quote": "Michael Koops (Schulleiter)"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Michael Koops is the Schulleiter (Principal) of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Datenschutz-Generator.de",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://gymbla.de/iserv/app/legal",
+    "evidence_quote": "Erstellt mit kostenlosem Datenschutz-Generator.de von Dr. Thomas Schwenke",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Blankenese",
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://gymbla.de/iserv/app/legal",
+    "evidence_quote": "Oesterleystr. 27"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 3,
+  "coverage_note": "The provided evidence is limited to the school's login and legal pages, which do not contain information about international partnerships or Erasmus+ projects.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.3,
+  "crawl_s": 6.4,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     38
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 13.7
+ }
+}
