@@ -1,0 +1,56 @@
+{
+ "row_id": "r673",
+ "scraped_at": "2026-12-27T15:51:15Z",
+ "contacts": {
+  "row_id": "r673",
+  "institution_name": "Kranich-Gymnasium Salzgitter",
+  "institution_type": "school",
+  "official_website": "https://kranichgym.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D4d59886c-1ed6-43bf-8f6d-fd55a77d7b31%26nonce%3D78d25465-417b-43a6-9f67-5069b15d08c1%26redirect_uri%3Dhttps%253A%2F%2Fkranichgym.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2tyYW5pY2hneW0uZGUvaXNlcnYvIiwibm9uY2UiOiI3OGQyNTQ2NS00MTdiLTQzYTYtOWY2Ny01MDY5YjE1ZDA4YzEiLCJhZG1pbiI6ZmFsc2UsImlzcyI6Imh0dHBzOi8va3JhbmljaGd5bS5kZS9pc2Vydi8iLCJleHAiOjE4MDYxNjI2NTUsIm5iZiI6MTc5ODM4NjU5NSwiaWF0IjoxNzk4Mzg2NjU1LCJzaWQiOiIifQ.PJv9Gt_4x0ybeq8-HKyj-a9YIlnBj_GdTlNkIHWfskdZJr5PaEzk2x4PuVyn0MMxZf3781UrhmZJg5dRO4BMEw",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "buero@kranichgym.de",
+  "generic_email_url": "https://kranichgym.de/iserv/app/legal",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kranich-Gymnasium",
+    "city": "Salzgitter",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://kranichgym.de/iserv/app/legal",
+    "evidence_quote": "Kranich-Gymnasium"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The provided evidence is limited to the school's login and legal pages, which do not contain information about international partnerships or Erasmus+ activities.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.1,
+  "crawl_s": 8.1,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 23.2
+ }
+}
