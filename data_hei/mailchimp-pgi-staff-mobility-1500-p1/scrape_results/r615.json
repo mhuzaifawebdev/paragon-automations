@@ -1,0 +1,111 @@
+{
+ "row_id": "r615",
+ "scraped_at": "2026-12-27T15:42:24Z",
+ "contacts": {
+  "row_id": "r615",
+  "institution_name": "Collège International de Valbonne",
+  "institution_type": "school",
+  "official_website": "https://civfrance.com/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0061642c@ac-nice.fr",
+  "generic_email_url": "https://civfrance.com/",
+  "contact": {
+   "name": "Virginie El Aoudi",
+   "designation": "Management secretariat",
+   "designation_local": "",
+   "email": "direction.civ@ac-nice.fr",
+   "office_email": "",
+   "phone": "04 92 96 52 23",
+   "source_url": "https://civfrance.com/campus/informations-pratiques/contacts/",
+   "evidence_quote": "Secrétariat de direction ... Virginie El Aoudi"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). She is the contact person for the management secretariat and is listed as the current contact on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Istituto Comprensivo Maria Montessori",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://civfrance.com/echange-erasmus-avec-litalie/",
+    "evidence_quote": "Chaque matin, les élèves ont pris le chemin de l’Istituto Comprensivo Maria Montessori pour participer aux cours, collaborer à différentes activités pédagogiques et développer leurs compétences linguistiques dans un contexte authentique. Cette immersion a été l’occasion de découvrir plusieurs initiatives inspirantes, notamment un projet présenté à la bibliothèque autour de l’inclusion des adultes par l’apprentissage de la langue italienne et la pratique de l’écriture poétique. Les élèves ont aus",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Italie",
+    "partner_country": "Italie",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://civfrance.com/",
+    "evidence_quote": "[Une belle aventure européenne entre la France et l’Italie-12-07_une-belle-aventure-europeenne-entre-la-france-et-litalie_tiny]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Pôle National Supérieur de Danse de Cannes-Mougins",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://civfrance.com/campus/",
+    "evidence_quote": "Etablissement public de l’académie de Nice, le «CIV» accueille également 400 élèves de Classes préparatoires aux grandes écoles (CPGE), un internat d’excellence, une classe UPE2A, une section sportive de rugby à 7 et prodigue la part scolaire de leur formation aux jeunes danseurs du Pôle National Supérieur de Danse de Cannes-Mougins.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Campus international de Valbonne",
+    "city": "Valbonne",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://civfrance.com/",
+    "evidence_quote": "Campus international de Valbonne – Enrichissons-nous de nos différences"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 8,
+  "coverage_note": "The institution does not provide a formal list of Erasmus+ partners, only mentioning specific project-based exchanges in the news section.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.3,
+  "crawl_s": 12.3,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     240
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 27.6
+ }
+}

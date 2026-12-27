@@ -1,0 +1,95 @@
+{
+ "row_id": "r604",
+ "scraped_at": "2026-12-27T15:42:31Z",
+ "contacts": {
+  "row_id": "r604",
+  "institution_name": "S.COOP.ENSEÑANZA SAN FCO. DE ASIS DE LORCA",
+  "institution_type": "school",
+  "official_website": "https://colegiosanfranciscolorca.es/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "secretaria@colegiosanfranciscolorca.es",
+  "generic_email_url": "https://colegiosanfranciscolorca.es/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Union Europea",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://colegiosanfranciscolorca.es/",
+    "evidence_quote": "[es cofinanciado por la union europea pos]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ACRILONIA",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://colegiosanfranciscolorca.es/",
+    "evidence_quote": "© 2021 Todos los derechos reservados. Una web de ACRILONIA",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Manos Unidas",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://colegiosanfranciscolorca.es/placa-acreditativa-y-diploma-como-centro-erasmus-2022-2027/",
+    "evidence_quote": "[DÍA DEL AYUNO VOLUNTARIO DE MANOS UNIDAS 2026]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Colegio San Francisco de Asís",
+    "city": "Lorca",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://colegiosanfranciscolorca.es/",
+    "evidence_quote": "El Colegio San Francisco de Asís esta ubicado en un antiguo convento franciscano del siglo XVII, en el centro de la ciudad de Lorca."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The institution is an Erasmus+ accredited school but does not list any specific staff members or partner institutions on its website.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.5,
+  "crawl_s": 11.3,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 13.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 41.5
+ }
+}
