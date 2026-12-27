@@ -1,0 +1,103 @@
+{
+ "row_id": "r546",
+ "scraped_at": "2026-12-27T15:26:39Z",
+ "contacts": {
+  "row_id": "r546",
+  "institution_name": "Beethoven-Gymnasium",
+  "institution_type": "school",
+  "official_website": "http://www.beethoven-gymnasium.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@beethoven-gymnasium.nrw.schule",
+  "generic_email_url": "http://www.beethoven-gymnasium.de/kontakt",
+  "contact": {
+   "name": "Uwe Bramstedt",
+   "designation": "Schulleiter",
+   "designation_local": "",
+   "email": "sekretariat@beethoven-gymnasium.nrw.schule",
+   "office_email": "",
+   "phone": "0228 77-7430",
+   "source_url": "http://www.beethoven-gymnasium.de/kontakt",
+   "evidence_quote": "Schulleiter ... Uwe Bramstedt, OStD"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Uwe Bramstedt is the head of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Colegio Ludwig van Beethoven",
+    "partner_country": "Peru",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "http://www.beethoven-gymnasium.de/schulpartnerschaften",
+    "evidence_quote": "Schule hilft Schule - Partnerschaft mit dem Colegio Ludwig van Beethoven in Arequipa, Peru",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Bonner Zentrum für Lehrerbildung der Rheinischen Friedrich-Wilhelms-Universität (BZL)",
+    "partner_country": "Germany",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "http://www.beethoven-gymnasium.de/lehrerinnenausbildung",
+    "evidence_quote": "In enger Zusammenarbeit mit dem Bonner Zentrum für Lehrerbildung der Rheinischen Friedrich-Wilhelms-Universität (BZL) und dem Zentrum für schulpraktische Lehrerausbildung Bonn (ZfsL) geben wir künftigen Lehrkräften Gelegenheit, sich als Lernende und Lehrende im Handlungsfeld Schule zu erfahren. Sie erhalten die Möglichkeit, ihre schulfachlichen Kenntnisse auf die Praxis zu beziehen und ihre schulpraktischen Kompetenzen zu entwickeln, durch",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Zentrum für schulpraktische Lehrerausbildung Bonn (ZfsL)",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "http://www.beethoven-gymnasium.de/lehrerinnenausbildung",
+    "evidence_quote": "In enger Zusammenarbeit mit dem Bonner Zentrum für Lehrerbildung der Rheinischen Friedrich-Wilhelms-Universität (BZL) und dem Zentrum für schulpraktische Lehrerausbildung Bonn (ZfsL) geben wir künftigen Lehrkräften Gelegenheit, sich als Lernende und Lehrende im Handlungsfeld Schule zu erfahren. Sie erhalten die Möglichkeit, ihre schulfachlichen Kenntnisse auf die Praxis zu beziehen und ihre schulpraktischen Kompetenzen zu entwickeln, durch",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Beethoven-Gymnasium",
+    "city": "Bonn",
+    "country": "DE",
+    "role": "main",
+    "source_url": "http://www.beethoven-gymnasium.de/kontakt",
+    "evidence_quote": "Beethoven-Gymnasium"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 9,
+  "coverage_note": "The institution is a secondary school and does not participate in the Erasmus+ program, therefore no Erasmus-specific partner list exists. The evidence only mentions one long-standing school partnership in Peru.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 54.7,
+  "crawl_s": 12.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.0,
+  "mode": "gemini",
+  "email_search_s": 1.9,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 77.1
+ }
+}
