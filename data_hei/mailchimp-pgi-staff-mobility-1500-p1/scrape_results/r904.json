@@ -1,0 +1,75 @@
+{
+ "row_id": "r904",
+ "scraped_at": "2026-12-27T16:30:16Z",
+ "contacts": {
+  "row_id": "r904",
+  "institution_name": "Gymnasium Salzhausen",
+  "institution_type": "school",
+  "official_website": "https://gysalzhausen.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3De475aa0c-9f29-4ad7-9c88-8b1990899962%26nonce%3De03e4d8e-d3f4-4159-9834-b7b594de5203%26redirect_uri%3Dhttps%253A%2F%2Fgysalzhausen.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2d5c2FsemhhdXNlbi5kZS9pc2Vydi8iLCJub25jZSI6ImUwM2U0ZDhlLWQzZjQtNDE1OS05ODM0LWI3YjU5NGRlNTIwMyIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9neXNhbHpoYXVzZW4uZGUvaXNlcnYvIiwiZXhwIjoxODA2MTY0OTYxLCJuYmYiOjE3OTgzODg5MDEsImlhdCI6MTc5ODM4ODk2MSwic2lkIjoiIn0.TLwObNPy1pUBctQOwmRKkV19KembY7cdIcGSwudMFKdmrsQSAySq5m0Xvhmx-BHlK9q6RUYCybUDlnPKL5Doog",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@gysalzhausen.de",
+  "generic_email_url": "https://www.gymnasium-salzhausen.de/portal/seiten/impressum-1003-2107.html?titel=Impressum",
+  "contact": {
+   "name": "Claudia Gerdes",
+   "designation": "Secretary",
+   "designation_local": "",
+   "email": "claudia.gerdes@gysalzhausen.de",
+   "office_email": "",
+   "phone": "04172/900590",
+   "source_url": "https://www.gymnasium-salzhausen.de/portal/seiten/impressum-1003-2107.html?titel=Impressum",
+   "evidence_quote": "Kontakt / Sekretariat ... Claudia Gerdes"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). She is a member of the school secretary office with a direct contact email.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Salzhausen",
+    "city": "Salzhausen",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.gymnasium-salzhausen.de/portal/seiten/impressum-1003-2107.html?titel=Impressum",
+    "evidence_quote": "21376 Salzhausen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The evidence provides contact details for the school administration and secretariat, but contains no partner list or international mobility program information.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.1,
+  "crawl_s": 11.0,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 42.5,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     71
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 58.6
+ }
+}
