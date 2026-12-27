@@ -1,0 +1,130 @@
+{
+ "row_id": "r515",
+ "scraped_at": "2026-12-27T15:19:48Z",
+ "contacts": {
+  "row_id": "r515",
+  "institution_name": "Riemenschneider-Gymnasium Würzburg",
+  "institution_type": "school",
+  "official_website": "https://www.riemenschneider-gymnasium.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@riemenschneider-gymnasium.de",
+  "generic_email_url": "https://www.riemenschneider-gymnasium.de/kontakt/",
+  "contact": {
+   "name": "Dr. Bernd Rottenbacher",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.riemenschneider-gymnasium.de/schulleitung/",
+   "evidence_quote": "OStD Dr. Bernd Rottenbacher ... Schulleiter, Seminarvorstand"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). He is the principal of the school and the primary contact for institutional matters.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Landes-Eltern-Vereinigung",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.riemenschneider-gymnasium.de/kontakt-und-downloads/",
+    "evidence_quote": "Landes-Eltern-Vereinigung: Tipps für Eltern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Würzburger Theater",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.riemenschneider-gymnasium.de/erziehungspartnerschaft-kooperation/",
+    "evidence_quote": "Leitbild Kooperation Theaterklassen: Zusammenarbeit mit Würzburger Theatern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Würzburger Vereine",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.riemenschneider-gymnasium.de/erziehungspartnerschaft-kooperation/",
+    "evidence_quote": "Sport: Kooperation mit Würzburger Vereinen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "vier anderen europäischen Schulen",
+    "partner_country": "Europe",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.riemenschneider-gymnasium.de/erziehungspartnerschaft-kooperation/",
+    "evidence_quote": "Schüleraustausch mit vier anderen europäischen Schulen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Mehrgenerationenhaus",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.riemenschneider-gymnasium.de/erziehungspartnerschaft-kooperation/",
+    "evidence_quote": "Mehrgenerationenhaus",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Verein der Freunde des RIG",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.riemenschneider-gymnasium.de/erziehungspartnerschaft-kooperation/",
+    "evidence_quote": "Verein der „Freunde des RIG“",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Riemenschneider-Gymnasium Würzburg",
+    "city": "Würzburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.riemenschneider-gymnasium.de/kontakt/",
+    "evidence_quote": "Riemenschneider-Gymnasium Würzburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions a school exchange with four European schools but does not provide a specific list of partner names. No dedicated Erasmus+ coordinator is listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.8,
+  "crawl_s": 14.5,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 6,
+    "accepted": 6
+   }
+  ],
+  "total_seconds": 19.8
+ }
+}
