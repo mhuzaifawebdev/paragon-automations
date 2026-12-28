@@ -1,0 +1,98 @@
+{
+ "row_id": "r392",
+ "scraped_at": "2026-12-28T11:08:58Z",
+ "contacts": {
+  "row_id": "r392",
+  "institution_name": "COLLEGE EMILE ZOLA",
+  "institution_type": "school",
+  "official_website": "https://www.emile-zola-chateaudun.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0280015p@ac-orleans-tours.fr",
+  "generic_email_url": "https://www.emile-zola-chateaudun.fr/",
+  "contact": {
+   "name": "David ELLEAUME",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.emile-zola-chateaudun.fr/wp-content/uploads/2026/03/Organigramme-2025-2026.pdf",
+   "evidence_quote": "Proviseur ... David ELLEAUME"
+  },
+  "alternates": [
+   {
+    "name": "Héloïse RAGOT",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.emile-zola-chateaudun.fr/wp-content/uploads/2026/03/Organigramme-2025-2026.pdf",
+    "evidence_quote": "Principale - Adjointe ... Héloïse RAGOT",
+    "why_chosen": "Principal / director (no Erasmus contact found). Héloïse RAGOT is a deputy principal of the institution."
+   },
+   {
+    "name": "Audrey BOURGEOIS",
+    "designation": "Secretary of Direction",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.emile-zola-chateaudun.fr/wp-content/uploads/2026/03/Organigramme-2025-2026.pdf",
+    "evidence_quote": "Secrétariat de Direction ... Audrey BOURGEOIS",
+    "why_chosen": "Secretary / administration (last resort). Audrey BOURGEOIS works in the school's administrative secretariat."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). David ELLEAUME is the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Cité Scolaire Émile Zola",
+    "city": "Châteaudun",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.emile-zola-chateaudun.fr/",
+    "evidence_quote": "CITÉ SCOLAIRE ÉMILE ZOLA"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides an organizational chart and general school information but does not list any international partners or Erasmus+ agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 57.0,
+  "crawl_s": 9.7,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 70.0
+ }
+}
