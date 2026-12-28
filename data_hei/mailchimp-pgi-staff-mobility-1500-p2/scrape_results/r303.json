@@ -1,0 +1,88 @@
+{
+ "row_id": "r303",
+ "scraped_at": "2026-12-28T10:53:19Z",
+ "contacts": {
+  "row_id": "r303",
+  "institution_name": "IES La Sagra",
+  "institution_type": "school",
+  "official_website": "https://ieslasagra.es/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "secretaria@ieslasagra.es",
+  "generic_email_url": "https://ieslasagra.es/contacto/",
+  "contact": {
+   "name": "Daniel José",
+   "designation": "Head of studies",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://ieslasagra.es/",
+   "evidence_quote": "Daniel José ... Jefe de estudios"
+  },
+  "alternates": [
+   {
+    "name": "María José",
+    "designation": "Deputy head of studies",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://ieslasagra.es/",
+    "evidence_quote": "María José ... Jefa de estudios adjunta",
+    "why_chosen": "Other role. María José is the deputy head of studies at the institution."
+   }
+  ],
+  "rung": "Other role. Daniel José is the head of studies at the institution.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Red Internacional de Centros Educativos (R.I.C.E.)",
+    "partner_country": "Spain",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://ieslasagra.es/",
+    "evidence_quote": "Red Internacional de Centros Educativos (R.I.C.E.)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES La Sagra",
+    "city": "Huéscar",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://ieslasagra.es/contacto/",
+    "evidence_quote": "Nuestro centro se encuentra situado en Avd. Granada, S/N, 18830 Huéscar, Granada."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions participation in a mobility consortium and a network, but does not provide a specific list of partner institutions. Contact details for the Erasmus+ coordinator are not explicitly named in the text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.1,
+  "crawl_s": 11.0,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.5,
+  "mode": "gemini",
+  "contact_pass": 2,
+  "email_search_s": 1.1,
+  "total_seconds": 19.1
+ }
+}
