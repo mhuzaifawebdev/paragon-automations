@@ -1,0 +1,87 @@
+{
+ "row_id": "r274",
+ "scraped_at": "2026-12-28T10:49:36Z",
+ "contacts": {
+  "row_id": "r274",
+  "institution_name": "KGS Neustadt am Rübenberge",
+  "institution_type": "school",
+  "official_website": "https://kgs-neustadt.org/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@kgs-neustadt.org",
+  "generic_email_url": "https://kgs-neustadt.org/",
+  "contact": {
+   "name": "Burkhard Jonck",
+   "designation": "Schulleiter (Principal)",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://kgs-neustadt.org/kgs_neustadt/schulleitung/",
+   "evidence_quote": "Burkhard Jonck, Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Nicole Schaper",
+    "designation": "Realschulzweigleiterin (Realschule Branch Head)",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://kgs-neustadt.org/kgs_neustadt/schulleitung/",
+    "evidence_quote": "Nicole Schaper, Realschulzweigleiterin",
+    "why_chosen": "Other role. She is explicitly listed as responsible for school partnerships and student exchanges."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the principal of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini. 4 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Marie Sklodowska-Curie Lyzeum",
+    "partner_country": "Poland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://kgs-neustadt.org/",
+    "evidence_quote": "Partnerschaft zwischen Marie Sklodowska-Curie Lyzeum und der KGS Neustadt",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "KGS Neustadt",
+    "city": "Neustadt am Rübenberge",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://kgs-neustadt.org/",
+    "evidence_quote": "Leinstr. 85"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence mentions partnerships with schools in France, Poland, Spain, Finland, and England, but does not provide a specific list of these partner institutions. Only one specific partner is named in the text. 4 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.4,
+  "crawl_s": 11.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 183.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 196.6
+ }
+}
