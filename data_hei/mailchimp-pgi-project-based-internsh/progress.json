@@ -1,1 +1,51 @@
-{"batch": "mailchimp-pgi-project-based-internsh", "status": "running", "generated_at": "2026-12-28T11:35:15.888458+00:00", "total_rows": 195, "done": 0, "pending": 195, "chunk": 1, "total_chunks": 8, "confidence": {"high": 0, "medium": 0, "low": 0, "none": 0}, "recent": []}
+{
+ "batch": "mailchimp-pgi-project-based-internsh",
+ "status": "running",
+ "generated_at": "2026-12-28T11:35:51.452847+00:00",
+ "chunk": 2,
+ "total_chunks": 8,
+ "total_rows": 195,
+ "done": 35,
+ "pending": 160,
+ "elapsed_seconds": 33,
+ "eta_seconds": 880,
+ "cost_usd_so_far": 0.0,
+ "paid_search_usd": 0.0,
+ "paid_search_limit_usd": 0.0,
+ "paid_search_limit_reached": true,
+ "paid_searches": 0,
+ "search_failures": 0,
+ "haiku_fallback_calls": 0,
+ "cost_usd_projected_total": 0.0,
+ "ai_calls": 5,
+ "reader_mode": "free",
+ "fast_limit_usd": 15.0,
+ "provider": "gemini",
+ "chunk_size": 25,
+ "fast_reader": "paid Gemini",
+ "fast_reader_id": "gemini",
+ "fast_usd_per_institute": 0.015,
+ "fast_readers": [
+  {
+   "id": "gemini",
+   "name": "paid Gemini",
+   "usd_per_institute": 0.015
+  },
+  {
+   "id": "haiku",
+   "name": "Claude Haiku",
+   "usd_per_institute": 0.05
+  }
+ ],
+ "confidence": {
+  "high": 1,
+  "medium": 0,
+  "low": 0,
+  "none": 34
+ },
+ "partners_found": 25,
+ "campuses_found": 4,
+ "recent": [
+  "r004"
+ ]
+}
