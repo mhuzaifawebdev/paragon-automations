@@ -1,0 +1,104 @@
+{
+ "row_id": "r482",
+ "scraped_at": "2026-12-28T11:28:39Z",
+ "contacts": {
+  "row_id": "r482",
+  "institution_name": "Association Espérance Champenoise-Collège privé Louis Brisson",
+  "institution_type": "school",
+  "official_website": "https://www.ecp-louis-brisson.org/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "directionecole.lbrisson@gmail.com",
+  "generic_email_url": "https://www.ecp-louis-brisson.org/contact/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Institut Joan Solà",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.ecp-louis-brisson.org/erasmus/",
+    "evidence_quote": "Vous trouverez ici notre premier projet européen ERAMUS+ d’échange élèves en Espagne avec notre établissement partenaire espagnol de Torrefarrera : l’Institut Joan Solà avec lequel nous avons participé à l’élaboration du projet : Europe diversifiée d’hier, d’aujourd’hui, de demain",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Mairie de Torrefarrera",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ecp-louis-brisson.org/erasmus/",
+    "evidence_quote": "Mairie de Torrefarrera",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Mairie de Troyes",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ecp-louis-brisson.org/erasmus/",
+    "evidence_quote": "Mairie de Troyes",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CADA (Centre d’Accueil des Demandeurs d’Asile) de la Chapelle-Saint-Luc",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ecp-louis-brisson.org/erasmus/",
+    "evidence_quote": "[Activité en France avec le CADA ( Centre d’Accueil des Demandeurs d’Asile ) de la Chapelle-Saint-Luc]Activité en France avec le CADA ( Centre d’Accueil des Demandeurs d’Asile ) de la Chapelle-Saint-Luc",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ecole Collège Privés Louis Brisson",
+    "city": "Sainte-Savine",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.ecp-louis-brisson.org/",
+    "evidence_quote": "5, rue Sadi Carnot"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides details on Erasmus+ projects and one specific partner school in Spain, but does not contain a comprehensive list of all institutional partners. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.6,
+  "crawl_s": 15.8,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 4,
+    "accepted": 4
+   }
+  ],
+  "total_seconds": 37.5
+ }
+}
