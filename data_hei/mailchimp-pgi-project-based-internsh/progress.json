@@ -1,23 +1,23 @@
 {
  "batch": "mailchimp-pgi-project-based-internsh",
  "status": "running",
- "generated_at": "2026-12-28T11:39:44.271403+00:00",
+ "generated_at": "2026-12-28T11:43:19.378533+00:00",
  "chunk": 2,
  "total_chunks": 8,
  "total_rows": 195,
- "done": 49,
- "pending": 146,
- "elapsed_seconds": 266,
- "eta_seconds": 1928,
+ "done": 52,
+ "pending": 143,
+ "elapsed_seconds": 481,
+ "eta_seconds": 2505,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 6,
+ "search_failures": 7,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 68,
+ "ai_calls": 82,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,17 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 13,
-  "medium": 3,
+  "high": 17,
+  "medium": 4,
   "low": 0,
-  "none": 33
+  "none": 31
  },
- "partners_found": 1007,
- "campuses_found": 30,
+ "partners_found": 1082,
+ "campuses_found": 45,
  "recent": [
-  "r001",
-  "r002",
-  "r003",
   "r004",
   "r005",
   "r006",
@@ -62,7 +59,12 @@
   "r014",
   "r017",
   "r020",
+  "r021",
+  "r022",
+  "r023",
   "r056",
-  "r132"
+  "r069",
+  "r132",
+  "r150"
  ]
 }
