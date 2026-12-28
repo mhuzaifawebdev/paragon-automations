@@ -1,0 +1,103 @@
+{
+ "row_id": "r106",
+ "scraped_at": "2026-12-28T12:07:42Z",
+ "contacts": {
+  "row_id": "r106",
+  "institution_name": "STICHTING AMSTERDAMSE HOGESCHOOL VOOR DE KUNSTEN",
+  "institution_type": "university",
+  "official_website": "https://www.ahk.nl/",
+  "country": {
+   "value": "The Netherlands",
+   "source_url": "https://www.ahk.nl/en/about-the-ahk/organisation/supervisory-board/",
+   "evidence_quote": "1011 NG Amsterdam, The Netherlands"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@ahk.nl",
+  "generic_email_url": "https://www.ahk.nl/contact/",
+  "contact": {
+   "name": "Roos Eijsten",
+   "designation": "secretary of the Supervisory Board",
+   "designation_local": "",
+   "email": "roos.eijsten@ahk.nl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ahk.nl/en/about-the-ahk/organisation/supervisory-board/",
+   "evidence_quote": "Contact: Roos Eijsten, secretary of the Supervisory Board, roos.eijsten@ahk.nl"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Roos Eijsten is listed as the secretary of the Supervisory Board with a direct email address on the supervisory board page.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Amsterdamse Hogeschool voor de Kunsten",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "role": "main",
+    "source_url": "https://www.ahk.nl/",
+    "evidence_quote": "Amsterdamse Hogeschool voor de Kunsten"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides information on the organization, supervisory board, and contact points for the academies, but does not list any specific international Erasmus partners or mobility agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.5,
+  "crawl_s": 15.2,
+  "ai_calls": 5,
+  "partner_calls": 4,
+  "cost_usd_estimate": 0.0,
+  "model_s": 114.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     421,
+     431
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 132.5
+ }
+}
