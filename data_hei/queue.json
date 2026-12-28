@@ -8254,7 +8254,7 @@
    "source": "Mailchimp - PGI - Staff Mobility (1500)",
    "file_id": "1k43L13Q-b2YZBZC1Zay8M9Z64KzX24wlmmnh6BiK5cI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Today's free AI allowance is used up.",
@@ -8262,16 +8262,29 @@
    "last_start": "2026-12-27T21:13:50Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 32,
+   "no_number": 479,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1sabzjnMGlz4C7NpaEeJRNeHL0_VfU55Z/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 200,
+   "finished": "2026-12-28T11:34:06Z",
+   "reason": "487 institutes, 123 with a contact"
   },
   {
    "batch": "mailchimp-pgi-project-based-internsh",
    "source": "Mailchimp - PGI - Project-Based Internships (195)",
    "file_id": "1nz_8a_aubu1mQZZEp3kI7eHkyeSBVrwHxy2DJrhUO1A",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 195,
-   "note": "Read the sheet 'Mailchimp - PGI - Project-Based'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-28T11:34:06Z",
+   "last_start": "2026-12-28T11:34:06Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgi-partnerships-1500-p1",
@@ -8440,7 +8453,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-28T08:34:39Z",
+ "updated": "2026-12-28T11:34:06Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8841,6 +8854,7 @@
   "1TO3QFW9mtfSD3AHz4pXwcno87GQs0749hKqFLyJF_QY",
   "1Itm5wrd9oUPl3xAT_o1gh06yuaWxoDEBJelQ7Kqfxc8",
   "1DY7pqvevIdMDlEsxBYIC7A_S7oSuzpjaNQzSaTYFiOo",
-  "1JnSlyHYkvp5Gv2-Dzj0ZgBungrol1QwBZ3oldsyymLs"
+  "1JnSlyHYkvp5Gv2-Dzj0ZgBungrol1QwBZ3oldsyymLs",
+  "1JDQ6Qbv_tJZ4t9iL47abG4CLw_Oj38bvHd3QDOy3lmQ"
  ]
 }
