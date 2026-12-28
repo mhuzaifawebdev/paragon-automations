@@ -1,0 +1,123 @@
+{
+ "row_id": "r158",
+ "scraped_at": "2026-12-28T12:26:18Z",
+ "contacts": {
+  "row_id": "r158",
+  "institution_name": "LAB AMMATTIKORKEAKOULU OY",
+  "institution_type": "university",
+  "official_website": "https://lab.fi/fi",
+  "country": {
+   "value": "Finland",
+   "source_url": "https://lab.fi/en/info/contacts",
+   "evidence_quote": "Finland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "incoming@lab.fi",
+  "generic_email_url": "https://lab.fi/fi/uutiset/special-erasmus-exchange-possibilities-ukrainian-students-and-staff",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lahden seudun Meriklusteri",
+    "partner_country": "Finland",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Lahden seudun Meriklusteri, Meyer Turku, LAB-ammattikorkeakoulu ja Muovipoli",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Meyer Turku",
+    "partner_country": "Finland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Lahden seudun Meriklusteri, Meyer Turku, LAB-ammattikorkeakoulu ja Muovipoli",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Muovipoli",
+    "partner_country": "Finland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Lahden seudun Meriklusteri, Meyer Turku, LAB-ammattikorkeakoulu ja Muovipoli",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lahti campus",
+    "city": "Lahti",
+    "country": "Finland",
+    "role": "main",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Lahden kampus"
+   },
+   {
+    "campus_name": "Lappeenranta campus",
+    "city": "Lappeenranta",
+    "country": "Finland",
+    "role": "main",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Lappeenrannan kampus"
+   },
+   {
+    "campus_name": "Verkkokampus",
+    "city": "",
+    "country": "Finland",
+    "role": "branch",
+    "source_url": "https://lab.fi/fi",
+    "evidence_quote": "Verkkokampus"
+   }
+  ],
+  "stated_total": 300,
+  "stated_total_quote": "Meillä on yli 300 yhteistyökorkeakoulua, joiden kanssa järjestämme vaihto-ohjelmia sekä kehitämme koulutustamme ja tutkimus- ja innovaatiotoimintaamme.",
+  "stated_total_url": "https://lab.fi/fi/info/kansainvalisyys",
+  "truncated": true,
+  "total_seen": 300,
+  "pages_read": 10,
+  "coverage_note": "The evidence states that there are over 300 partner institutions around the world, but individual partner names are not listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.9,
+  "crawl_s": 14.8,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 135.6,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 229.3
+ }
+}
