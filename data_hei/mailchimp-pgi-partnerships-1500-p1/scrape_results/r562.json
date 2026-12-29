@@ -1,0 +1,111 @@
+{
+ "row_id": "r562",
+ "scraped_at": "2026-12-29T13:32:59Z",
+ "contacts": {
+  "row_id": "r562",
+  "institution_name": "Mannlich-Realschule plus Zweibrücken",
+  "institution_type": "school",
+  "official_website": "https://www.mannlich-rs.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sl@mannlich-rs.de",
+  "generic_email_url": "https://www.mannlich-rs.de/kontakt",
+  "contact": {
+   "name": "Markus Meier",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.mannlich-rs.de/schulleitung",
+   "evidence_quote": "Schulleiter: ... RR Markus Meier"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Markus Meier is the headmaster of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Hofenfels-Gymnasium",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mannlich-rs.de/",
+    "evidence_quote": "mit gemeinsamer Orientierungsstufe mit dem Hofenfels-Gymnasium",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Partnerschule Haapavesi",
+    "partner_country": "Finland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mannlich-rs.de/erasmus-fahrten",
+    "evidence_quote": "Vom 31. Januar bis zum 09. Februar 2026 wird es für acht unserer Schülerinnen und Schüler ernst – und vor allem kalt! Gemeinsam mit Frau Pulaj und Frau Sadowski reisen sie zu unserer Partnerschule nach Haapavesi (Finnland).",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ronde",
+    "partner_country": "Denmark",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mannlich-rs.de/erasmus-fahrten",
+    "evidence_quote": "Kaum sind die Koffer aus Finnland ausgepackt, geht es schon weiter. Im April reisen gleich 25 Schülerinnen und Schüler mit Frau Sambach und Frau Kroll nach Ronde in Dänemark. Auch dieser Austausch lebt vom Miteinander: Bereits im Mai erwarten wir die dänische Gruppe zum Gegenbesuch bei uns in Zweibrücken.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Yorktown",
+    "partner_country": "United States",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mannlich-rs.de/erasmus-fahrten",
+    "evidence_quote": "Ein besonderes Highlight für unsere Schulgemeinschaft: Nach einer längeren Pause reaktivieren wir im Oktober 2026 endlich wieder unseren traditionsreichen Austausch mit Yorktown (USA)! Im Rahmen der Städtepartnerschaft erhalten unsere Schüler die Chance, den „American Way of Life“ direkt in Virginia zu erleben.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ruanda",
+    "partner_country": "Rwanda",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mannlich-rs.de/erasmus-fahrten",
+    "evidence_quote": "Auch unser Herzensprojekt in Afrika bleibt fest im Blick. Für das Jahr 2027 ist die nächste Projektfahrt nach Ruanda in Planung, um unsere langjährige Partnerschaft weiter zu vertiefen und vor Ort gemeinsam an Projekten zu arbeiten.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Mannlich-Realschule plus Zweibrücken",
+    "city": "Zweibrücken",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.mannlich-rs.de/kontakt",
+    "evidence_quote": "Zeilbäumerstr. 8a"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 7,
+  "coverage_note": "international exchange trips and partners are mentioned, but no dedicated institutional Erasmus coordinator is explicitly named.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 9.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 70.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 81.4
+ }
+}
