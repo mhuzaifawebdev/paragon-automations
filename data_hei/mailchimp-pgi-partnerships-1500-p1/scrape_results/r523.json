@@ -1,0 +1,137 @@
+{
+ "row_id": "r523",
+ "scraped_at": "2026-12-29T13:29:06Z",
+ "contacts": {
+  "row_id": "r523",
+  "institution_name": "LYCEE POLYVALENT LOT ET BASTIDES",
+  "institution_type": "college",
+  "official_website": "http://lyceeleyguescouffignal.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0470038l@ac-bordeaux.fr",
+  "generic_email_url": "http://lyceeleyguescouffignal.fr/contact",
+  "contact": {
+   "name": "Anne Etienne",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "http://lyceeleyguescouffignal.fr/personnels-de-direction-et-dencadrement",
+   "evidence_quote": "– Proviseure : Anne ETIENNE"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Anne Etienne is the head of the establishment and the main contact for institutional matters.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "IES Pérez de Guzmán",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "http://lyceeleyguescouffignal.fr/des-mobilites-deleves-et-de-professeurs-entre-notre-lycee-et-ronda-espagne",
+    "evidence_quote": "« Dans le cadre du programme ERASMUS+, cinq élèves français ont eu la chance de participer à un échange scolaire avec des correspondants espagnols du lycée IES Pérez de Guzmán.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "lycées de Strasbourg",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "http://lyceeleyguescouffignal.fr/",
+    "evidence_quote": "[120 ans de Louis Couffignal : les lycées de Strasbourg et Villeneuve-sur-Lot lui rendent hommage]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "lycée Georges LEYGUES – Louis COUFFIGNAL",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "http://lyceeleyguescouffignal.fr/",
+    "evidence_quote": "Le lycée Georges LEYGUES – Louis COUFFIGNAL s’engage dans la vie citoyenne des élèves ambassadeurs de la lutte contre toutes",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ronda",
+    "partner_country": "Espagne",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "http://lyceeleyguescouffignal.fr/category/erasmus-3",
+    "evidence_quote": "Des mobilités d’élèves et de professeurs entre notre lycée et Ronda (Espagne)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "lycée espagnol de Ronda",
+    "partner_country": "Espagne",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "http://lyceeleyguescouffignal.fr/category/erasmus-3",
+    "evidence_quote": "Depuis deux ans maintenant, le lycée a mis en place un partenariat avec un lycée espagnol de Ronda, en Andalousie.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Site Georges Leygues",
+    "city": "Villeneuve-sur-Lot",
+    "country": "France",
+    "role": "main",
+    "source_url": "http://lyceeleyguescouffignal.fr/",
+    "evidence_quote": "Site Georges Leygues"
+   },
+   {
+    "campus_name": "Site Louis Couffignal",
+    "city": "Villeneuve-sur-Lot",
+    "country": "France",
+    "role": "branch",
+    "source_url": "http://lyceeleyguescouffignal.fr/",
+    "evidence_quote": "Site Louis Couffignal"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists multiple Erasmus+ mobilities and one specific partner school in Spain, but a comprehensive list of all Erasmus partner institutions is not provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 55.4,
+  "crawl_s": 15.3,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.8,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 4
+   },
+   {
+    "lines": [
+     141,
+     253
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 86.6
+ }
+}
