@@ -1,0 +1,75 @@
+{
+ "row_id": "r160",
+ "scraped_at": "2026-12-29T12:17:28Z",
+ "contacts": {
+  "row_id": "r160",
+  "institution_name": "Bednarska Szkoła Realna",
+  "institution_type": "school",
+  "official_website": "https://www.bsr.edu.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@bsr.edu.pl",
+  "generic_email_url": "https://www.bsr.edu.pl/",
+  "contact": {
+   "name": "Maciej Przybyliński",
+   "designation": "School Director",
+   "designation_local": "",
+   "email": "m.przybylinski@bsr.edu.pl",
+   "office_email": "",
+   "phone": "22 418 36 29",
+   "source_url": "https://www.bsr.edu.pl/kontakt",
+   "evidence_quote": "Dyrektor szkoły ... Maciej Przybyliński"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Maciej Przybyliński is the director of the school and is the primary contact person listed for the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "European School Network",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.bsr.edu.pl/",
+    "evidence_quote": "Szkoła od 2023 roku jest członkiem European School Network i w ramach tej sieci bierze udział w międzynarodowych wymianach uczniowskich.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Bednarska Szkoła Realna",
+    "city": "Warszawa",
+    "country": "Poland",
+    "role": "main",
+    "source_url": "https://www.bsr.edu.pl/kontakt",
+    "evidence_quote": "ul. Kawalerii 5, 00-468 Warszawa"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions participation in the European School Network but does not provide a comprehensive list of individual partner institutions. Contact information for Erasmus+ specifically is not provided, so the school director is listed as the primary contact.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.5,
+  "crawl_s": 13.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 314.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 327.7
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "row_id": "r174",
+ "scraped_at": "2026-12-29T12:17:53Z",
+ "contacts": {
+  "row_id": "r174",
+  "institution_name": "Kant-Gymnasium",
+  "institution_type": "school",
+  "official_website": "https://www.kant-gymnasium-berlin.de/",
+  "country": {
+   "value": "Berlin",
+   "source_url": "https://www.kant-gymnasium-berlin.de/",
+   "evidence_quote": "13585 Berlin"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@kant-gym.de",
+  "generic_email_url": "https://www.kant-gymnasium-berlin.de/",
+  "contact": {
+   "name": "Marc Vehlow",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "m.vehlow@kant-gym.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.kant-gymnasium-berlin.de/ueber-uns/schulleitung/",
+   "evidence_quote": "Marc Vehlow ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Margarethe Jost",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "m.jost@kant-gym.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.kant-gymnasium-berlin.de/ueber-uns/schulleitung/",
+    "evidence_quote": "Margarethe Jost ... Stellvertretende Schulleiterin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Margarethe Jost is the deputy principal of the school."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Marc Vehlow is the principal of the school and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lily-Braun-Gymnasium",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kant-gymnasium-berlin.de/",
+    "evidence_quote": "Sechs Tage und 21 Sportskanonen aus drei Schulen: Unser Schulsportaustausch nach Siegen-Wittgenstein Vom 20. bis 25. September 2026 waren 21 Schüler:innen des Lily-Braun-Gymnasiums, des Kant-Gymnasiums und der Schule an der Jungfernheide im Spandauer Partnerkreis Siegen-Wittgenstein zu Gast. Auf dem Programm: Sport, Begegnungen, ein bisschen Geschichte…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Schule an der Jungfernheide",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kant-gymnasium-berlin.de/",
+    "evidence_quote": "Sechs Tage und 21 Sportskanonen aus drei Schulen: Unser Schulsportaustausch nach Siegen-Wittgenstein Vom 20. bis 25. September 2026 waren 21 Schüler:innen des Lily-Braun-Gymnasiums, des Kant-Gymnasiums und der Schule an der Jungfernheide im Spandauer Partnerkreis Siegen-Wittgenstein zu Gast. Auf dem Programm: Sport, Begegnungen, ein bisschen Geschichte…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Jugendberufsagentur Spandau",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kant-gymnasium-berlin.de/neuer-ansprechpartner-in-der-berufsberatung/",
+    "evidence_quote": "Herr Malte Bildstein von der Jugendberufsagentur Spandau wird ab diesem Schuljahr das BO-Team am Kant-Gymnasium unterstützen und ist für SchülerInnen und Eltern bei Fragen rund um die Berufs- und Studienorientierung ansprechbar.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kant-Gymnasium",
+    "city": "Berlin",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.kant-gymnasium-berlin.de/",
+    "evidence_quote": "Bismarckstraße 54"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not provide a formal list of international Erasmus+ partners, only mentions of local school sports exchanges. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.2,
+  "crawl_s": 48.1,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     281,
+     321
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 55.7
+ }
+}
