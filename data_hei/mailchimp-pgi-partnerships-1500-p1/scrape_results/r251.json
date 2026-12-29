@@ -1,0 +1,105 @@
+{
+ "row_id": "r251",
+ "scraped_at": "2026-12-29T12:41:18Z",
+ "contacts": {
+  "row_id": "r251",
+  "institution_name": "BG/BRG Carnerigasse",
+  "institution_type": "school",
+  "official_website": "https://www.carneri.at/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "erasmus@carneri.at",
+  "generic_email_url": "https://www.carneri.at/zusatzangebote/erasmus/",
+  "contact": {
+   "name": "Mag. Mirjam Brodacz-Geier",
+   "designation": "Erasmus+ Coordinator",
+   "designation_local": "",
+   "email": "mirjam.brodacz@carneri.at",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.carneri.at/unsere-schule/lehrerinnen-und-lehrer/",
+   "evidence_quote": "| Mag. Mirjam Brodacz-Geier ... Erasmus+ Koordinatorin"
+  },
+  "alternates": [
+   {
+    "name": "Mag.a Alexandra Marak-Fischer",
+    "designation": "Director",
+    "designation_local": "",
+    "email": "direktion@carneri.at",
+    "office_email": "",
+    "phone": "+43 5 0248 011",
+    "source_url": "https://www.carneri.at/unsere-schule/lehrerinnen-und-lehrer/",
+    "evidence_quote": "| Mag. Alexandra Marak-Fischer ... | Direktorin",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the director of the institution."
+   }
+  ],
+  "rung": "Institutional Erasmus+ coordinator. She is explicitly listed as the Erasmus+ Coordinator for the school.",
+  "source": "web",
+  "confidence": 0.95,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "OŠ Franja Malgaja",
+    "partner_country": "Slovenia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.carneri.at/zusatzangebote/erasmus/",
+    "evidence_quote": "SLOWENIEN: OŠ Franja Malgaja, Šentjur",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IES Àngel Corella",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.carneri.at/zusatzangebote/erasmus/",
+    "evidence_quote": "SPANIEN: IES Àngel Corella, Madrid",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Romain-Rolland-Gymnasium",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.carneri.at/zusatzangebote/erasmus/",
+    "evidence_quote": "DEUTSCHLAND: Romain-Rolland-Gymnasium, Berlin",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "BG/BRG Carnerigasse",
+    "city": "Graz",
+    "country": "Austria",
+    "role": "main",
+    "source_url": "https://www.carneri.at/",
+    "evidence_quote": "BG/BRG Carnerigasse, Carnerigasse 30-32, 8010 Graz"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The institution lists specific partner schools in the Erasmus section, but does not provide a comprehensive total count of all international agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.7,
+  "crawl_s": 31.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 44.5
+ }
+}

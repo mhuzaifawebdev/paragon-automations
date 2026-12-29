@@ -1,0 +1,105 @@
+{
+ "row_id": "r252",
+ "scraped_at": "2026-12-29T12:40:52Z",
+ "contacts": {
+  "row_id": "r252",
+  "institution_name": "Mateřská škola a Základní škola U vrbiček s.r.o.",
+  "institution_type": "school",
+  "official_website": "https://www.willowtrees.cz/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "nina@willowtrees.cz",
+  "generic_email_url": "https://www.willowtrees.cz/kontakty",
+  "contact": {
+   "name": "Chase Merino",
+   "designation": "English Teacher of Grades 1 - 3",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.willowtrees.cz/en/lide",
+   "evidence_quote": "Chase Merino ... English Teacher of Grades 1 - 3"
+  },
+  "alternates": [
+   {
+    "name": "Vojtěch Vrba",
+    "designation": "Headmaster",
+    "designation_local": "",
+    "email": "vv@willowtrees.cz",
+    "office_email": "",
+    "phone": "+420 724 938 951",
+    "source_url": "https://www.willowtrees.cz/en/kontakty",
+    "evidence_quote": "Vojtěch Vrba, Headmaster",
+    "why_chosen": "Principal / director (no Erasmus contact found). He is the headmaster of the institution and the primary contact for official matters."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. English / language or EU-project teacher (no Erasmus contact found). He is an English teacher and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Tamera - Peace Research & Education Center",
+    "partner_country": "Portugal",
+    "partner_type": "other",
+    "mobility_type": "staff",
+    "source_url": "https://www.willowtrees.cz/novinky/jazykove-a-didakticke-kurzy-pro-ucitele-v-ramci-programu-erasmus",
+    "evidence_quote": "Tamera - Peace Research & Education Center.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Willowtrees Montessori",
+    "city": "Praha 4 - Kunratice",
+    "country": "Czech Republic",
+    "role": "main",
+    "source_url": "https://www.willowtrees.cz/en/kontakty",
+    "evidence_quote": "Lesní 654/15"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The institution is highly active in Erasmus+ projects, but a formal list of partner institutions is not provided in the evidence. The evidence mentions specific locations for job shadowing and courses (Norway, Malta, Portugal, Azores) rather than a structured partner list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.3,
+  "crawl_s": 9.3,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 18.2
+ }
+}
