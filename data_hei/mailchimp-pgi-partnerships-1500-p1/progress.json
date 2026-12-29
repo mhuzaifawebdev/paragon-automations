@@ -1,23 +1,23 @@
 {
  "batch": "mailchimp-pgi-partnerships-1500-p1",
  "status": "running",
- "generated_at": "2026-12-29T11:53:46.871060+00:00",
+ "generated_at": "2026-12-29T11:54:47.050643+00:00",
  "chunk": 4,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 82,
- "pending": 918,
- "elapsed_seconds": 518,
- "eta_seconds": 5084,
+ "done": 84,
+ "pending": 916,
+ "elapsed_seconds": 578,
+ "eta_seconds": 6520,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 13,
+ "search_failures": 15,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 91,
+ "ai_calls": 98,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,15 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 8,
-  "medium": 10,
+  "high": 9,
+  "medium": 11,
   "low": 2,
   "none": 62
  },
- "partners_found": 135,
- "campuses_found": 44,
+ "partners_found": 138,
+ "campuses_found": 47,
  "recent": [
-  "r054",
   "r055",
   "r056",
   "r057",
@@ -65,6 +64,7 @@
   "r071",
   "r072",
   "r073",
+  "r074",
   "r075"
  ]
 }
