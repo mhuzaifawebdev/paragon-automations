@@ -1,0 +1,120 @@
+{
+ "row_id": "r566",
+ "scraped_at": "2026-12-29T13:34:21Z",
+ "contacts": {
+  "row_id": "r566",
+  "institution_name": "Tyska skolföreningen",
+  "institution_type": "school",
+  "official_website": "https://tyskaskolan.se/",
+  "country": {
+   "value": "Schweden",
+   "source_url": "https://tyskaskolan.se/kontakt/",
+   "evidence_quote": "Schweden"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "dss@tyskaskolan.se",
+  "generic_email_url": "https://tyskaskolan.se/ueber-uns/leitung/",
+  "contact": {
+   "name": "Heike Frauenknecht",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "dss@tyskaskolan.se",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://tyskaskolan.se/ueber-uns/leitung/",
+   "evidence_quote": "Heike Frauenknecht ... Schulleiterin"
+  },
+  "alternates": [
+   {
+    "name": "Isabel Schuhmacher",
+    "designation": "Head of Primary School",
+    "designation_local": "",
+    "email": "dss@tyskaskolan.se",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://tyskaskolan.se/ueber-uns/leitung/",
+    "evidence_quote": "Isabel Schuhmacher ... Grundschulleiterin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Isabel Schuhmacher is a member of the school leadership team."
+   },
+   {
+    "name": "Tim Björstrand",
+    "designation": "Coordinator Lower and Middle School Gymnasium",
+    "designation_local": "",
+    "email": "dss@tyskaskolan.se",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://tyskaskolan.se/ueber-uns/leitung/",
+    "evidence_quote": "Tim Björstrand ... Koordinator Unter- und Mittelstufe Gymnasium",
+    "why_chosen": "Other role. Tim Björstrand holds a coordination role at the school and participated in the Erasmus exchange."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Heike Frauenknecht is the head of the school and the primary leadership contact for institutional matters.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Partnerschule in Issoire",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://tyskaskolan.se/erasmus-projekt-austausch-mit-issoire/",
+    "evidence_quote": "Vom 03. bis 10. Oktober reiste ich im Rahmen eines Erasmus-Austausches mit 25 anderen Schülerinnen und Schüler der DSS aus den Klassen 6-9 nach Issoire in Frankreich. Begleitet haben uns unsere Lehrkräfte: Thomas Pfeifer, Tim Björstrand und Heike Betz-Goecke. Ziel dieser Fahrt war es nicht nur die französische Kultur und Sprache besser kennenzulernen, sondern auch neue Freundschaften zu schließen und Einblicke in das Schulleben unserer Partnerschule zu gewinnen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Deutsche Schule Stockholm",
+    "city": "Stockholm",
+    "country": "Schweden",
+    "role": "main",
+    "source_url": "https://tyskaskolan.se/kontakt/",
+    "evidence_quote": "Deutsche Schule Stockholm"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence names one partner school in Issoire involved in an Erasmus exchange, but does not contain a complete list of all partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.9,
+  "crawl_s": 14.3,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 21.2,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 39.5
+ }
+}

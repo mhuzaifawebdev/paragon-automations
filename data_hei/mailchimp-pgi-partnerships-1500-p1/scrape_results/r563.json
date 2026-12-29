@@ -1,0 +1,111 @@
+{
+ "row_id": "r563",
+ "scraped_at": "2026-12-29T13:34:14Z",
+ "contacts": {
+  "row_id": "r563",
+  "institution_name": "Gymnasium Marne",
+  "institution_type": "school",
+  "official_website": "https://www.gymnasium-marne.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "schulsozialarbeit@gymnasium-marne.de",
+  "generic_email_url": "https://www.gymnasium-marne.de/menschen-miteinander/unser-team/schulsozialarbeit",
+  "contact": {
+   "name": "Lina Zastrow",
+   "designation": "Pedagogue",
+   "designation_local": "",
+   "email": "zastrow@vhs-dithmarschen.de",
+   "office_email": "",
+   "phone": "0152-29099613",
+   "source_url": "https://www.gymnasium-marne.de/menschen-miteinander/unser-team/schulsozialarbeit",
+   "evidence_quote": "Lina Zastrow (Pädagogin, M.A.)"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Lina Zastrow is a named staff member involved in student support and social work.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lycée d'enseignement général et technologique Frantz Fanon",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://gymnasium-marne.de/profil/internationales/erasmus",
+    "evidence_quote": "das Lycée d'enseignement général et technologique Frantz Fanon (Frankreich, Martinique)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Institut Antoni de Martí i Franquès",
+    "partner_country": "Spanien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://gymnasium-marne.de/profil/internationales/erasmus",
+    "evidence_quote": "das Institut Antoni de Martí i Franquès (Spanien, Tarragona),",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Strokovni izobrazevalni center",
+    "partner_country": "Slowenien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://gymnasium-marne.de/profil/internationales/erasmus",
+    "evidence_quote": "das Strokovni izobrazevalni center (Slowenien, Ljubljana)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Marne Europaschule",
+    "city": "Marne",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.gymnasium-marne.de/mehr/kontakt",
+    "evidence_quote": "Gymnasium Marne Europaschule"
+   }
+  ],
+  "stated_total": 3,
+  "stated_total_quote": "Das Projekt wird von vier europäischen Ländern durchgeführt, die gemeinsam nachhaltige Konzepte untersuchen und entwickeln.",
+  "stated_total_url": "https://gymnasium-marne.de/profil/internationales/erasmus",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides information on current Erasmus+ projects and partner schools, but lacks individual direct email addresses for the school leadership team, relying instead on the general school email.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 15.8,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 16.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     239
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 32.6
+ }
+}
