@@ -1,0 +1,93 @@
+{
+ "row_id": "r624",
+ "scraped_at": "2026-12-29T13:44:26Z",
+ "contacts": {
+  "row_id": "r624",
+  "institution_name": "Ubbo-Emmius-Gymnasium",
+  "institution_type": "school",
+  "official_website": "https://www.ueg-leer.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "schulelternrat@ueg-leer.de",
+  "generic_email_url": "https://www.ueg-leer.de/%C3%BCber-uns/ansprechpartner/schulelternrat/kontakt",
+  "contact": {
+   "name": "Ute Wieligmann",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "leitung@ueg-leer.de",
+   "office_email": "",
+   "phone": "0491 - 92562-0",
+   "source_url": "https://www.ueg-leer.de/kontakt-283/kontakt-topmenu-176",
+   "evidence_quote": "Schulleiterin OStD Ute Wieligmann"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Ute Wieligmann is the head of the institution (Schulleiterin) and the primary administrative contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Arsakeio School",
+    "partner_country": "Greece",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.ueg-leer.de/schulleben/ueg-unterwegs/comenius-schulprofil-276/4465-erasmusfahrt-nach-grichenland",
+    "evidence_quote": "Vom 28. Oktober bis zum 2. November 2024 reisten sechs Schülerinnen der Europa-AG im Rahmen eines Erasmus+-Projekts nach Thessaloniki, Griechenland. Das Projekt, das von der Europäischen Union gefördert wird, setzte den Fokus auf die internationale Zusammenarbeit und den Austausch zu Themen der Nachhaltigkeit. Während des einwöchigen Aufenthalts arbeiteten die Teilnehmerinnen mit griechischen Schülern der Arsakeio School in Gruppen vormittags in der Schule zu drei spezifischen Themenbereichen: „",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Ubbo-Emmius-Gymnasium",
+    "city": "Leer",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.ueg-leer.de/",
+    "evidence_quote": "Anschrift: Ubbo-Emmius-Straße 6 - 8, 26789 Leer"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions cooperation with schools in Italy, Sweden, Greece, and Portugal via Erasmus+ projects, but only names the Arsakeio School explicitly as a partner institution.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.3,
+  "crawl_s": 14.2,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 104.2,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     372
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 121.9
+ }
+}
