@@ -1,0 +1,81 @@
+{
+ "row_id": "r626",
+ "scraped_at": "2026-12-29T13:45:09Z",
+ "contacts": {
+  "row_id": "r626",
+  "institution_name": "Gymnasium München-Trudering",
+  "institution_type": "school",
+  "official_website": "https://www.gymnasium-trudering.de/startseite.html",
+  "country": {
+   "value": "München",
+   "source_url": "https://www.gymnasium-trudering.de/kontakt.html",
+   "evidence_quote": "81827 München"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Susanne Asam",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.gymnasium-trudering.de/impressum.html",
+   "evidence_quote": "Schulleiterin: OStDin Susanne Asam"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Susanne Asam is listed as the headmistress (Schulleiterin) of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Trudering",
+    "city": "München",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.gymnasium-trudering.de/kontakt.html",
+    "evidence_quote": "Gymnasium Trudering"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence contains basic contact details and school news, but does not list any partner institutions or specific staff roles with direct email addresses.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 15.8,
+  "ai_calls": 4,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 91.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 1,
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 149.9
+ }
+}
