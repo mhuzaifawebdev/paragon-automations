@@ -1,0 +1,124 @@
+{
+ "row_id": "r360",
+ "scraped_at": "2026-12-29T12:57:29Z",
+ "contacts": {
+  "row_id": "r360",
+  "institution_name": "Alavan koulu",
+  "institution_type": "school",
+  "official_website": "https://peda.net/kuopio/p/alava",
+  "country": {
+   "value": "Kuopio",
+   "source_url": "https://peda.net/kuopio/p/alava/yhteystiedot#top",
+   "evidence_quote": "70620 Kuopio |"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@peda.net",
+  "generic_email_url": "https://peda.net/kuopio/p/alava:contact#top",
+  "contact": {
+   "name": "Krista Tarkiainen",
+   "designation": "Erasmus coordinator / special needs teacher",
+   "designation_local": "",
+   "email": "krista.tarkiainen@kuopio.fi",
+   "office_email": "",
+   "phone": "044-7184401",
+   "source_url": "https://peda.net/kuopio/p/alava",
+   "evidence_quote": "Erasmus koordinaattori/Erasmus coordinator ... Krista Tarkiainen"
+  },
+  "alternates": [
+   {
+    "name": "Merja Laininen",
+    "designation": "principal",
+    "designation_local": "",
+    "email": "merja.laininen@kuopio.fi",
+    "office_email": "",
+    "phone": "044 718 4421",
+    "source_url": "https://peda.net/kuopio/p/alava/yhteystiedot#top",
+    "evidence_quote": "Merja Laininen | ... rehtori |",
+    "why_chosen": "Principal / director (no Erasmus contact found). Merja Laininen is the principal of the institution."
+   },
+   {
+    "name": "Anne Hätinen",
+    "designation": "school secretary",
+    "designation_local": "",
+    "email": "anne.hatinen@kuopio.fi",
+    "office_email": "",
+    "phone": "044 718 4340",
+    "source_url": "https://peda.net/kuopio/p/alava/yhteystiedot#top",
+    "evidence_quote": "Anne Hätinen ... koulusihteeri |",
+    "why_chosen": "Secretary / administration (last resort). Anne Hätinen is the school secretary, handling administrative contacts."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. English / language or EU-project teacher (no Erasmus contact found). Krista Tarkiainen is explicitly listed as the Erasmus coordinator and special needs teacher, making her the primary contact for international mobility.",
+  "source": "web",
+  "confidence": 0.55,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Alavan",
+    "city": "Kuopio",
+    "country": "Finland",
+    "role": "main",
+    "source_url": "https://peda.net/kuopio/p/alava",
+    "evidence_quote": "Koulu toimii viidessä eri toimipisteessä: Alavan, Puijon, Niuvan, Laine- ja Ote- yksiköissä."
+   },
+   {
+    "campus_name": "Puijon",
+    "city": "Kuopio",
+    "country": "Finland",
+    "role": "branch",
+    "source_url": "https://peda.net/kuopio/p/alava",
+    "evidence_quote": "Koulu toimii viidessä eri toimipisteessä: Alavan, Puijon, Niuvan, Laine- ja Ote- yksiköissä."
+   },
+   {
+    "campus_name": "Niuvan",
+    "city": "Kuopio",
+    "country": "Finland",
+    "role": "branch",
+    "source_url": "https://peda.net/kuopio/p/alava",
+    "evidence_quote": "Koulu toimii viidessä eri toimipisteessä: Alavan, Puijon, Niuvan, Laine- ja Ote- yksiköissä."
+   },
+   {
+    "campus_name": "Laine",
+    "city": "Kuopio",
+    "country": "Finland",
+    "role": "branch",
+    "source_url": "https://peda.net/kuopio/p/alava",
+    "evidence_quote": "Koulu toimii viidessä eri toimipisteessä: Alavan, Puijon, Niuvan, Laine- ja Ote- yksiköissä."
+   },
+   {
+    "campus_name": "Ote",
+    "city": "Kuopio",
+    "country": "Finland",
+    "role": "branch",
+    "source_url": "https://peda.net/kuopio/p/alava",
+    "evidence_quote": "Koulu toimii viidessä eri toimipisteessä: Alavan, Puijon, Niuvan, Laine- ja Ote- yksiköissä."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not mention any partner institutions or specific partner networks.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.7,
+  "crawl_s": 15.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 58.2,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 79.4
+ }
+}
