@@ -1,0 +1,69 @@
+{
+ "row_id": "r184",
+ "scraped_at": "2026-12-29T12:19:31Z",
+ "contacts": {
+  "row_id": "r184",
+  "institution_name": "Gymnasium Adolfinum Bueckeburg",
+  "institution_type": "school",
+  "official_website": "https://adolfinum.eu/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D589aee21-6bc0-4f14-8c80-e331684e7abd%26nonce%3Dd3988f9c-d691-4f94-b9de-675bf662a72e%26redirect_uri%3Dhttps%253A%2F%2Fadolfinum.eu%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2Fkb2xmaW51bS5ldS9pc2Vydi8iLCJub25jZSI6ImQzOTg4ZjljLWQ2OTEtNGY5NC1iOWRlLTY3NWJmNjYyYTcyZSIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9hZG9sZmludW0uZXUvaXNlcnYvIiwiZXhwIjoxODA2MzIyNzU0LCJuYmYiOjE3OTg1NDY2OTQsImlhdCI6MTc5ODU0Njc1NCwic2lkIjoiIn0.8Jh1ahuai8wlSAw0w9SdenadthzqrHa-zRX3kr8DujFOYEG23naSEirQ3QZVvJbblQbetpdY9C4lTiGrDA0hLQ",
+  "country": {
+   "value": "Bückeburg",
+   "source_url": "https://adolfinum.eu/iserv/app/legal",
+   "evidence_quote": "31675 Bückeburg"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@adolfinum.eu",
+  "generic_email_url": "https://adolfinum.eu/iserv/app/legal",
+  "contact": {
+   "name": "Cornelia Kastning",
+   "designation": "Headmistress",
+   "designation_local": "",
+   "email": "sekretariat@adolfinum.eu",
+   "office_email": "",
+   "phone": "05722 / 905620",
+   "source_url": "https://adolfinum.eu/iserv/app/legal",
+   "evidence_quote": "Inhaltlich verantwortlich gemäß § 6 MDStV: OStD' Cornelia Kastning (Schulleiterin)"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Cornelia Kastning is the head of the school and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Adolfinum Bückeburg",
+    "city": "Bückeburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://adolfinum.eu/iserv/app/legal",
+    "evidence_quote": "Gymnasium Adolfinum Bückeburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The evidence contains basic legal and contact information for the school, but no partner list or international mobility programs are mentioned.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.2,
+  "crawl_s": 8.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.9,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 19.6
+ }
+}
