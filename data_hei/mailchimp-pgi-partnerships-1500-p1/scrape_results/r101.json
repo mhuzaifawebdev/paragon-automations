@@ -1,0 +1,65 @@
+{
+ "row_id": "r101",
+ "scraped_at": "2026-12-29T12:02:54Z",
+ "contacts": {
+  "row_id": "r101",
+  "institution_name": "Wolfgang Borchert Gesamtschule",
+  "institution_type": "school",
+  "official_website": "https://woboge.schulserver.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3Da6b60983-0ab2-4b5e-a092-0f2b4773d6e7%26nonce%3D3482f275-632d-4e9e-88d6-1fbb22fc2979%26redirect_uri%3Dhttps%253A%2F%2Fwoboge.schulserver.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL3dvYm9nZS5zY2h1bHNlcnZlci5kZS9pc2Vydi8iLCJub25jZSI6IjM0ODJmMjc1LTYzMmQtNGU5ZS04OGQ2LTFmYmIyMmZjMjk3OSIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly93b2JvZ2Uuc2NodWxzZXJ2ZXIuZGUvaXNlcnYvIiwiZXhwIjoxODA2MzIxNzQ5LCJuYmYiOjE3OTg1NDU2ODksImlhdCI6MTc5ODU0NTc0OSwic2lkIjoiIn0.4NnuK7w9y973QHnGEWNBAXqbettTXezE5THkN0Z1NnaelF7MsNQgAvZ7mpC-0SB2_kCCqRuaN5s7UMX4I74_KQ",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "email@woboge.schulen-re.de",
+  "generic_email_url": "https://woboge.schulen-re.de/datenschutzerklaerung/",
+  "contact": {
+   "name": "Martin Dambeck",
+   "designation": "Headmaster",
+   "designation_local": "",
+   "email": "email@woboge.schulen-re.de",
+   "office_email": "",
+   "phone": "0 23 61) 1 06 96-0",
+   "source_url": "https://woboge.schulen-re.de/datenschutzerklaerung/",
+   "evidence_quote": "LGED Martin Dambeck, Schulleiter"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Martin Dambeck is the headmaster of the school and the primary contact person.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 3,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Wolfgang-Borchert-Gesamtschule",
+    "city": "Recklinghausen",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://woboge.schulen-re.de/datenschutzerklaerung/",
+    "evidence_quote": "Beisinger Weg 80 45657 Recklinghausen"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 3,
+  "coverage_note": "The evidence does not provide a list of international partners or Erasmus+ agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.2,
+  "crawl_s": 8.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 15.0,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 29.3
+ }
+}
