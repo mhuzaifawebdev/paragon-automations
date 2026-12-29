@@ -1,0 +1,111 @@
+{
+ "row_id": "r587",
+ "scraped_at": "2026-12-29T13:35:19Z",
+ "contacts": {
+  "row_id": "r587",
+  "institution_name": "Spoleczna Szkola Podstawowa nr 2 Spolecznego Towarzystwa Oswiatowego",
+  "institution_type": "school",
+  "official_website": "https://sto2.pl/",
+  "country": {
+   "value": "Warszawa",
+   "source_url": "https://sto2.pl/",
+   "evidence_quote": "03-109 Warszawa"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "szkola@sto2.pl",
+  "generic_email_url": "https://sto2.pl/",
+  "contact": {
+   "name": "Anna Strubińska",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "szkola@sto2.pl",
+   "office_email": "",
+   "phone": "500 897 679",
+   "source_url": "https://sto2.pl/",
+   "evidence_quote": "[Wesołych Świąt. Spokoju, ciepła i czasu z bliskimi. A w nowym roku wielu powodów do dumy. Anna Strubińska, dyrektor, Monika Kopycka, wicedyrektor, Zarząd SKT nr 5 STO.]Boże Narodzenie 2026Wesołych ŚwiątSpokoju, ciepła i czasu z bliskimi. A w nowym roku wielu powodów do dumy.Anna Strubińska, dyrektor"
+  },
+  "alternates": [
+   {
+    "name": "Monika Kopycka",
+    "designation": "Deputy Director",
+    "designation_local": "",
+    "email": "szkola@sto2.pl",
+    "office_email": "",
+    "phone": "500 897 679",
+    "source_url": "https://sto2.pl/",
+    "evidence_quote": "Monika Kopycka, wicedyrektor",
+    "why_chosen": "Principal / director (no Erasmus contact found). Monika Kopycka is the deputy director and part of the school leadership team."
+   },
+   {
+    "name": "Iga Szafrańska",
+    "designation": "Language and Project Teacher",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://sto2.pl/erasmus-2026-nasi-nauczyciele-ucza-sie-inspiruja-i-przywoza-do-szkoly-nowe-doswiadczenia/",
+    "evidence_quote": "Na początku sierpnia kolejna nauczycielka naszej szkoły, Iga Szafrańska, rozpoczęła szkolenie w Splicie w Chorwacji.",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Iga Szafrańska is a teacher participating directly in international Erasmus+ mobility and training."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Anna Strubińska is the director of the school and the head of the institution.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Atlas Language School",
+    "partner_country": "Malta",
+    "partner_type": "other",
+    "mobility_type": "staff",
+    "source_url": "https://sto2.pl/poznaj-nas/akredytacja-w-programie-erasmus/",
+    "evidence_quote": "Malta, styczeń: kurs językowy w Atlas Language School dla nauczycieli i pedagogów.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vandelvira",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://sto2.pl/akredytacja-erasmus-miedzynarodowy-rozwoj-naszych-nauczycieli-i-realne-inspiracje-dla-szkoly/",
+    "evidence_quote": "Szkoła Vandelvira w Albacete to partner, z którym współpracujemy od wielu lat. Podczas job shadowing nauczycielki uczestniczyły m.in. w:",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Społeczna Szkoła Podstawowa nr 2 STO",
+    "city": "Warszawa",
+    "country": "Polska",
+    "role": "main",
+    "source_url": "https://sto2.pl/",
+    "evidence_quote": "ul. Dziatwy 6"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions partner schools in Spain, Estonia, Cyprus, and Germany, but does not provide an exhaustive list of partner institution names.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.3,
+  "crawl_s": 16.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 35.2,
+  "mode": "gemini",
+  "email_search_s": 2.2,
+  "total_seconds": 56.7
+ }
+}
