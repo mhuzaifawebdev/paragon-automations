@@ -1,0 +1,115 @@
+{
+ "row_id": "r162",
+ "scraped_at": "2026-12-29T12:15:20Z",
+ "contacts": {
+  "row_id": "r162",
+  "institution_name": "Städtisches Mataré-Gymnasium. Europaschule Meerbusch",
+  "institution_type": "school",
+  "official_website": "https://matare.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "marcel.malcher@matare.de",
+  "generic_email_url": "https://matare.de/das-sind-wir/kollegium/",
+  "contact": {
+   "name": "Christian Dölls",
+   "designation": "Schulleiter",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://matare.de/",
+   "evidence_quote": "Christian Dölls, Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Oliver Tauke",
+    "designation": "Koordinator der Europaschule",
+    "designation_local": "",
+    "email": "oliver.tauke@matare.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://matare.de/das-sind-wir/kollegium/",
+    "evidence_quote": "Oliver Tauke, Tau ... Koordinator der Europaschule",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). He is the coordinator for the Europaschule, which is highly relevant to international mobility."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). He is the head of the institution and is currently on file.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Fouesnant",
+    "partner_country": "Frankreich",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://matare.de/wp-content/uploads/2026/11/Organigramm2611.pdf",
+    "evidence_quote": "Fouesnant (Frankreich)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Brighton",
+    "partner_country": "Großbritannien",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://matare.de/wp-content/uploads/2026/11/Organigramm2611.pdf",
+    "evidence_quote": "Brighton (Großbritannien)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "London",
+    "partner_country": "Großbritannien",
+    "partner_type": "school",
+    "mobility_type": "traineeship",
+    "source_url": "https://matare.de/wp-content/uploads/2026/11/Organigramm2611.pdf",
+    "evidence_quote": "London (Großbritannien)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Städtisches Mataré-Gymnasium.Europaschule",
+    "city": "Meerbusch",
+    "country": "DE",
+    "role": "main",
+    "source_url": "https://matare.de/",
+    "evidence_quote": "Niederdonker Str. 32-36"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 7,
+  "coverage_note": "The evidence provides specific school partnerships but does not list a comprehensive total number of partners or Erasmus+ agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 14.6,
+  "crawl_s": 32.3,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.2,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 57.2
+ }
+}
