@@ -1,0 +1,56 @@
+{
+ "row_id": "r118",
+ "scraped_at": "2026-12-29T12:04:01Z",
+ "contacts": {
+  "row_id": "r118",
+  "institution_name": "Kurt-Schwitters-Gymnasium Misburg",
+  "institution_type": "school",
+  "official_website": "https://kurtschwitters-gym.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D0cb9c458-d8f1-4d9e-acc5-736c830acb6a%26nonce%3Dd6004c78-b518-4edc-a5ea-b9c711da8e43%26redirect_uri%3Dhttps%253A%2F%2Fkurtschwitters-gym.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2t1cnRzY2h3aXR0ZXJzLWd5bS5kZS9pc2Vydi8iLCJub25jZSI6ImQ2MDA0Yzc4LWI1MTgtNGVkYy1hNWVhLWI5YzcxMWRhOGU0MyIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9rdXJ0c2Nod2l0dGVycy1neW0uZGUvaXNlcnYvIiwiZXhwIjoxODA2MzIxODIwLCJuYmYiOjE3OTg1NDU3NjAsImlhdCI6MTc5ODU0NTgyMCwic2lkIjoiIn0.QfGJWQa-5ObHkeRK0Z1MXCcvO-MBt2h1coS_bFLAP9wyycJDWtvyTTavfqvIYO_iPtNo9Tc1h8KwNnrpUCtrmA",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 2,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kurt-Schwitters-Gymnasium Misburg",
+    "city": "Misburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://kurtschwitters-gym.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D0cb9c458-d8f1-4d9e-acc5-736c830acb6a%26nonce%3Dd6004c78-b518-4edc-a5ea-b9c711da8e43%26redirect_uri%3Dhttps%253A%2F%2Fkurtschwitters-gym.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL2t1cnRzY2h3aXR0ZXJzLWd5bS5kZS9pc2Vydi8iLCJub25jZSI6ImQ2MDA0Yzc4LWI1MTgtNGVkYy1hNWVhLWI5YzcxMWRhOGU0MyIsImFkbWluIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly9rdXJ0c2Nod2l0dGVycy1neW0uZGUvaXNlcnYvIiwiZXhwIjoxODA2MzIxODIwLCJuYmYiOjE3OTg1NDU3NjAsImlhdCI6MTc5ODU0NTgyMCwic2lkIjoiIn0.QfGJWQa-5ObHkeRK0Z1MXCcvO-MBt2h1coS_bFLAP9wyycJDWtvyTTavfqvIYO_iPtNo9Tc1h8KwNnrpUCtrmA",
+    "evidence_quote": "[Kurt-Schwitters-Gymnasium]"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 2,
+  "coverage_note": "The provided evidence consists only of a login page for the school's internal platform and does not contain any contact information, partner lists, or specific international mobility details. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.3,
+  "crawl_s": 10.6,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 25.2
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "row_id": "r111",
+ "scraped_at": "2026-12-29T12:03:33Z",
+ "contacts": {
+  "row_id": "r111",
+  "institution_name": "Oberschule Cuxhaven-Mitte",
+  "institution_type": "school",
+  "official_website": "https://obscuxmitte.de/iserv/auth/login?_target_path=/iserv/auth/auth?_iserv_app_url%3D%2Fiserv%2F%26client_id%3D88c9156c-4200-4738-a887-2fe816bb82ff%26nonce%3D1be67d7d-4780-4d2a-9b83-121efded75e3%26redirect_uri%3Dhttps%253A%2F%2Fobscuxmitte.de%2Fiserv%2Fapp%2Fauthentication%2Fredirect%26response_type%3Dcode%26scope%3Dopenid%2520uuid%2520iserv%253Asession-id%2520iserv%253Aweb-ui%2520iserv%253A2fa%253Aconfiguration%2520iserv%253Aaccess-groups%26state%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjEifQ.eyJyZWRpcmVjdF91cmkiOiJodHRwczovL29ic2N1eG1pdHRlLmRlL2lzZXJ2LyIsIm5vbmNlIjoiMWJlNjdkN2QtNDc4MC00ZDJhLTliODMtMTIxZWZkZWQ3NWUzIiwiYWRtaW4iOmZhbHNlLCJpc3MiOiJodHRwczovL29ic2N1eG1pdHRlLmRlL2lzZXJ2LyIsImV4cCI6MTgwNjMyMTc4OCwibmJmIjoxNzk4NTQ1NzI4LCJpYXQiOjE3OTg1NDU3ODgsInNpZCI6IiJ9.D30cEudjON2N6zVzFJEIsNa5OagcKItRzf6cwxZsT_sDS4PuP3mIpT03c59n_Ne3dlid0GKCK7kWvq4-LQm6pQ",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 2,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Oberschule Cuxhaven-Mitte",
+    "city": "Cuxhaven",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://obscuxmitte.de/iserv/app/legal",
+    "evidence_quote": "Oberschule Cuxhaven-Mitte"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 2,
+  "coverage_note": "The provided evidence is limited to a login page and a legal notice page, which do not contain any contact information for staff or details regarding international partnerships. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.2,
+  "crawl_s": 8.4,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 6.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 28.8
+ }
+}
