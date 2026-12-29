@@ -1,0 +1,102 @@
+{
+ "row_id": "r006",
+ "scraped_at": "2026-12-29T11:44:30Z",
+ "contacts": {
+  "row_id": "r006",
+  "institution_name": "LICEO AUGUSTO MONTI",
+  "institution_type": "school",
+  "official_website": "https://www.liceomonti.edu.it/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "tops18000p@istruzione.it",
+  "generic_email_url": "https://www.liceomonti.edu.it/",
+  "contact": {
+   "name": "Tiziana GOZZELLINO",
+   "designation": "Referent for student mobility",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.liceomonti.edu.it/servizio/mobilita-studentesca-individuale-allestero/",
+   "evidence_quote": "Referente per la mobilità studentesca: prof.ssa Tiziana GOZZELLINO"
+  },
+  "alternates": [],
+  "rung": "Mobility coordinator. She is explicitly named as the contact person for student mobility at the institution.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Lycée Jean Macé",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.liceomonti.edu.it/scheda-progetto/programma-erasmus-ka124-rennes-candidatura-per-mobilita-studenti-24-25/",
+    "evidence_quote": "Progetto di scambio linguistico dal 26 Marzo al 2 Aprile 2025 con studenti del Lycée Jean Macé, sito nella città di Rennes, in Francia.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Liceo Rosa-Luxemburg",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.liceomonti.edu.it/scheda-progetto/programma-erasmus-ka124-rennes-candidatura-per-mobilita-studenti-24-25/",
+    "evidence_quote": "Scambio con il liceo “ROSA-LUXEMBURG” di Berlino",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Liceo Hermann-Böse",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.liceomonti.edu.it/argomento/erasmus/",
+    "evidence_quote": "Scambio Erasmus con il Liceo “HERMANN-BÖSE” di Brema",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lycée Levavasseur",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.liceomonti.edu.it/scambio-erasmus-a-la-reunion/",
+    "evidence_quote": "È appena terminata la settimana di mobilità Erasmus di 12 studenti del liceo linguistico presso il Lycée Levavasseur di Saint-Denis, nell’isola francese di La Réunion.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Liceo Statale Augusto Monti",
+    "city": "Chieri",
+    "country": "Italy",
+    "role": "main",
+    "source_url": "https://www.liceomonti.edu.it/",
+    "evidence_quote": "Via Montessori, 2 - 10023 Chieri (TO) | Telefono: 0119422004 - 0119414816 <tel 0119422004-0119414816> | E-mail: TOPS18000P@istruzione.it <TOPS18000P@istruzione.it> | Pec: TOPS18000P@pec.istruzione.it <TOPS18000P@pec.istruzione.it>"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The institution does not provide a formal list of Erasmus partners; partners were extracted from project descriptions and news articles. No direct email address for the mobility coordinator is provided in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 10.3,
+  "crawl_s": 16.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "total_seconds": 30.0
+ }
+}
