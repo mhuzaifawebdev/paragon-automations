@@ -1,0 +1,98 @@
+{
+ "row_id": "r347",
+ "scraped_at": "2026-12-29T12:55:41Z",
+ "contacts": {
+  "row_id": "r347",
+  "institution_name": "GRG1 Stubenbastei",
+  "institution_type": "school",
+  "official_website": "https://www.stubenbastei.at/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "erasmusplus@stubenbastei.at",
+  "generic_email_url": "https://www.stubenbastei.at/bericht/erasmus",
+  "contact": {
+   "name": "Klaus Huber",
+   "designation": "Administration / IT / Mathematics",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "+43/1/ 512 78 10",
+   "source_url": "https://www.stubenbastei.at/team/lehrerinnen",
+   "evidence_quote": "Mag. Klaus Huber ... Administration | Informatik | Mathematik"
+  },
+  "alternates": [
+   {
+    "name": "Horst Eichinger",
+    "designation": "Principal / Headmaster",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.stubenbastei.at/team/schulgemeinschaftsausschuss",
+    "evidence_quote": "setzt sich aus jeweils drei Vertreter:innen der Schüler:innen, Erziehungsberechtigten und Lehrer:innen zusammen. Den Vorsitz führt der Schulleiter. ... Herr Dir. MMag. Horst Eichinger",
+    "why_chosen": "Principal / director (no Erasmus contact found). Herr Dir. MMag. Horst Eichinger is the head of the institution (Vorsitzender des SGA und Schulleiter)."
+   },
+   {
+    "name": "Natascha Sturm",
+    "designation": "Secretariat / Accounting",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.stubenbastei.at/team/sekretariat-und-verwaltung",
+    "evidence_quote": "Natascha Sturm ... Sekretariat/Rechnungsführung",
+    "why_chosen": "Secretary / administration (last resort). Natascha Sturm works in the secretariat and handles administrative tasks."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). Mag. Klaus Huber is listed under administration and is currently on file as a contact.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "First Vienna FC 1894",
+    "partner_country": "Austria",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.stubenbastei.at/",
+    "evidence_quote": "[Partnerschule First Vienna FC 1894]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "GRG1 Stubenbastei",
+    "city": "Wien",
+    "country": "Österreich",
+    "role": "main",
+    "source_url": "https://www.stubenbastei.at/",
+    "evidence_quote": "Stubenbastei 6-8, 1010 Wien"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists general school information and team members, but does not provide an explicit list of external Erasmus partner universities.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.6,
+  "crawl_s": 13.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.1,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 26.8
+ }
+}

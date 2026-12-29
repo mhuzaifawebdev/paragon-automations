@@ -1,0 +1,115 @@
+{
+ "row_id": "r326",
+ "scraped_at": "2026-12-29T12:55:37Z",
+ "contacts": {
+  "row_id": "r326",
+  "institution_name": "Petrus Canisius College",
+  "institution_type": "school",
+  "official_website": "https://www.pcc.nu/",
+  "country": {
+   "value": "Alkmaar",
+   "source_url": "https://www.pcc.nu/",
+   "evidence_quote": "ServicebureauVondelstraat 41 1813 BA Alkmaar"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@pcc.nu",
+  "generic_email_url": "https://www.pcc.nu/",
+  "contact": {
+   "name": "J. Dekker",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "j.dekker@pcc.nu",
+   "office_email": "",
+   "phone": "072 5410333",
+   "source_url": "https://oosterhout.pcc.nu/contact",
+   "evidence_quote": "Directeur ... Dhr. J. Dekker | j.dekker@pcc.nu <j.dekker@pcc.nu>"
+  },
+  "alternates": [
+   {
+    "name": "G.J. Lommerse",
+    "designation": "Head of the Management Bureau",
+    "designation_local": "",
+    "email": "g.lommerse@pcc.nu",
+    "office_email": "",
+    "phone": "072-5112283",
+    "source_url": "https://www.pcc.nu/contact",
+    "evidence_quote": "Hoofdservice bureau ... G.J. Lommerse",
+    "why_chosen": "Secretary / administration (last resort). This person is the head of the management bureau handling administrative contacts."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). This person serves as the director of the PCC Oosterhout campus.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 9,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "PCC Oosterhout",
+    "city": "Alkmaar",
+    "country": "Netherlands",
+    "role": "branch",
+    "source_url": "https://www.pcc.nu/",
+    "evidence_quote": "PCC Oosterhout"
+   },
+   {
+    "campus_name": "PCC Lyceum",
+    "city": "Alkmaar",
+    "country": "Netherlands",
+    "role": "branch",
+    "source_url": "https://www.pcc.nu/",
+    "evidence_quote": "PCC Lyceum"
+   },
+   {
+    "campus_name": "PCC Heiloo",
+    "city": "Heiloo",
+    "country": "Netherlands",
+    "role": "branch",
+    "source_url": "https://www.pcc.nu/",
+    "evidence_quote": "PCC Heiloo"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 9,
+  "coverage_note": "The evidence does not mention any international mobility partners, agreements, or Erasmus networks.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 9.4,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 13.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 22.7
+ }
+}

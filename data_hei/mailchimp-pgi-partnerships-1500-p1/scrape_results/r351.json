@@ -1,0 +1,88 @@
+{
+ "row_id": "r351",
+ "scraped_at": "2026-12-29T12:56:06Z",
+ "contacts": {
+  "row_id": "r351",
+  "institution_name": "Vejstrup Efterskole",
+  "institution_type": "school",
+  "official_website": "https://www.vejstrup.dk/",
+  "country": {
+   "value": "Danmark",
+   "source_url": "https://www.vejstrup.dk/",
+   "evidence_quote": "Danmark"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "vejstrup@vejstrup.dk",
+  "generic_email_url": "https://www.vejstrup.dk/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "GymDanmark",
+    "partner_country": "Danmark",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.vejstrup.dk/partnerskab-med-gymdanmark/",
+    "evidence_quote": "På Vejstrup samarbejder vi med GymDanmark om at udvikle gymnastikken i Danmark. En del af det samarbejde er udmøntet i konkrete samarbejdsaftaler med landsholdene i Teamgym og Tumbling.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Vejstrup Efterskole",
+    "city": "Vejstrup",
+    "country": "Danmark",
+    "role": "main",
+    "source_url": "https://www.vejstrup.dk/",
+    "evidence_quote": "Vejstrup Efterskole"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 7,
+  "coverage_note": "The evidence does not contain any specific Erasmus+ mobility partners or any named staff members with explicit roles, so no specific contacts could be extracted.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.8,
+  "crawl_s": 10.1,
+  "ai_calls": 4,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.4,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     279
+    ],
+    "returned": 2,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 35.9
+ }
+}
