@@ -1,0 +1,111 @@
+{
+ "row_id": "r071",
+ "scraped_at": "2026-12-29T11:52:54Z",
+ "contacts": {
+  "row_id": "r071",
+  "institution_name": "Zwijsen College Veghel",
+  "institution_type": "school",
+  "official_website": "https://www.zwijsencollege.nl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@zwijsencollege.nl",
+  "generic_email_url": "https://www.zwijsencollege.nl/",
+  "contact": {
+   "name": "Juliën Koog",
+   "designation": "Location Director",
+   "designation_local": "",
+   "email": "julien.koog@voveghel.nl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.zwijsencollege.nl/over-het-zwijsen/schoolleiding/",
+   "evidence_quote": "Dhr. Drs. J.C.E. (Juliën) Koog ... Locatiedirecteur"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Juliën Koog is the Location Director of the Zwijsen College and is the most senior contact available.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "The American School of The Hague",
+    "partner_country": "Netherlands",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zwijsencollege.nl/verhaal/succesvol-seizoen-voor-ftc-team-chilling-chinchillas/",
+    "evidence_quote": "Terwijl de rest van het Zwijsen College zich een paar uur later opmaakte voor de open dag, stonden de Chilling Chinchillas om 6.00 uur ’s ochtends al in het pikkedonker op school. Half slaperig, maar vol adrenaline werden de robot, gereedschappen en reservematerialen ingeladen voor vertrek naar de FTC Beneluxfinale op The American School of The Hague.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "PARS Robotics",
+    "partner_country": "Turkey",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zwijsencollege.nl/verhaal/succesvolle-deelname-robotteam-in-turkije-bekroond-met-quality-award/",
+    "evidence_quote": "Na aankomst in Istanbul om 18.00 uur lokale tijd reisde het team direct door naar het lokale team 6436 – PARS Robotics. In hun werkplaats werd onze robot ‘Era’ opnieuw opgebouwd. Dit gaf het team de kans om uitgebreid te testen, kinderziektes te verhelpen en meters te maken op het veld ter voorbereiding op het evenement.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Rabobank",
+    "partner_country": "Netherlands",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.zwijsencollege.nl/verhaal/succesvol-seizoen-voor-ftc-team-chilling-chinchillas/",
+    "evidence_quote": "Alsof dat nog niet bijzonder genoeg is, mocht het team afgelopen woensdag ook een cheque in ontvangst nemen van maar liefst € 8.575,20 van Rabobank in het kader van Rabo Young Impact Support. Met deze bijdrage ondersteunt de Rabobank de groei, verbinding en ontwikkeling van jongeren in de regio.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Zwijsen College",
+    "city": "Veghel",
+    "country": "Netherlands",
+    "role": "main",
+    "source_url": "https://www.zwijsencollege.nl/",
+    "evidence_quote": "Zwijsen College"
+   }
+  ],
+  "stated_total": 32,
+  "stated_total_quote": "Tijdens de kwalificatiewedstrijden kreeg het team te maken met de nodige technische uitdagingen. Van kortsluitingen en uitvallende stroomonderbrekers tot softwareproblemen. Iedere wedstrijd bracht nieuwe obstakels met zich mee. Dankzij sterk teamwork in de pit en knap optreden op het veld door onze leerlingen Yannick, Lars en Olef wist het team zich echter telkens te herpakken. Met een indrukwekkende prestatie eindigden zij uiteindelijk als 4e van de 32 teams.",
+  "stated_total_url": "https://www.zwijsencollege.nl/verhaal/succesvolle-deelname-robotteam-in-turkije-bekroond-met-quality-award/",
+  "truncated": true,
+  "total_seen": 32,
+  "pages_read": 8,
+  "coverage_note": "The website does not provide a formal list of Erasmus+ or international mobility partners. The institution is a secondary school and focuses on international robotics competitions and student exchanges rather than formal Erasmus+ university-style partnerships. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.6,
+  "crawl_s": 10.4,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 42.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 4,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 54.1
+ }
+}

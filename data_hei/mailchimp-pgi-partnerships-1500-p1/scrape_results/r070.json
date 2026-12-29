@@ -1,0 +1,60 @@
+{
+ "row_id": "r070",
+ "scraped_at": "2026-12-29T11:53:07Z",
+ "contacts": {
+  "row_id": "r070",
+  "institution_name": "Prästängsskolan",
+  "institution_type": "school",
+  "official_website": "https://lund.se/",
+  "country": {
+   "value": "Sverige",
+   "source_url": "https://lund.se/kontakt/akut-hjalp",
+   "evidence_quote": "När det gäller liv och död, brand, livshotande sjukdom ska du ringa SOS Alarm: 112. Det är samma nummer i hela Sverige och det är samma nummer oavsett om du ringer från en fast telefon eller mobil."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "lunds.kommun@lund.se",
+  "generic_email_url": "https://lund.se/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata (an item with exactly this name). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lunds kommun",
+    "city": "Lund",
+    "country": "Sverige",
+    "role": "main",
+    "source_url": "https://lund.se/kontakt/postadress",
+    "evidence_quote": "221 00 Lund"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence contains municipality-level pages for Lunds kommun, but does not mention Prästängsskolan or any specific school contacts or partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.2,
+  "crawl_s": 11.9,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 36.9,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 68.0
+ }
+}
