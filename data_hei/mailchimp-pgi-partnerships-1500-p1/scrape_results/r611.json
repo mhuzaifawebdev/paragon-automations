@@ -1,0 +1,109 @@
+{
+ "row_id": "r611",
+ "scraped_at": "2026-12-29T13:39:48Z",
+ "contacts": {
+  "row_id": "r611",
+  "institution_name": "Max-Slevogt-Gymnasium",
+  "institution_type": "school",
+  "official_website": "https://www.msg-landau.de/startseite/",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.msg-landau.de/kontakt/kontakt/",
+   "evidence_quote": "Rheinland-Pfalz, Deutschland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "grinin@msg-landau.education",
+  "generic_email_url": "https://msg-landau.de/fileadmin/user_upload/Dokumente_Schuljahresanfang/2026-SingleSignOn_Anleitung.pdf",
+  "contact": {
+   "name": "Stefanie Mehret",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.msg-landau.de/menschen/schulleitung/",
+   "evidence_quote": "Stefanie Mehret, Schulleiterin"
+  },
+  "alternates": [
+   {
+    "name": "Beate Weisbarth",
+    "designation": "European School, Erasmus +, Grade Level Head Grades 9/10",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.msg-landau.de/menschen/schulleitung/",
+    "evidence_quote": "Beate Weisbarth, Europaschule, Erasmus +, Stufenleiterin Jahrgangsstufen 9/10",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Beate Weisbarth is explicitly listed as leading Erasmus+ activities at the institution."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Stefanie Mehret is the head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Aix-en-Provence",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.msg-landau.de/startseite/",
+    "evidence_quote": "21.12.2026 Unser Austausch nach Aix-en-Provence – du soleil en décembre 2026",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Max-Slevogt-Gymnasium",
+    "city": "Landau",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.msg-landau.de/kontakt/kontakt/",
+    "evidence_quote": "Max-Slevogt-Gymnasium"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 8,
+  "coverage_note": "The evidence lists a school exchange with Aix-en-Provence but does not contain a comprehensive partner list or direct email addresses for the listed staff members.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.9,
+  "crawl_s": 11.4,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 29.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     248
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 46.8
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "row_id": "r610",
+ "scraped_at": "2026-12-29T13:39:38Z",
+ "contacts": {
+  "row_id": "r610",
+  "institution_name": "KGS Tarmstedt",
+  "institution_type": "school",
+  "official_website": "https://www.kgs-tarmstedt.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Sandra Pohl",
+   "designation": "Head of School",
+   "designation_local": "",
+   "email": "sl@kgs-tarmstedt.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.kgs-tarmstedt.de/teams/schulleitung",
+   "evidence_quote": "Schulleiterin ... Sandra Pohl"
+  },
+  "alternates": [
+   {
+    "name": "Gerrit Köcher",
+    "designation": "Deputy Head of School",
+    "designation_local": "",
+    "email": "stellv.sl@kgs-tarmstedt.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.kgs-tarmstedt.de/teams/schulleitung",
+    "evidence_quote": "Stellvertretender Schulleiter ... Gerrit Köcher",
+    "why_chosen": "Other role. Gerrit Köcher is listed as the deputy head of the school (Stellvertretender Schulleiter) with his official email address."
+   },
+   {
+    "name": "Antje Scharke",
+    "designation": "Head of Lower Secondary Branch and Grade Level 5, 6",
+    "designation_local": "",
+    "email": "jahrgangsleitung-5@kgs-tarmstedt.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.kgs-tarmstedt.de/teams/schulleitung",
+    "evidence_quote": "Hauptschulzweigleiterin und ... Antje Scharke",
+    "why_chosen": "Other role. Antje Scharke holds a leadership role in the administration and lower secondary branch with her contact email provided."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Sandra Pohl is listed as the head of the school (Schulleiterin) with her official email address.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "polnischen Partnerschule",
+    "partner_country": "Poland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kgs-tarmstedt.de/",
+    "evidence_quote": "Schülerinnen und Schüler der KGS sowie unserer polnischen Partnerschule während der Europawoche 2019",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ISERV",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kgs-tarmstedt.de/partner",
+    "evidence_quote": "ISERV",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Dampfereltern",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kgs-tarmstedt.de/partner",
+    "evidence_quote": "Dampfereltern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Kombüse e.V",
+    "partner_country": "",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.kgs-tarmstedt.de/partner/kombuese",
+    "evidence_quote": "Der Verein Kombüse e.V ist Träger der Mensa in der KGS.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "KGS Tarmstedt",
+    "city": "Tarmstedt",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.kgs-tarmstedt.de/",
+    "evidence_quote": "Unsere Schule | KGS Tarmstedt"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions a partner school in Poland and local partners, but no specific contact persons with email addresses are named on the website pages provided.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 12.8,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.4,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 6,
+  "email_search_s": 1.1,
+  "total_seconds": 38.4
+ }
+}
