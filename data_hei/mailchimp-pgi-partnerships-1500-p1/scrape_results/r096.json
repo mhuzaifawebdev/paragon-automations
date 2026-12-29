@@ -1,0 +1,96 @@
+{
+ "row_id": "r096",
+ "scraped_at": "2026-12-29T12:01:49Z",
+ "contacts": {
+  "row_id": "r096",
+  "institution_name": "Deutsch Französisches Gymnasium Hamburg",
+  "institution_type": "school",
+  "official_website": "https://dfg-lfa.hamburg.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "abmeldung@dfg-hamburg.de",
+  "generic_email_url": "https://dfg-lfa.hamburg.de/kontakt/",
+  "contact": {
+   "name": "Judith Buck",
+   "designation": "Erasmus Coordinator",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://dfg-lfa.hamburg.de/erasmus/",
+   "evidence_quote": "Bei Rückfragen zum Erasmus+ Programm, wenden Sie sich gerne jederzeit an die Erasmus-Koordination: ... Judith Buck"
+  },
+  "alternates": [
+   {
+    "name": "Christina Finck",
+    "designation": "Erasmus Coordinator",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://dfg-lfa.hamburg.de/erasmus/",
+    "evidence_quote": "Bei Rückfragen zum Erasmus+ Programm, wenden Sie sich gerne jederzeit an die Erasmus-Koordination: ... Christina Finck",
+    "why_chosen": "Mobility coordinator. Christina Finck is explicitly listed as a contact for the Erasmus coordination team."
+   }
+  ],
+  "rung": "Mobility coordinator. Judith Buck is explicitly listed as a contact for the Erasmus coordination team.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Collège international Vauban",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://dfg-lfa.hamburg.de/tag/erasmus/",
+    "evidence_quote": "Unsere SchülerInnen der 7. Klassen und 5èmes freuen sich sehr, diese Woche endlich ihre AustauschpartnerInnen aus Straßburg begrüßen zu dürfen – herzlich willkommen! Im Rahmen unseres Erasmus-Programms mit dem „Collège international Vauban et Lycée...",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Lycée international Vauban",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://dfg-lfa.hamburg.de/tag/erasmus/",
+    "evidence_quote": "Unsere SchülerInnen der 7. Klassen und 5èmes freuen sich sehr, diese Woche endlich ihre AustauschpartnerInnen aus Straßburg begrüßen zu dürfen – herzlich willkommen! Im Rahmen unseres Erasmus-Programms mit dem „Collège international Vauban et Lycée...",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Struenseestraße",
+    "city": "Hamburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://dfg-lfa.hamburg.de/kontakt/",
+    "evidence_quote": "Struenseestr. 20-28"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution does not provide a comprehensive list of all Erasmus partners, only mentioning specific exchange schools in the context of student reports. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 80.8,
+  "crawl_s": 14.4,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 183.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 280.1
+ }
+}
