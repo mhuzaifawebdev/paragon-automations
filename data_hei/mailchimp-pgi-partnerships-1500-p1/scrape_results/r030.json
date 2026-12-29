@@ -1,0 +1,76 @@
+{
+ "row_id": "r030",
+ "scraped_at": "2026-12-29T11:48:42Z",
+ "contacts": {
+  "row_id": "r030",
+  "institution_name": "college Theodore Monod",
+  "institution_type": "school",
+  "official_website": "https://theodoremonod-margencel.ent.auvergnerhonealpes.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0741666j@ac-grenoble.fr",
+  "generic_email_url": "https://theodoremonod-margencel.ent.auvergnerhonealpes.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "collège du Pays de Gavot",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://theodoremonod-margencel.ent.auvergnerhonealpes.fr/erasmus-les-langues-au-college/langues/",
+    "evidence_quote": "Avec leurs camarades du collège du Pays de Gavot de Saint Paul en Chablais, ils travaillent sur la création de sports fictifs qui donneront lieu à une rencontre sportive et linguistique (anglais et italien) inter établissements le lundi 18 mars 2024.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Collège Théodore Monod",
+    "city": "Thonon-les-Bains",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://theodoremonod-margencel.ent.auvergnerhonealpes.fr/",
+    "evidence_quote": "5, route des cinq chemins, BP 50256, 74205 Thonon-les-Bains - Margencel"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The website mentions Erasmus+ projects but does not provide a formal list of international partner institutions. Contact details for specific staff members are limited to teacher names without direct email addresses.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 103.7,
+  "crawl_s": 13.0,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.2,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 127.4
+ }
+}
