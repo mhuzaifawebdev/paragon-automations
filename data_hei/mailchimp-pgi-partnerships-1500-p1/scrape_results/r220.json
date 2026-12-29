@@ -1,0 +1,96 @@
+{
+ "row_id": "r220",
+ "scraped_at": "2026-12-29T12:26:48Z",
+ "contacts": {
+  "row_id": "r220",
+  "institution_name": "Abt-Hermann-Vogler-Schule",
+  "institution_type": "school",
+  "official_website": "https://www.ahvs-rot.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@ahvs-rot.de",
+  "generic_email_url": "https://www.ahvs-rot.de/",
+  "contact": {
+   "name": "Carolin Stolz",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "c.stolz@ahvs-rot.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ahvs-rot.de/personen/schulleitung/",
+   "evidence_quote": "Schulleiterin ... Carolin Stolz"
+  },
+  "alternates": [
+   {
+    "name": "Alexandra Haller",
+    "designation": "Erasmus+ Coordinator",
+    "designation_local": "",
+    "email": "a.haller@ahvs-rot.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.ahvs-rot.de/personen/schulleitung/",
+    "evidence_quote": "Alexandra Haller",
+    "why_chosen": "Mobility coordinator. Alexandra Haller is explicitly identified as an Erasmus+ coordinator and is involved in organizing international projects."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Carolin Stolz is the principal of the school and is explicitly mentioned as a key contact for Erasmus+ activities and student exchanges.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "School in Bussum",
+    "partner_country": "Netherlands",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.ahvs-rot.de/schule/erasmus/",
+    "evidence_quote": "Eine Woche lang stand an unserer Schule in Rot an der Rot der europäische Austausch im Mittelpunkt. Wir durften niederländische Austauschschülerinnen und Austauschschüler aus Bussum bei uns begrüßen und gemeinsam eine abwechslungsreiche Woche erleben, die ganz im Zeichen des Kennenlernens, der europäischen Gemeinschaft und des interkulturellen Austauschs stand.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "College Volney",
+    "partner_country": "France",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.ahvs-rot.de/schule/erasmus/",
+    "evidence_quote": "Nach einer kurzen Nacht trafen sich die Schüler das erste Mal im College Volney, der französischen Partnerschule in Craon. Wir starteten mit eine Begrüßung durch die Schulleiterin und den Bürgermeister, danach ging es weiter zu einer Schulhausbesichtigung, bevor wir dann aufbrachen zu einer digitalen Schnitzeljagd durch Craon, leider bei Regen. Hier sahen wir das Schloss, ein Waschhaus, Verkaufshallen und eine Brücke, die während des 2. Weltkrieges zerstört wurde. Nach dieser feuchten Tour ging ",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Abt-Hermann-Vogler-Schule",
+    "city": "Rot an der Rot",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.ahvs-rot.de/",
+    "evidence_quote": "Abt-Hermann-Vogler-Straße 10"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides detailed information about Erasmus+ projects and specific school partners in France and the Netherlands, but does not provide a comprehensive list of all institutional partners. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 17.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.0,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 23.3
+ }
+}
