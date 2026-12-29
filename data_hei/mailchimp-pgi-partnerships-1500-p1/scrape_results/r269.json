@@ -1,0 +1,84 @@
+{
+ "row_id": "r269",
+ "scraped_at": "2026-12-29T12:42:53Z",
+ "contacts": {
+  "row_id": "r269",
+  "institution_name": "Tallinna Laagna Gümnaasium",
+  "institution_type": "school",
+  "official_website": "https://laagna.tln.edu.ee/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "vitali.ardassov@laagna.edu.ee",
+  "generic_email_url": "https://laagna.tln.edu.ee/kontakt/pedagoogiline-personal/",
+  "contact": {
+   "name": "Urmas Sadam",
+   "designation": "Direktor (Principal)",
+   "designation_local": "",
+   "email": "direktor@laagna.edu.ee",
+   "office_email": "",
+   "phone": "+372 632 7907",
+   "source_url": "https://laagna.tln.edu.ee/kontakt/",
+   "evidence_quote": "Direktor: ... Urmas Sadam"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). He is the principal of the institution and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Kirkkoharjun Koulu",
+    "partner_country": "Finland",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://laagna.tln.edu.ee/huvitegevus/erasmus/",
+    "evidence_quote": "Projektis osalevad Kirkkoharjun Koulu (Soome), Tallinna Laagna Gümnaasium ning Theodor-Heuss Realschule Solingenist (Saksamaa). Erasmus+ projekti „Metsad, vesi ja energia – jätkusuutlikuks eluks vajalik kolmik“ ajal keskendutakse rahvusvahelisele dialoogile ning erinevate riikide ja kultuuride tundmaõppimisele. Omavaheline suhtlus toimub inglise keeles. Projekti koduleht…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Theodor-Heuss Realschule",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://laagna.tln.edu.ee/huvitegevus/erasmus/",
+    "evidence_quote": "Projektis osalevad Kirkkoharjun Koulu (Soome), Tallinna Laagna Gümnaasium ning Theodor-Heuss Realschule Solingenist (Saksamaa). Erasmus+ projekti „Metsad, vesi ja energia – jätkusuutlikuks eluks vajalik kolmik“ ajal keskendutakse rahvusvahelisele dialoogile ning erinevate riikide ja kultuuride tundmaõppimisele. Omavaheline suhtlus toimub inglise keeles. Projekti koduleht…",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Tallinna Laagna Gümnaasium",
+    "city": "Tallinn",
+    "country": "Estonia",
+    "role": "main",
+    "source_url": "https://laagna.tln.edu.ee/kontakt/",
+    "evidence_quote": "Vikerlase 16"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The website lists several Erasmus+ projects and some partner schools, but does not provide a comprehensive list of all current Erasmus+ partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.7,
+  "crawl_s": 15.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.8,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 23.8
+ }
+}
