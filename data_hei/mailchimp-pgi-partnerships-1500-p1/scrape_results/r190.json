@@ -1,0 +1,87 @@
+{
+ "row_id": "r190",
+ "scraped_at": "2026-12-29T12:20:29Z",
+ "contacts": {
+  "row_id": "r190",
+  "institution_name": "Eichendorffschule Kelkheim",
+  "institution_type": "school",
+  "official_website": "https://eichendorffschule.net/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@eichendorffschule.net",
+  "generic_email_url": "https://eichendorffschule.net/",
+  "contact": {
+   "name": "Stefan Haid",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "schulleitung@eichendorffschule.net",
+   "office_email": "",
+   "phone": "0 61 95 - 97 80 60",
+   "source_url": "https://eichendorffschule.net/kontakt",
+   "evidence_quote": "Stefan Haid (Schulleiter) E-Mail <schulleitung@eichendorffschule.net>"
+  },
+  "alternates": [
+   {
+    "name": "Ulrike Schmidt",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "stv-schulleitung@eichendorffschule.net",
+    "office_email": "",
+    "phone": "0 61 95 - 97 80 60",
+    "source_url": "https://eichendorffschule.net/kontakt",
+    "evidence_quote": "Ulrike Schmidt (stv. Schulleiterin) E-Mail <stv-schulleitung@eichendorffschule.net>",
+    "why_chosen": "Principal / director (no Erasmus contact found). Ulrike Schmidt is the deputy principal and serves as a key contact for school administration."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Stefan Haid is the principal of the school and the primary contact for institutional leadership.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Musikschule Kelkheim",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://eichendorffschule.net/unsere-schule/kooperationen",
+    "evidence_quote": "Unser musikalischer Schwerpunkt wird durch die Kooperation mit der Musikschule Kelkheim überhaupt erst möglich und die seit über 20 Jahren bestehende Zusammenarbeit ist ein wichtiger Bestandteil der musikalischen Arbeit an unserer Schule.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Eichendorffschule",
+    "city": "Kelkheim",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://eichendorffschule.net/",
+    "evidence_quote": "Eichendorffschule"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence confirms the school is an Erasmus+ school but does not provide a specific list of international partner schools. The school maintains local cooperation agreements, such as with the local music school.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.4,
+  "crawl_s": 13.5,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 19.8,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 36.7
+ }
+}
