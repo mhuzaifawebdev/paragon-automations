@@ -1,0 +1,96 @@
+{
+ "row_id": "r146",
+ "scraped_at": "2026-12-29T12:09:15Z",
+ "contacts": {
+  "row_id": "r146",
+  "institution_name": "Elisabethschule",
+  "institution_type": "school",
+  "official_website": "https://elisabethschule.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@elisabethschule.de",
+  "generic_email_url": "https://elisabethschule.de/",
+  "contact": {
+   "name": "Gunnar Merle",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "Merle@elisabethschule.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://elisabethschule.de/kollegium-schulleitung/",
+   "evidence_quote": "Merle, Gunnar ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Carolin Bierau",
+    "designation": "Erasmus+",
+    "designation_local": "",
+    "email": "Bierau@elisabethschule.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://elisabethschule.de/kollegium-schulleitung/",
+    "evidence_quote": "Bierau, Carolin ... Erasmus+",
+    "why_chosen": "Mobility coordinator. Carolin Bierau is explicitly listed as the contact for Erasmus+."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Gunnar Merle is the principal of the school and was the contact on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Miguel de Unamuno",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://elisabethschule.de/",
+    "evidence_quote": "Vom 22.11-28.11.2026 besuchten wir die Stadt Bilbao und die Schule Miguel de Unamuno. Zusammen mit Erasmus+ arbeitet wir dort an… mehr",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Collège Saint Julien",
+    "partner_country": "Belgium",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://elisabethschule.de/erasmus-in-belgien/",
+    "evidence_quote": "In dieser Woche sind 15 Schülerinnen und Schüler der Elisabethschule in Belgien und arbeiten zusammen mit einer belgischen Schülergruppe des Collège Saint Julien in Ath an einem Projekt zu „Cities of Tomorrow – adapting to a changing climate“. Sowohl Ath als auch Marburg werden unter diesem Blick analysiert. Ende Februar 2027 werden uns die Belgier dann in Marburg besuchen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Elisabethschule Marburg",
+    "city": "Marburg",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://elisabethschule.de/",
+    "evidence_quote": "Elisabethschule Marburg"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions several partner countries (Finland, Estonia, Italy, Norway) but does not provide a comprehensive list of all current partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.0,
+  "crawl_s": 15.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 29.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 48.2
+ }
+}
