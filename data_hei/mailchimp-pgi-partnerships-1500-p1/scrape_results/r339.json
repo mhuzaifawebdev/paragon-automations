@@ -1,0 +1,114 @@
+{
+ "row_id": "r339",
+ "scraped_at": "2026-12-29T12:54:28Z",
+ "contacts": {
+  "row_id": "r339",
+  "institution_name": "Institut Saint-François-Xavier 2",
+  "institution_type": "school",
+  "official_website": "https://www.sfxdeux.be/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@sfxdeux.be",
+  "generic_email_url": "https://www.sfxdeux.be/",
+  "contact": {
+   "name": "Yves Cornet",
+   "designation": "Deputy Director",
+   "designation_local": "",
+   "email": "corny@sfxdeux.be",
+   "office_email": "",
+   "phone": "087/29.39.99",
+   "source_url": "https://www.sfxdeux.be/type-contact/direction/",
+   "evidence_quote": "Monsieur Yves Cornet ... Directeur adjoint"
+  },
+  "alternates": [
+   {
+    "name": "Laetitia Daems",
+    "designation": "Director",
+    "designation_local": "",
+    "email": "dirsec@sfxdeux.be",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.sfxdeux.be/type-contact/direction/",
+    "evidence_quote": "Madame Laetitia Daems ... Directrice",
+    "why_chosen": "Principal / director (no Erasmus contact found). Laetitia Daems is the head of the institution as the principal or director."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Yves Cornet is a deputy director at the school and was specifically listed on file as the current contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Coordination des écoles jésuites",
+    "partner_country": "Belgium",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sfxdeux.be/",
+    "evidence_quote": "Coordination des écoles jésuites",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Centre PMS Libre – Verviers 1",
+    "partner_country": "Belgium",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.sfxdeux.be/type-contact/pms/",
+    "evidence_quote": "Centre PMS Libre – Verviers 1 – Rue Laoureux, 32 |",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Institut Saint-François-Xavier",
+    "city": "VERVIERS",
+    "country": "BE",
+    "role": "main",
+    "source_url": "https://www.sfxdeux.be/",
+    "evidence_quote": "4800 VERVIERS"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not contain any partner institutions or international mobility agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 17.5,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 49.5,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     202
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 71.0
+ }
+}
