@@ -1,0 +1,102 @@
+{
+ "row_id": "r643",
+ "scraped_at": "2026-12-29T13:46:04Z",
+ "contacts": {
+  "row_id": "r643",
+  "institution_name": "Astrid-Lindgren-Schule",
+  "institution_type": "school",
+  "official_website": "https://www.astrid-lindgren-schule-buedelsdorf.de/",
+  "country": {
+   "value": "Büdelsdorf",
+   "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/schulkindbetreuung-1/kontakt/",
+   "evidence_quote": "24782 Büdelsdorf"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "martin.seifert@als-buedelsdorf.de",
+  "generic_email_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/unser-team/",
+  "contact": {
+   "name": "Martin Michael Seifert",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "martin.seifert@als-buedelsdorf.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/unser-team/",
+   "evidence_quote": "Rektor ... Martin Michael Seifert"
+  },
+  "alternates": [
+   {
+    "name": "Katja Ahrens",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "katja.ahrens@als-buedelsdorf.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/unser-team/",
+    "evidence_quote": "Konrektorin ... Katja Ahrens",
+    "why_chosen": "Principal / director (no Erasmus contact found). Katja Ahrens is the deputy head (Konrektorin) of the school."
+   },
+   {
+    "name": "Bärbel Lilienthal",
+    "designation": "Contact Teacher",
+    "designation_local": "",
+    "email": "b.lilienthal@als-buedelsdorf.de",
+    "office_email": "",
+    "phone": "04331 / 8685700",
+    "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/unsere-schule/kooperationen/theater/",
+    "evidence_quote": "Kontaktlehrerin der Schule: Bärbel Lilienthal",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). Bärbel Lilienthal serves as the designated contact teacher for external cooperation projects."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Martin Michael Seifert is the head of the institution (Rektor) and the primary administrative contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Schleswig-Holsteinischen Landestheater und Sinfonieorchester GmbH",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/unsere-schule/kooperationen/theater/",
+    "evidence_quote": "Am 20.09.2018 unterzeichneten Peter Grisebach, Generalintendant der Schleswig- Holsteinischen",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Astrid Lindgren Schule Büdelsdorf",
+    "city": "Büdelsdorf",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.astrid-lindgren-schule-buedelsdorf.de/ansprechpartner/schulleitung/",
+    "evidence_quote": "Standort \"Neue Dorfstraße\""
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists local school details and a single theatre cooperation partner, but does not contain international Erasmus+ mobility agreements or partner universities.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 10.4,
+  "crawl_s": 12.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 9.3,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 32.6
+ }
+}
