@@ -1,0 +1,153 @@
+{
+ "row_id": "r197",
+ "scraped_at": "2026-12-29T12:24:22Z",
+ "contacts": {
+  "row_id": "r197",
+  "institution_name": "Leipzig International School gGmbH",
+  "institution_type": "school",
+  "official_website": "https://www.lis.school/",
+  "country": {
+   "value": "Germany",
+   "source_url": "https://www.lis.school/",
+   "evidence_quote": "Germany"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@lis.school",
+  "generic_email_url": "https://www.lis.school/",
+  "contact": {
+   "name": "Johannes Barabas",
+   "designation": "Commercial Director",
+   "designation_local": "",
+   "email": "johannes.barabas@lis.school",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.lis.school/school-leadership/",
+   "evidence_quote": "Johannes Barabas ... Commercial Director"
+  },
+  "alternates": [
+   {
+    "name": "Brandie Smith",
+    "designation": "Head of School",
+    "designation_local": "",
+    "email": "brandie.smith@lis.school",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.lis.school/school-leadership/",
+    "evidence_quote": "Brandie Smith ... Head of School",
+    "why_chosen": "Principal / director (no Erasmus contact found). Brandie Smith is the Head of School and leads the institution."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Johannes Barabas is a member of the school leadership team and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Max Planck Institute of Microstructure Physics",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lis.school/",
+    "evidence_quote": "Max Planck Institute of Microstructure Physics",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Helmholtz Centre for Environmental Research – UFZ",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lis.school/",
+    "evidence_quote": "Helmholtz Centre for Environmental Research – UFZ • Physiotherapist, Leipzig",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Institute of African Studies",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lis.school/",
+    "evidence_quote": "Institute of African Studies • Leipzig University",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "University of Rostock",
+    "partner_country": "Germany",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lis.school/",
+    "evidence_quote": "PhD Candidate • University of Rostock • Faculty of Agricultural and Environmental Sciences",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "LVB",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.lis.school/boarding-faqs/",
+    "evidence_quote": "A yearly LVB pass Public transport across Leipzig, included — and we teach learners how to use it in their first week.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Leipzig International School",
+    "city": "Leipzig",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://www.lis.school/",
+    "evidence_quote": "Leipzig International School"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The website does not provide a list of Erasmus+ or international academic partners. The institution is a K-12 school and does not appear to participate in higher education mobility programs.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.6,
+  "crawl_s": 16.3,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 220.2,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 4
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 240.1
+ }
+}
