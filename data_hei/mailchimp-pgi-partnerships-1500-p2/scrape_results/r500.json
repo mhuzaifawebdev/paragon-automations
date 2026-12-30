@@ -1,0 +1,93 @@
+{
+ "row_id": "r500",
+ "scraped_at": "2026-12-30T17:48:30Z",
+ "contacts": {
+  "row_id": "r500",
+  "institution_name": "Kürt Alternatív Gimnázium",
+  "institution_type": "school",
+  "official_website": "https://kag.hu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "posta@kag.hu",
+  "generic_email_url": "https://kag.hu/",
+  "contact": {
+   "name": "Molnár Lajos",
+   "designation": "principal",
+   "designation_local": "",
+   "email": "tanaddin@bivak.hu",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://kag.hu/munkatarsaink/",
+   "evidence_quote": "Molnár Lajos ... ‍iskolavezető"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Molnár Lajos is the head of the institution and the primary administrative contact.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Høje Taastrup Gimnázium",
+    "partner_country": "Denmark",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://kag.hu/",
+    "evidence_quote": "A kürtös dánosok Erasmus+ diákmobilitáson vettek részt, ahol meglátogatták a Høje Taastrup Gimnáziumot és bejárták Koppenhága nevezetességeit.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Humusz Szövetség",
+    "partner_country": "Hungary",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://kag.hu/erasmus-es-palyazatok/",
+    "evidence_quote": "Júniusban nagy örömmel fogadtuk a hírt, hogy az elmúlt időszak környezeti nevelési törekvéseinek és a diákok-szülők-tanárok együttműködésének köszönhetően, iskolánk első alkalommal nyerte el az Ökoiskola címet, így mi is csatlakoztunk a magyarországi ökoiskolák csapatához. Ezúton is köszönjük mindenkinek, aki valamilyen formában hozzájárult a cím elnyeréséhez, külön köszönet a Humusz Szövetség és a Gammapolisz Nonprofit Kft. tagjainak, akiktől támogatást, segítséget és inspirációt kaptunk a tané",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Gammapolisz Nonprofit Kft.",
+    "partner_country": "Hungary",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://kag.hu/erasmus-es-palyazatok/",
+    "evidence_quote": "Júniusban nagy örömmel fogadtuk a hírt, hogy az elmúlt időszak környezeti nevelési törekvéseinek és a diákok-szülők-tanárok együttműködésének köszönhetően, iskolánk első alkalommal nyerte el az Ökoiskola címet, így mi is csatlakoztunk a magyarországi ökoiskolák csapatához. Ezúton is köszönjük mindenkinek, aki valamilyen formában hozzájárult a cím elnyeréséhez, külön köszönet a Humusz Szövetség és a Gammapolisz Nonprofit Kft. tagjainak, akiktől támogatást, segítséget és inspirációt kaptunk a tané",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kürt Alternatív Gimnázium",
+    "city": "Budapest",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://kag.hu/",
+    "evidence_quote": "1117 Budapest, Bogdánfy u. 5/b."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 8,
+  "coverage_note": "The evidence mentions being an Erasmus partner school and participating in student and teacher mobility, but does not provide a comprehensive list of all partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 11.6,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.3,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 18.7
+ }
+}

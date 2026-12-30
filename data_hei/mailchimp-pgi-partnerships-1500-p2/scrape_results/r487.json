@@ -1,0 +1,76 @@
+{
+ "row_id": "r487",
+ "scraped_at": "2026-12-30T17:49:07Z",
+ "contacts": {
+  "row_id": "r487",
+  "institution_name": "Collège Victor HUGO Lassay-Les-Châteaux",
+  "institution_type": "school",
+  "official_website": "https://vhugo.lamayenne.e-lyco.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0530803k@ac-nantes.fr",
+  "generic_email_url": "https://vhugo.lamayenne.e-lyco.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 6,
+  "notes": "site found via: school registry. mode: gemini. 3 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "collège les Corts",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://vhugo.lamayenne.e-lyco.fr/erasmus/sejour-a-barcelone/",
+    "evidence_quote": "Au sein du collège les Corts",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CPIE",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://vhugo.lamayenne.e-lyco.fr/",
+    "evidence_quote": "Mercredi 26 juin, dans le cadre de l’accompagnement avec le CPIE, les élèves ont déterminé un lieu destiné à la rénovation pour préserver la biodiversité. Ils ont ensuite fait différents diagnostics pour analyser le sentier et pour présenter des propositions...",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Collège Victor Hugo",
+    "city": "Lassay-Les-Châteaux",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://vhugo.lamayenne.e-lyco.fr/",
+    "evidence_quote": "Collège Victor Hugo - 9 Rue de Châtenay 53110 LASSAY-LES-CHATEAUX"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 6,
+  "coverage_note": "No named staff members or contact persons with designated roles were found in the evidence. Partner lists are limited to mention of Collège les Corts in Barcelona and local environmental partners. 3 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 54.7,
+  "crawl_s": 16.1,
+  "ai_calls": 3,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 52.1,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 3,
+  "total_seconds": 141.2
+ }
+}

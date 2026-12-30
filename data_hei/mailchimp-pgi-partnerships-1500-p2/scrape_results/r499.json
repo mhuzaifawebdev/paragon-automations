@@ -1,0 +1,98 @@
+{
+ "row_id": "r499",
+ "scraped_at": "2026-12-30T17:48:43Z",
+ "contacts": {
+  "row_id": "r499",
+  "institution_name": "Blackebergs gymnasium",
+  "institution_type": "school",
+  "official_website": "https://blackebergsgymnasium.stockholm/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "blackebergsgymnasium@edu.stockholm.se",
+  "generic_email_url": "https://blackebergsgymnasium.stockholm/kontakt/",
+  "contact": {
+   "name": "Gabriella Björk",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "gabriella.bjork@edu.stockholm.se",
+   "office_email": "",
+   "phone": "076-129 33 33",
+   "source_url": "https://blackebergsgymnasium.stockholm/kontakt/skolledning/",
+   "evidence_quote": "Rektor ... Gabriella Björk"
+  },
+  "alternates": [
+   {
+    "name": "Marie Lindin",
+    "designation": "Assistant Principal",
+    "designation_local": "",
+    "email": "marie.2.lindin@edu.stockholm.se",
+    "office_email": "",
+    "phone": "08-508 38 607",
+    "source_url": "https://blackebergsgymnasium.stockholm/kontakt/skolledning/",
+    "evidence_quote": "Biträdande rektor ... Marie Lindin",
+    "why_chosen": "Principal / director (no Erasmus contact found). Marie Lindin is an Assistant Principal handling various academic programmes at the school."
+   },
+   {
+    "name": "Susanne Pousette",
+    "designation": "Administrative Manager",
+    "designation_local": "",
+    "email": "susanne.pousette@edu.stockholm.se",
+    "office_email": "",
+    "phone": "08-508 38 605",
+    "source_url": "https://blackebergsgymnasium.stockholm/kontakt/skolledning/",
+    "evidence_quote": "Administrativ chef ... Susanne Pousette",
+    "why_chosen": "Secretary / administration (last resort). Susanne Pousette is the Administrative Manager responsible for administrative operations at the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Gabriella Björk is the Principal of Blackebergs gymnasium and oversees the institution's leadership.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Blackebergs gymnasium",
+    "city": "Bromma",
+    "country": "Sweden",
+    "role": "main",
+    "source_url": "https://blackebergsgymnasium.stockholm/kontakt/",
+    "evidence_quote": "Besöksadress:"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 7,
+  "coverage_note": "The website mentions that the school has collaborations with schools in Europa and Africa, but specific partner names or an individual mobility/international coordinator are not listed. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 5.8,
+  "crawl_s": 10.9,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 19.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 36.5
+ }
+}
