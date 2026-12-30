@@ -8345,23 +8345,36 @@
    "source": "Mailchimp - PGI - Employer Organization (746)",
    "file_id": "15ggrrxKah__klGIGgYzf0t-GJhQZgkOGFrtUPD-TJfI",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 745,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2026-12-30T17:49:51Z",
    "last_start": "2026-12-30T17:49:51Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 30,
+   "no_number": 732,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1mZVTZ-aFDRQ9dicZvHmJ-LwJzKyfYW5s/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 200,
+   "finished": "2026-12-30T18:11:59Z",
+   "reason": "210 institutes, 154 with a contact"
   },
   {
    "batch": "mailchimp-pgi-eu-schools-1108",
    "source": "Mailchimp - PGI - EU Schools (1108)",
    "file_id": "10GwCdURjr20uz6mY8ln_zbbVxrtipnRHStrqHwU3VZc",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1108,
-   "note": "Read the sheet 'Mailchimp - PGI - EU Schools (1'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-30T18:11:59Z",
+   "last_start": "2026-12-30T18:11:59Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pg-real-estate-167",
@@ -8492,7 +8505,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-30T17:49:51Z",
+ "updated": "2026-12-30T18:11:59Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
