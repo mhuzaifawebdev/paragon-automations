@@ -1,0 +1,88 @@
+{
+ "row_id": "r357",
+ "scraped_at": "2026-12-30T17:31:00Z",
+ "contacts": {
+  "row_id": "r357",
+  "institution_name": "Collège Manon Cormier",
+  "institution_type": "school",
+  "official_website": "https://www.college-bassens.fr/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.college-bassens.fr/",
+   "evidence_quote": "Bordeaux, capitale gastronomique en pleine effervescence Ville de vin et de patrimoine, Bordeaux s’impose aujourd’hui comme l’une des scènes gastronomiques les plus dynamiques de France. Entre tables d’auteurs, restaurants iconiques…"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Monsieur Dupont",
+   "designation": "Mathematics Teacher",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.college-bassens.fr/une-annee-2022-2023-placee-sous-le-signe-derasmus/",
+   "evidence_quote": "Monsieur Dupont, professeur de mathématiques :"
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). Monsieur Dupont is a teacher at the school involved in international mobility projects.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata (an item with exactly this name). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Finlande",
+    "partner_country": "Finlande",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://www.college-bassens.fr/une-annee-2022-2023-placee-sous-le-signe-derasmus/",
+    "evidence_quote": "2. Mobilité des enseignants : Une formation en Finlande sur les pratiques pédagogiques innovantes",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Allemagne",
+    "partner_country": "Allemagne",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.college-bassens.fr/une-annee-2022-2023-placee-sous-le-signe-derasmus/",
+    "evidence_quote": "La troisième mobilité a réuni à la fois des élèves et des enseignants pour participer à un projet environnemental en Allemagne. Pendant dix jours, le groupe a travaillé sur des thématiques liées à la durabilité et à la protection de l’environnement.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Collège Manon Cormier",
+    "city": "Bordeaux",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.college-bassens.fr/",
+    "evidence_quote": "Implanté à Bordeaux depuis 1993, Century 21 Cabinet Rollin accompagne les particuliers, les investisseurs et les propriétaires dans leurs projets immobiliers. Fort de plus de 30 années d’expérience sur le…"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 5,
+  "coverage_note": "The evidence mentions partner countries for mobility such as Spain, Finland, and Germany, but does not provide a complete list of partner institution names or direct email addresses and phone numbers for contacts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 10.0,
+  "crawl_s": 9.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 14.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 35.5
+ }
+}
