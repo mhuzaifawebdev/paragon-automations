@@ -8299,7 +8299,7 @@
    "source": "Mailchimp - PGI - Partnerships (1500)",
    "file_id": "11Ow-s5gV-xhtwyxKk7Zsmu1fbMrJQcHIsLkK5l2dM5Y",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Today's free AI allowance is used up.",
@@ -8307,17 +8307,30 @@
    "last_start": "2026-12-29T11:42:43Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 197,
+   "no_number": 885,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1expaUqOQ-8fU05TW6-0KZC7VWUX7mUj0/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 504,
+   "finished": "2026-12-30T16:34:20Z",
+   "reason": "990 institutes, 348 with a contact"
   },
   {
    "batch": "mailchimp-pgi-partnerships-1500-p2",
    "source": "Mailchimp - PGI - Partnerships (1500)",
    "file_id": "11Ow-s5gV-xhtwyxKk7Zsmu1fbMrJQcHIsLkK5l2dM5Y",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'Mailchimp - PGI - Partnerships '."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2026-12-30T16:34:20Z",
+   "last_start": "2026-12-30T16:34:20Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pgi-employer-organization",
@@ -8466,7 +8479,7 @@
   }
  ],
  "paused": null,
- "updated": "2026-12-30T12:07:50Z",
+ "updated": "2026-12-30T16:34:20Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -8875,6 +8888,7 @@
   "1szLqhtsf31hw3MtfjJR2FdR9W-fFoxHvN7Dt68vFyPA",
   "1zu20OKOghgWI3W0t12heo2s4SOtt_gqKNHAFFbqef_g",
   "1VyxdK_tclduM4hv_WHi8rXNDCZK9UA4NxoLLan5K4GU",
-  "1UIFfaMJ7BOzSTqF0qD_585_ye1s3vaHoVetRAmQIXa0"
+  "1UIFfaMJ7BOzSTqF0qD_585_ye1s3vaHoVetRAmQIXa0",
+  "1JR-_h7smFh_lzKWee9UneBxXrhjD7mugNo9VZVYTx-4"
  ]
 }
