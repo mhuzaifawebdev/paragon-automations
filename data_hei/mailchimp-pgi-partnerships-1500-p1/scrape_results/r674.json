@@ -1,0 +1,93 @@
+{
+ "row_id": "r674",
+ "scraped_at": "2026-12-30T15:27:03Z",
+ "contacts": {
+  "row_id": "r674",
+  "institution_name": "Szkola Podstawowa nr 5 im.Polskiej Macierzy Szkolnej w Czeladzi",
+  "institution_type": "school",
+  "official_website": "https://sp5.czeladz.pl/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sp5@sp5.czeladz.pl",
+  "generic_email_url": "https://sp5.czeladz.pl/kontakt/index",
+  "contact": {
+   "name": "Dorota Strączek",
+   "designation": "School Director",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://sp5.czeladz.pl/szkola/pracownicy",
+   "evidence_quote": "Dyrektor szkoły ... mgr Dorota Strączek"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). As the school director, she holds overall responsibility for the institution and its projects.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Instituto Comprensivo Bosco Lucarelli",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://sp5.czeladz.pl/projekty/erasmus-plus",
+    "evidence_quote": "Włoch - Instituto Comprensivo Bosco Lucarelli w Benevento",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vilnius Simonas Konarskis Gymnasium",
+    "partner_country": "Lithuania",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://sp5.czeladz.pl/projekty/erasmus-plus",
+    "evidence_quote": "Litwy - Vilnius Simonas Konarskis Gymnasium w Wilnie",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Cahit Zarifoglu Ilkokulu",
+    "partner_country": "Turkey",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://sp5.czeladz.pl/projekty/erasmus-plus",
+    "evidence_quote": "Turcji - Cahit Zarifoglu Ilkokulu w Stambule",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Szkoła Podstawowa nr 5 im. Polskiej Macierzy Szkolnej",
+    "city": "Czeladź",
+    "country": "Poland",
+    "role": "main",
+    "source_url": "https://sp5.czeladz.pl/kontakt/index",
+    "evidence_quote": "ul. Lwowska 2, 41-253 Czeladź"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides details on specific Erasmus+ projects and their partners, but does not provide a comprehensive list of all institutional partnerships.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.7,
+  "crawl_s": 16.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 53.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 73.5
+ }
+}
