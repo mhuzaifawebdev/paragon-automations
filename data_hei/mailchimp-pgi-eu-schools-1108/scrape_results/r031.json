@@ -1,0 +1,90 @@
+{
+ "row_id": "r031",
+ "scraped_at": "2026-12-30T18:19:02Z",
+ "contacts": {
+  "row_id": "r031",
+  "institution_name": "IPSIA L.B. ALBERTI",
+  "institution_type": "school",
+  "official_website": "https://www.itealberti.edu.it/",
+  "country": {
+   "value": "Italia",
+   "source_url": "https://www.itealberti.edu.it/servizio/modulistica-personale-docente/",
+   "evidence_quote": "Eccetto dove diversamente specificato, questo articolo è stato rilasciato sotto Licenza Creative Commons Attribuzione 3.0 Italia."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "personale@itealberti.edu.it",
+  "generic_email_url": "https://www.itealberti.edu.it/servizio/interpelli/",
+  "contact": {
+   "name": "Sonia Orazi",
+   "designation": "Teacher",
+   "designation_local": "",
+   "email": "vetd030001@istruzione.it",
+   "office_email": "",
+   "phone": "0421335711",
+   "source_url": "https://www.itealberti.edu.it/",
+   "evidence_quote": "Sonia Orazi ... Docente"
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). Sonia Orazi is listed as a teacher at the school.",
+  "source": "web",
+  "confidence": 0.55,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Atlas Language School",
+    "partner_country": "Ireland",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.itealberti.edu.it/move-2025-istituto-alberti-ir/",
+    "evidence_quote": "Destinazione: Dublino (Irlanda) – Atlas Language School (Rathmines);",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sede principale dell'Istituto",
+    "city": "San Donà di Piave",
+    "country": "Italia",
+    "role": "main",
+    "source_url": "https://www.itealberti.edu.it/servizio/modulistica-personale-docente/",
+    "evidence_quote": "Via Perugia, 1 – 30027 San Donà di Piave (Venezia)"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists general information, contact details, and student mobility projects such as Move 2025, but does not provide a comprehensive list of Erasmus+ partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 13.4,
+  "crawl_s": 14.2,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 15.5,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 2.7,
+  "slices": [
+   {
+    "lines": [
+     421,
+     512
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 53.0
+ }
+}
