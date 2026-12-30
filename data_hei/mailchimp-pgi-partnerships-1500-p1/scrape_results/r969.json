@@ -1,0 +1,107 @@
+{
+ "row_id": "r969",
+ "scraped_at": "2026-12-30T16:24:24Z",
+ "contacts": {
+  "row_id": "r969",
+  "institution_name": "IES FEDERICO GARCIA LORCA",
+  "institution_type": "school",
+  "official_website": "https://ies-garcialorca.centros.castillalamancha.es/",
+  "country": {
+   "value": "Albacete",
+   "source_url": "https://ies-garcialorca.centros.castillalamancha.es/",
+   "evidence_quote": "Inicio | IES Federico García Lorca, Albacete"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "02004941.ies@educastillalamancha.es",
+  "generic_email_url": "https://ies-garcialorca.centros.castillalamancha.es/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Junta de Comunidades de Castilla-La Mancha",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.castillalamancha.es/protecciondedatos",
+    "evidence_quote": "Los datos personales aportados a través de este portal se encuentran incluidos en tratamientos cuyos responsables son los órganos gestores de esta Administración y que forman parte del Registro de Actividades de Tratamiento de la Junta de Comunidades de Castilla-La Mancha.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Servicio de Salud de Castilla-La Mancha (Sescam)",
+    "partner_country": "Spain",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.castillalamancha.es/protecciondedatos",
+    "evidence_quote": "Servicio de Salud de Castilla-La Mancha (Sescam)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "World Wide Web Consortium (W3C)",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://ies-garcialorca.centros.castillalamancha.es/rss",
+    "evidence_quote": "<p>En los últimos años han surgido diversas iniciativas para coordinar un conjunto de directrices cuyo propósito es mejorar la accesibilidad en la red. La primera y más conocida es la Web Accessibility Initiative (WAI), que forma parte del World Wide Web Consortium (W3C). Esta organización ha desarrollado el Web Content Accessibility Guidelines (WCAG) 1.0 que tiene como objetivo hacer el contenido web accesible a personas con discapacidad.</p>",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES Federico García Lorca",
+    "city": "Albacete",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://ies-garcialorca.centros.castillalamancha.es/",
+    "evidence_quote": "Calle Pintor Quijada, 1. 02006, Albacete"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The provided evidence does not contain any information regarding Erasmus+ partnerships, international mobility, or specific staff members responsible for international relations.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 8.0,
+  "crawl_s": 9.5,
+  "ai_calls": 5,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 23.7,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "free_staff_pages": 2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 52.0
+ }
+}
