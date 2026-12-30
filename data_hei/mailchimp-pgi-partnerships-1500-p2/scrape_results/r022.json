@@ -1,0 +1,116 @@
+{
+ "row_id": "r022",
+ "scraped_at": "2026-12-30T16:36:50Z",
+ "contacts": {
+  "row_id": "r022",
+  "institution_name": "IES SAN LUCAS",
+  "institution_type": "school",
+  "official_website": "https://iessanlucas.com/",
+  "country": {
+   "value": "España",
+   "source_url": "https://iessanlucas.com/erasmus/",
+   "evidence_quote": "Posteriormente, en el curso 19/20 el centro participa en otro programa KA229 «Healthy and Sustainable» , relacionado con estilos de vida saludables y sostenibles. Dicho programa finalizará en agosto de 2023 y participan centros educativos de Turquía, Rumanía, Italia y España."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "juandegarcia@iessanlucas.com",
+  "generic_email_url": "https://iessanlucas.com/",
+  "contact": {
+   "name": "Ana María Rodríguez Romero",
+   "designation": "Secretary",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://iessanlucas.com/el-centro/equipo-directivo/",
+   "evidence_quote": "Secretaría: Ana María Rodríguez Romero"
+  },
+  "alternates": [],
+  "rung": "Secretary / administration (last resort). Ana María Rodríguez Romero is the secretary, responsible for administrative tasks and communications.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Istituto Comprensivo Don Milani",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://iessanlucas.com/erasmus/",
+    "evidence_quote": "http://isa1donmilanisp.edu.it/",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Yücel Boru Fen Lisesi",
+    "partner_country": "Turkey",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://iessanlucas.com/erasmus/",
+    "evidence_quote": "https://yucelborufenlisesi.meb.k12.tr/tema/index.php",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IV Osnovna",
+    "partner_country": "",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://iessanlucas.com/",
+    "evidence_quote": "Durante la semana pasada, nuestro centro ha tenido el placer de recibir la visita de alumnado y profesorado de varios centros educativos europeos: IV Osnovna…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IV. Osnovna",
+    "partner_country": "Eslovenia",
+    "partner_type": "school",
+    "mobility_type": "staff",
+    "source_url": "https://iessanlucas.com/",
+    "evidence_quote": "Dos docentes del Departamento de Educación Física de nuestro centro, han participado en una experiencia de Job Shadowing en el centro educativo esloveno IV. Osnovna…",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "IES SAN LUCAS",
+    "city": "Sanlúcar de Barrameda",
+    "country": "Spain",
+    "role": "main",
+    "source_url": "https://iessanlucas.com/",
+    "evidence_quote": "IES SAN LUCAS – Sanlúcar de Barrameda"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists several international partner schools involved in Erasmus+ projects, but does not provide a comprehensive, numbered partner list with exact partnership counts.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 13.9,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 3.3,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 19.8
+ }
+}
