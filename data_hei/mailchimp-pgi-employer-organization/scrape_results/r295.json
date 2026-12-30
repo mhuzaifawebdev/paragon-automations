@@ -1,0 +1,92 @@
+{
+ "row_id": "r295",
+ "scraped_at": "2026-12-30T18:03:03Z",
+ "contacts": {
+  "row_id": "r295",
+  "institution_name": "Oerlikon Eldim (NL) B.V.",
+  "institution_type": "unknown",
+  "official_website": "https://www.oerlikon.com/en/",
+  "country": {
+   "value": "Switzerland",
+   "source_url": "https://www.oerlikon.com/en/",
+   "evidence_quote": "Churerstrasse 120 CH-8808 Pfäffikon SZ, Switzerland"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Dr. Martin Bartsch",
+   "designation": "Regional President Germany",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.oerlikon.com/en/about-us/organization/?segment=segment-ceos",
+   "evidence_quote": "Dr. Martin Bartsch ... Regional President Germany"
+  },
+  "alternates": [
+   {
+    "name": "Jane Cao",
+    "designation": "Regional President China",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.oerlikon.com/en/about-us/organization/?segment=segment-ceos",
+    "evidence_quote": "Jane Cao ... Regional President China",
+    "why_chosen": "Other role. She is a named management board member with executive regional responsibilities."
+   },
+   {
+    "name": "Dr. David Franz",
+    "designation": "Regional President Europe",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.oerlikon.com/en/about-us/organization/?segment=segment-ceos",
+    "evidence_quote": "Dr. David Franz ... Regional President Europe",
+    "why_chosen": "Other role. He serves as Regional President Europe and holds an operational leadership role on the management board."
+   }
+  ],
+  "rung": "Other role. He is a named management board member leading operations in Germany.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "OC Oerlikon Corporation AG, Pfäffikon",
+    "city": "Pfäffikon",
+    "country": "Switzerland",
+    "role": "main",
+    "source_url": "https://www.oerlikon.com/en/",
+    "evidence_quote": "Churerstrasse 120 CH-8808 Pfäffikon SZ, Switzerland"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The institution is a multinational industrial and surface technology company rather than a university or school, so no Erasmus mobility program partners or dedicated international student exchange coordinators were listed in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.7,
+  "crawl_s": 174.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.6,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 180.7
+ }
+}
