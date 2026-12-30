@@ -1,14 +1,14 @@
 {
  "batch": "mailchimp-pgi-eu-schools-1108",
- "status": "running",
- "generated_at": "2026-12-30T18:19:02.073323+00:00",
+ "status": "waiting",
+ "generated_at": "2026-12-30T18:22:14.841764+00:00",
  "chunk": 3,
  "total_chunks": 45,
  "total_rows": 1108,
- "done": 58,
- "pending": 1050,
- "elapsed_seconds": 307,
- "eta_seconds": 2192,
+ "done": 60,
+ "pending": 1048,
+ "elapsed_seconds": 500,
+ "eta_seconds": 1725,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -41,13 +41,11 @@
   "high": 1,
   "medium": 2,
   "low": 0,
-  "none": 55
+  "none": 57
  },
  "partners_found": 1,
  "campuses_found": 4,
  "recent": [
-  "r013",
-  "r014",
   "r015",
   "r016",
   "r017",
@@ -65,6 +63,11 @@
   "r031",
   "r032",
   "r033",
-  "r036"
- ]
+  "r036",
+  "r038",
+  "r039"
+ ],
+ "waiting_kind": "daily",
+ "resume_at": "2026-12-31T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
