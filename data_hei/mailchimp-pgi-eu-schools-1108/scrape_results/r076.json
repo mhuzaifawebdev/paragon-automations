@@ -1,0 +1,121 @@
+{
+ "row_id": "r076",
+ "scraped_at": "2026-12-31T09:06:46Z",
+ "contacts": {
+  "row_id": "r076",
+  "institution_name": "LYCEE JEAN PERRIN",
+  "institution_type": "school",
+  "official_website": "https://jean-perrin.ent.auvergnerhonealpes.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0690082p@ac-lyon.fr",
+  "generic_email_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/",
+  "contact": {
+   "name": "M. Bourgeois",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/presentation-de-l-etablissement/contacter/sg.do?PROC=PAGE_REGLEMENTAIRE&ACTION=VALIDER&TYPE_PAGE=MENTIONS_LEGALES",
+   "evidence_quote": "M. Bourgeois, proviseur du lycée Jean Perrin, est le directeur de publication."
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). M. Bourgeois is the principal of the institution and the director of publication.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Académie de Lyon",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/",
+    "evidence_quote": "[Académie de Lyon]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Région Auvergne-Rhône-Alpes",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/",
+    "evidence_quote": "[Région Auvergne-Rhône-Alpes]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Pronote",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/presentation-de-l-etablissement/contacter/sg.do?PROC=PAGE_REGLEMENTAIRE&ACTION=VALIDER&TYPE_PAGE=MENTIONS_LEGALES",
+    "evidence_quote": "services externes spécialisés (TéléServices, Vie scolaire via Pronote, e-Learning via Éléa...)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Éléa",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/presentation-de-l-etablissement/contacter/sg.do?PROC=PAGE_REGLEMENTAIRE&ACTION=VALIDER&TYPE_PAGE=MENTIONS_LEGALES",
+    "evidence_quote": "services externes spécialisés (TéléServices, Vie scolaire via Pronote, e-Learning via Éléa...)",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "NFRANCE",
+    "partner_country": "France",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/presentation-de-l-etablissement/contacter/sg.do?PROC=PAGE_REGLEMENTAIRE&ACTION=VALIDER&TYPE_PAGE=MENTIONS_LEGALES",
+    "evidence_quote": "NFRANCE",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Jean Perrin",
+    "city": "Lyon",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://jean-perrin.ent.auvergnerhonealpes.fr/",
+    "evidence_quote": "48 rue PIERRE BAIZET 69338 LYON CEDEX 09"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The website provides general contact information for the school but does not list specific Erasmus+ partners or an international mobility coordinator.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 53.9,
+  "crawl_s": 13.0,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 4.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 5
+   }
+  ],
+  "total_seconds": 71.6
+ }
+}

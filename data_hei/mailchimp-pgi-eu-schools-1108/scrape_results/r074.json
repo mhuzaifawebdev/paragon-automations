@@ -1,0 +1,152 @@
+{
+ "row_id": "r074",
+ "scraped_at": "2026-12-31T09:06:49Z",
+ "contacts": {
+  "row_id": "r074",
+  "institution_name": "LYCÉE POLYVALENT RAYNOUARD",
+  "institution_type": "school",
+  "official_website": "https://lycee-raynouard.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "0830007g@ac-nice.fr",
+  "generic_email_url": "https://lycee-raynouard.fr/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 5,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Istituto Paritario A. Volta",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-raynouard.fr/index.php/projets-erasmus/",
+    "evidence_quote": "Le lycée Raynouard est le coordonnateur du projet ERASMUS+ « The Coop-Class Experiment » et travaille donc avec quatre autres partenaires, qui sont Istituto Paritario « A. Volta » en Italie, Baldergymnasiet en Suède, OSU « Mirko Mileski » en Macédoine du Nord et « IMS Private School » à Chypre.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Baldergymnasiet",
+    "partner_country": "Sweden",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-raynouard.fr/index.php/projets-erasmus/",
+    "evidence_quote": "Le lycée Raynouard est le coordonnateur du projet ERASMUS+ « The Coop-Class Experiment » et travaille donc avec quatre autres partenaires, qui sont Istituto Paritario « A. Volta » en Italie, Baldergymnasiet en Suède, OSU « Mirko Mileski » en Macédoine du Nord et « IMS Private School » à Chypre.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "OSU Mirko Mileski",
+    "partner_country": "North Macedonia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-raynouard.fr/index.php/projets-erasmus/",
+    "evidence_quote": "Le lycée Raynouard est le coordonnateur du projet ERASMUS+ « The Coop-Class Experiment » et travaille donc avec quatre autres partenaires, qui sont Istituto Paritario « A. Volta » en Italie, Baldergymnasiet en Suède, OSU « Mirko Mileski » en Macédoine du Nord et « IMS Private School » à Chypre.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IMS Private School",
+    "partner_country": "Cyprus",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-raynouard.fr/index.php/projets-erasmus/",
+    "evidence_quote": "Le lycée Raynouard est le coordonnateur du projet ERASMUS+ « The Coop-Class Experiment » et travaille donc avec quatre autres partenaires, qui sont Istituto Paritario « A. Volta » en Italie, Baldergymnasiet en Suède, OSU « Mirko Mileski » en Macédoine du Nord et « IMS Private School » à Chypre.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Région Sud Provence-Alpes-Côte d’Azur",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://lycee-raynouard.fr/",
+    "evidence_quote": "[Région Sud Provence-Alpes-Côte d’Azur]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Polyvalent Raynouard",
+    "city": "Brignoles",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://lycee-raynouard.fr/",
+    "evidence_quote": "Lycée Polyvalent Raynouard"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 5,
+  "coverage_note": "The evidence provides specific Erasmus+ project partners but does not list a comprehensive total number of institutional partners.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 54.6,
+  "crawl_s": 9.6,
+  "ai_calls": 8,
+  "partner_calls": 6,
+  "cost_usd_estimate": 0.0,
+  "model_s": 17.4,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 5,
+    "accepted": 5
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     421,
+     560
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     1261,
+     1400
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     1401,
+     1505
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 92.1
+ }
+}
