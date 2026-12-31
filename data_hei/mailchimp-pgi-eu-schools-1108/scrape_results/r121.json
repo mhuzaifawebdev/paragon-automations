@@ -1,0 +1,138 @@
+{
+ "row_id": "r121",
+ "scraped_at": "2026-12-31T09:12:36Z",
+ "contacts": {
+  "row_id": "r121",
+  "institution_name": "Gymnasium Corvinianum",
+  "institution_type": "school",
+  "official_website": "https://web.corvi.schule/startseite.html",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "gymnasium@corvinianum.de",
+  "generic_email_url": "https://web.corvi.schule/adresse.html",
+  "contact": {
+   "name": "Christoph Dönges",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "gymnasium@corvinianum.de",
+   "office_email": "",
+   "phone": "05551/20 82",
+   "source_url": "https://web.corvi.schule/adresse.html",
+   "evidence_quote": "Schulleiter: | ... Christoph Dönges |"
+  },
+  "alternates": [],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). Christoph Dönges is the principal of the institution and is the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini. 4 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Förderverein Stadthalle Northeim e.V.",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Förderverein Stadthalle Northeim e.V.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Internationaler Schulbauernhof Hardegsen",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Internationaler Schulbauernhof Hardegsen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Novelis Göttingen",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Kooperation Firma Novelis Göttingen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "THIMM Verpackung",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Kooperation SchulBetrieb Firma THIMM Verpackung & Corvinianum",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Martin-Luther-Schule",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Robotikkooperation Martin-Luther-Schule",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Westford",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "Westford-Austausch",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "XLAB Göttingen",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+    "evidence_quote": "XLAB Göttingen",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Partnerschule aus Écija",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://web.corvi.schule/partnerschaften/spanien-austausch.html",
+    "evidence_quote": "Im Dezember 2025 waren zwei Lehrkräfte unserer spanischen Partnerschule aus Écija (Provinz Sevilla) zu Gast in Northeim. Der Besuch diente dazu, sich persönlich kennenzulernen, Einblicke in den Unterrichtsalltag zu gewinnen und zentrale Abläufe für den im Februar 2026 erstmals stattfindenden Schüleraustausch abzustimmen.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Corvinianum",
+    "city": "Northeim",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://web.corvi.schule/adresse.html",
+    "evidence_quote": "Gymnasium Corvinianum"
+   }
+  ],
+  "stated_total": 12,
+  "stated_total_quote": "Partnerschaften (12)",
+  "stated_total_url": "https://web.corvi.schule/themen/tag/Partnerschaften.html",
+  "truncated": true,
+  "total_seen": 12,
+  "pages_read": 8,
+  "coverage_note": "The evidence provides a list of partners but does not include a comprehensive document detailing all international agreements or Erasmus+ specific mobility data. 4 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 6.6,
+  "crawl_s": 22.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.5,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 31.4
+ }
+}
