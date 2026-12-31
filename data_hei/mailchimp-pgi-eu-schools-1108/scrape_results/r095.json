@@ -1,0 +1,75 @@
+{
+ "row_id": "r095",
+ "scraped_at": "2026-12-31T09:08:27Z",
+ "contacts": {
+  "row_id": "r095",
+  "institution_name": "Äänekosken lukio",
+  "institution_type": "school",
+  "official_website": "https://peda.net/aanekoski/lukio",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@peda.net",
+  "generic_email_url": "https://peda.net/aanekoski/lukio:contact#top",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Schools in Bulgaria",
+    "partner_country": "Bulgaria",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://peda.net/aanekoski/lukio/kansainvalisyys#top",
+    "evidence_quote": "- ryhmäliikkuvuudet Italiaan, Belgiaan ja Bulgariaan.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Schools in Portugal",
+    "partner_country": "Portugal",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://peda.net/aanekoski/lukio/kansainvalisyys#top",
+    "evidence_quote": "- yksilöliikkuvuuksia 2 Portugaliin, 2 Italiaan, 1 Unkariin ja 1 Saksaan.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Äänekosken lukio",
+    "city": "Äänekoski",
+    "country": "Finland",
+    "role": "main",
+    "source_url": "https://peda.net/aanekoski/lukio",
+    "evidence_quote": "Kuhnamontie 5b"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The institution mentions participating in Erasmus+ projects with schools in several countries, but does not provide a formal list of partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 7.3,
+  "crawl_s": 15.8,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 32.4
+ }
+}
