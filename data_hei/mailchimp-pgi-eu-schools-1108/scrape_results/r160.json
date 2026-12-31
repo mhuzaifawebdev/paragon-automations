@@ -1,0 +1,88 @@
+{
+ "row_id": "r160",
+ "scraped_at": "2026-12-31T09:17:03Z",
+ "contacts": {
+  "row_id": "r160",
+  "institution_name": "Gymnasium Am Geroweiher",
+  "institution_type": "school",
+  "official_website": "https://gag-mg.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Anil Nedumkallel",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "ned@gag-mg.nrw.schule",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://gag-mg.de/organisation/ansprechpartner-kollegium/",
+   "evidence_quote": "Anil Nedumkallel ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Bettina Heymes",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "hey@gag-mg.nrw.schule",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://gag-mg.de/organisation/ansprechpartner-kollegium/",
+    "evidence_quote": "Bettina Heymes ... Stellv. Schulleiterin",
+    "why_chosen": "Principal / director (no Erasmus contact found). She is the deputy principal and a member of the school leadership team."
+   },
+   {
+    "name": "Iris Meßner",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "sek@gag-mg.nrw.schule",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://gag-mg.de/organisation/ansprechpartner-kollegium/",
+    "evidence_quote": "Iris Meßner ... Sekretärin",
+    "why_chosen": "Secretary / administration (last resort). She is the school secretary and handles administrative inquiries."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Principal / director (no Erasmus contact found). He is the principal of the school and the contact currently on file.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnasium Am Geroweiher",
+    "city": "Mönchengladbach",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://gag-mg.de/",
+    "evidence_quote": "GAG MG | Gymnasium Am Geroweiher Mönchengladbach"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 5,
+  "coverage_note": "The website mentions that the school has international partnerships but does not provide a list of specific partner institutions.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 56.7,
+  "crawl_s": 19.1,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.4,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "total_seconds": 78.3
+ }
+}
