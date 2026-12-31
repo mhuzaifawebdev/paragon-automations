@@ -1,0 +1,126 @@
+{
+ "row_id": "r094",
+ "scraped_at": "2026-12-31T09:08:58Z",
+ "contacts": {
+  "row_id": "r094",
+  "institution_name": "Kiimingin lukio",
+  "institution_type": "school",
+  "official_website": "https://www.ouka.fi/kiimingin-lukio",
+  "country": {
+   "value": "Finland",
+   "source_url": "https://www.ouka.fi/kiimingin-lukio/yhteystiedot",
+   "evidence_quote": "Oulu, Suomi"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kirjaamo@ouka.fi",
+  "generic_email_url": "https://www.ouka.fi/kiimingin-lukio",
+  "contact": {
+   "name": "Joonas Pelttari",
+   "designation": "English and German teacher, student union advisor",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.ouka.fi/kiimingin-lukio/yhteystiedot",
+   "evidence_quote": "Joonas Pelttari englanti, saksa, tiimijakson opettaja, opiskelijakunnan ohjaava opettaja"
+  },
+  "alternates": [],
+  "rung": "English / language or EU-project teacher (no Erasmus contact found). Joonas Pelttari is a language teacher and student union advisor at Kiimingin lukio.",
+  "source": "web",
+  "confidence": 0.4,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "ISS",
+    "partner_country": "Finland",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ouka.fi/kiimingin-lukio/yhteystiedot",
+    "evidence_quote": "Mika Halonen/ ISS",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "kOuluvanhemmat",
+    "partner_country": "Finland",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ouka.fi/en/cooperation-between-home-and-school",
+    "evidence_quote": "Schools have a parents' associations - a home-school committee - through which parents can participate in school activities. In addition, there is a regional parents' association kOuluvanhemmat. It supports schools' parents' associations and operates between schools and the national parents' association Vanhempainliitto.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vanhempainliitto",
+    "partner_country": "Finland",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ouka.fi/en/cooperation-between-home-and-school",
+    "evidence_quote": "Schools have a parents' associations - a home-school committee - through which parents can participate in school activities. In addition, there is a regional parents' association kOuluvanhemmat. It supports schools' parents' associations and operates between schools and the national parents' association Vanhempainliitto.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Suomen Vanhempainliitto",
+    "partner_country": "Finland",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ouka.fi/en/cooperation-between-home-and-school",
+    "evidence_quote": "Suomen Vanhempainliitto - The National Parents' Association",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vanhempien Akatemia",
+    "partner_country": "Finland",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.ouka.fi/en/cooperation-between-home-and-school",
+    "evidence_quote": "Vanhempien Akatemia - Parents' Academy (in Finnish)",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Kiimingin lukio",
+    "city": "Kiiminki",
+    "country": "Finland",
+    "role": "main",
+    "source_url": "https://www.ouka.fi/kiimingin-lukio",
+    "evidence_quote": "Urheilutie 12, 90900 Kiiminki"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The institution is an Erasmus+ accredited organization, but the evidence does not provide a specific list of partner institutions. International cooperation is managed at the city level.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 13.1,
+  "crawl_s": 47.7,
+  "ai_calls": 3,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.6,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 7,
+    "accepted": 5
+   }
+  ],
+  "total_seconds": 65.8
+ }
+}
