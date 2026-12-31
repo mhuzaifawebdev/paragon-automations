@@ -1,0 +1,140 @@
+{
+ "row_id": "r111",
+ "scraped_at": "2026-12-31T09:10:42Z",
+ "contacts": {
+  "row_id": "r111",
+  "institution_name": "LYCEE POLYVALENT LOUIS DE FOIX BAYONNE",
+  "institution_type": "school",
+  "official_website": "https://louisdefoix.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0640011p@ac-bordeaux.fr",
+  "generic_email_url": "https://louisdefoix.fr/",
+  "contact": {
+   "name": "Sophie CHRETIEN-GAZEAU",
+   "designation": "Management Secretariat",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://louisdefoix.fr/infos-pratiques/contacter/",
+   "evidence_quote": "Secrétariat de gestion : Sophie CHRETIEN-GAZEAU, Danielle GAULTIER, Françoise LACOSTE, Blandine BIROTA, Armelle BLAIS et Valérie MARCO."
+  },
+  "alternates": [
+   {
+    "name": "Frédéric DARZACQ",
+    "designation": "Director delegated to vocational and technological training",
+    "designation_local": "",
+    "email": "ddfpt.0640012r@ac-bordeaux.fr",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://louisdefoix.fr/infos-pratiques/contacter/",
+    "evidence_quote": "DDFPT (Directrice déléguée aux formations professionnelles et technologiques) : ... Frédéric DARZACQ",
+    "why_chosen": "Principal / director (no Erasmus contact found). Frédéric DARZACQ holds a leadership role overseeing vocational and technological training programs."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Secretary / administration (last resort). Sophie CHRETIEN-GAZEAU is listed as a member of the management secretariat and was identified as a contact on file.",
+  "source": "web",
+  "confidence": 0.3,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: school registry. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Baiona Swing Club",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://louisdefoix.fr/",
+    "evidence_quote": "Raclette, bûche de Noël et jazz manouche avec le Baiona Swing Club : les internes ont fêté Noël ensemble le…",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ADAPEI",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://louisdefoix.fr/",
+    "evidence_quote": "Des coffrets gourmands pour un projet solidaire et inclusif avec l’ADAPEI",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Aquitapro",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "traineeship",
+    "source_url": "https://louisdefoix.fr/nos-atouts/international/mobilite-aquitapro/",
+    "evidence_quote": "La Mobilité européenne avec Aquitapro a été conçue afin de donner un cadre linguistique et culturel aux élèves ayant décidé de partir faire un stage professionnel en Europe, et appartenant à l’un des lycées de l’académie de Bordeaux, membres du consortium.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "GRETA-CFA Aquitaine",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://louisdefoix.fr/partenaires/alternance/",
+    "evidence_quote": "isabelle.charritton@greta-cfa-aquitaine.fr",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Louis de Foix",
+    "city": "Bayonne",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://louisdefoix.fr/",
+    "evidence_quote": "Lycée Louis de Foix - Bayonne"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The institution mentions having Erasmus+ partners and an accreditation, but does not provide a specific list of partner institutions in the evidence.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 56.6,
+  "crawl_s": 25.4,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.1,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     281,
+     341
+    ],
+    "returned": 1,
+    "accepted": 1
+   }
+  ],
+  "total_seconds": 85.3
+ }
+}
