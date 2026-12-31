@@ -1,0 +1,114 @@
+{
+ "row_id": "r158",
+ "scraped_at": "2026-12-31T09:15:57Z",
+ "contacts": {
+  "row_id": "r158",
+  "institution_name": "Marta-Schanzenbach-Gymnasium",
+  "institution_type": "school",
+  "official_website": "https://msg-gengenbach.de/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "sekretariat@msg-gengenbach.de",
+  "generic_email_url": "https://msg-gengenbach.de/",
+  "contact": {
+   "name": "Stefan Feld",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "feld@msg-gengenbach.de",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://msg-gengenbach.de/unsere-schule/schulgemeinschaft/schulleitung/",
+   "evidence_quote": "Stefan Feld ... Schulleiter"
+  },
+  "alternates": [
+   {
+    "name": "Aiko Schuhmann",
+    "designation": "Deputy Principal",
+    "designation_local": "",
+    "email": "schuhmann@msg-gengenbach.de",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://msg-gengenbach.de/unsere-schule/schulgemeinschaft/schulleitung/",
+    "evidence_quote": "Aiko Schuhmann ... stellv. Schulleiter",
+    "why_chosen": "Principal / director (no Erasmus contact found). Aiko Schuhmann serves as the deputy head of the school."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Stefan Feld is the head of the institution as the Schulleiter.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Istituto Eugenio Bona",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://msg-gengenbach.de/mit-erasmus-in-italien/",
+    "evidence_quote": "Wir danken unseren Gastgebern des Istituto Eugenio Bona für eine tolle Zeit.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Selbsthilfegruppe Mukoviszidose Ortenau",
+    "partner_country": "Germany",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://msg-gengenbach.de/team-msg-beim-schutzengellauf/",
+    "evidence_quote": "Auf einer Strecke von knapp 1,4 km durch die Zeller Innenstadt verteilten sich knapp 800 Läuferinnen und Läufer. Eines der größten Teams stellte das MSG. Mit gut 400 Runden und fast 600 km Laufstrecke trugen vor allem die Schülerinnen und Schüler zum Erfolg der Veranstaltung bei. Die gesammelten Spendengelder kommen der Selbsthilfegruppe Mukoviszidose Ortenau zugute.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Marta-Schanzenbach-Gymnasium",
+    "city": "Gengenbach",
+    "country": "Germany",
+    "role": "main",
+    "source_url": "https://msg-gengenbach.de/",
+    "evidence_quote": "Am Erhard-Schrempp-Schulzentrum 1, 77723 Gengenbach"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 8,
+  "coverage_note": "The evidence mentions a partner school in Poland and an exchange with Senlis in France, but only explicitly names the Italian partner school Istituto Eugenio Bona.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.6,
+  "crawl_s": 11.8,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 7.5,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     222
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 22.0
+ }
+}
