@@ -1,0 +1,83 @@
+{
+ "row_id": "r533",
+ "scraped_at": "2026-12-31T10:41:28Z",
+ "contacts": {
+  "row_id": "r533",
+  "institution_name": "Centro di Formazione Professionale don Giulio Facibeni",
+  "institution_type": "college",
+  "official_website": "https://www.cfpdonfacibeni.org/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "segreteria@cfpdonfacibeni.org",
+  "generic_email_url": "https://www.cfpdonfacibeni.org/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 4,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "aziende a Madrid",
+    "partner_country": "Spain",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.cfpdonfacibeni.org/erasmus/",
+    "evidence_quote": "“Crescere in Europa” graduatoria finale degli studenti che hanno ottenuto l’assegnazione della borsa di studio per lo svolgimento di uno stage in mobilità presso aziende a Madrid",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "aziende a Bordeaux",
+    "partner_country": "France",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://www.cfpdonfacibeni.org/erasmus/",
+    "evidence_quote": "“Crescere in Europa” graduatoria finale degli studenti che hanno ottenuto l’assegnazione della borsa di studio per lo svolgimento di uno stage in mobilità presso aziende a Bordeaux",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Sede Legale",
+    "city": "Firenze",
+    "country": "Italia",
+    "role": "main",
+    "source_url": "https://www.cfpdonfacibeni.org/",
+    "evidence_quote": "Sede Legale"
+   },
+   {
+    "campus_name": "Sede Operativa",
+    "city": "Firenze",
+    "country": "Italia",
+    "role": "branch",
+    "source_url": "https://www.cfpdonfacibeni.org/",
+    "evidence_quote": "Sede Operativa"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 4,
+  "coverage_note": "No specific contact person with a stated role or email is mentioned in the evidence. The evidence mentions partner companies in Madrid and Bordeaux for student traineeships. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.6,
+  "crawl_s": 8.1,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.3,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 26.3
+ }
+}
