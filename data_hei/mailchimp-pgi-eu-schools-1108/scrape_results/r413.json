@@ -1,0 +1,106 @@
+{
+ "row_id": "r413",
+ "scraped_at": "2026-12-31T10:35:28Z",
+ "contacts": {
+  "row_id": "r413",
+  "institution_name": "Istituto Statale di Istruzione Superiore Ivan Cankar",
+  "institution_type": "school",
+  "official_website": "https://www.mim.gov.it/web/guest/home",
+  "country": {
+   "value": "Italy",
+   "source_url": "https://www.mim.gov.it/web/guest/home",
+   "evidence_quote": "Governo Italiano"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Giuseppe Valditara",
+   "designation": "Minister of Education and Merit",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.mim.gov.it/web/guest/home",
+   "evidence_quote": "Il Ministro dell'Istruzione e del Merito è il Professor Giuseppe Valditara, Docente ordinario di Diritto romano."
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Giuseppe Valditara is named as the Minister of Education and Merit.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: remembered from an earlier run. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Ministero dell'Università e della Ricerca",
+    "partner_country": "Italy",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mim.gov.it/web/guest/mobilita-2025-2026",
+    "evidence_quote": "Criteri e modalità Ministero dell'Università e della Ricerca Criteri e Modalità - Archivio anni precedenti",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ministero dell’Università e della Ricerca",
+    "partner_country": "Italy",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.mim.gov.it/web/guest/mobilita-2025-2026",
+    "evidence_quote": "Attestazioni OIV del Ministero dell’Università e della Ricerca",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The provided evidence is entirely about the Italian Ministry of Education and Merit (MIM) and does not contain any information about the specific institution 'Istituto Statale di Istruzione Superiore Ivan Cankar'.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.0,
+  "crawl_s": 26.4,
+  "ai_calls": 5,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 8.3,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 1.9,
+  "slices": [
+   {
+    "lines": [
+     561,
+     700
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     701,
+     840
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     841,
+     980
+    ],
+    "returned": 5,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 45.0
+ }
+}
