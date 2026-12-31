@@ -1,0 +1,92 @@
+{
+ "row_id": "r242",
+ "scraped_at": "2026-12-31T09:34:06Z",
+ "contacts": {
+  "row_id": "r242",
+  "institution_name": "Enforma Srl",
+  "institution_type": "college",
+  "official_website": "https://enforma.store/",
+  "country": {
+   "value": "Italy",
+   "source_url": "https://enforma.store/",
+   "evidence_quote": "Disponibile in tutta Italia"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "formazione@enforma.srl",
+  "generic_email_url": "https://enforma.store/",
+  "contact": null,
+  "alternates": [],
+  "rung": "",
+  "source": "web",
+  "confidence": 0.2,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: web search (DuckDuckGo). mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Venezia - Mestre",
+    "city": "Venezia",
+    "country": "Italy",
+    "role": "main",
+    "source_url": "https://enforma.store/contatti/",
+    "evidence_quote": "Venezia - Mestre"
+   },
+   {
+    "campus_name": "Milano",
+    "city": "Milano",
+    "country": "Italy",
+    "role": "branch",
+    "source_url": "https://enforma.store/contatti/",
+    "evidence_quote": "Milano"
+   },
+   {
+    "campus_name": "Chioggia",
+    "city": "Chioggia",
+    "country": "Italy",
+    "role": "branch",
+    "source_url": "https://enforma.store/contatti/",
+    "evidence_quote": "Chioggia"
+   },
+   {
+    "campus_name": "Belluno",
+    "city": "Belluno",
+    "country": "Italy",
+    "role": "branch",
+    "source_url": "https://enforma.store/contatti/",
+    "evidence_quote": "Belluno"
+   },
+   {
+    "campus_name": "Musile di Piave",
+    "city": "Musile di Piave",
+    "country": "Italy",
+    "role": "branch",
+    "source_url": "https://enforma.store/contatti/",
+    "evidence_quote": "Musile di Piave"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 0,
+  "pages_read": 10,
+  "coverage_note": "The evidence confirms Enforma participates in Erasmus+ projects but does not provide a list of specific partner institutions. Contact information is provided via a general institutional email address.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 14.3,
+  "crawl_s": 77.7,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.5,
+  "mode": "gemini",
+  "contact_pass": 0,
+  "total_seconds": 148.6
+ }
+}
