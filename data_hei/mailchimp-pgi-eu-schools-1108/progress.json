@@ -1,23 +1,23 @@
 {
  "batch": "mailchimp-pgi-eu-schools-1108",
- "status": "waiting",
- "generated_at": "2026-12-31T10:48:44.051107+00:00",
- "chunk": 25,
+ "status": "running",
+ "generated_at": "2027-01-01T10:52:57.131012+00:00",
+ "chunk": 26,
  "total_chunks": 45,
  "total_rows": 1108,
- "done": 596,
- "pending": 512,
- "elapsed_seconds": 6535,
- "eta_seconds": 1217,
+ "done": 598,
+ "pending": 510,
+ "elapsed_seconds": 6590,
+ "eta_seconds": 2265,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
  "paid_search_limit_reached": true,
  "paid_searches": 0,
- "search_failures": 174,
+ "search_failures": 175,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 939,
+ "ai_calls": 945,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,13 +38,13 @@
   }
  ],
  "confidence": {
-  "high": 76,
+  "high": 77,
   "medium": 159,
   "low": 4,
-  "none": 357
+  "none": 358
  },
- "partners_found": 1157,
- "campuses_found": 346,
+ "partners_found": 1162,
+ "campuses_found": 348,
  "recent": [
   "r675",
   "r679",
@@ -67,8 +67,5 @@
   "r1093",
   "r1095"
  ],
- "waiting_kind": "daily",
- "resume_at": "2027-01-01T11:21:45.399607+00:00",
- "waiting_reason": "Today's free AI allowance is used up.",
  "drive_link": "https://docs.google.com/spreadsheets/d/1LEifzItWTMBIJeGEDCEySy2BfpJpx0Rf/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true"
 }
