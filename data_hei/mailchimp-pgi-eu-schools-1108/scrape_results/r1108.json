@@ -1,0 +1,102 @@
+{
+ "row_id": "r1108",
+ "scraped_at": "2027-01-01T11:52:36Z",
+ "contacts": {
+  "row_id": "r1108",
+  "institution_name": "Gymnázium, Dačice, Boženy Němcové 213",
+  "institution_type": "school",
+  "official_website": "https://www.gymn-dacice.cz/cz",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "reditel@gymn-dacice.cz",
+  "generic_email_url": "https://www.gymn-dacice.cz/cz/kontakty",
+  "contact": {
+   "name": "Milan Točík",
+   "designation": "Director",
+   "designation_local": "",
+   "email": "reditel@gymn-dacice.cz",
+   "office_email": "",
+   "phone": "384 420 432",
+   "source_url": "https://www.gymn-dacice.cz/cz/kontakty",
+   "evidence_quote": "Ředitel školy: ... Mgr. Milan Točík"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). He is the head of the institution and oversees school projects.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Evropské centrum mládeže Břeclav",
+    "partner_country": "CZ",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymn-dacice.cz/cz/erasmus",
+    "evidence_quote": "Evropské centrum mládeže Břeclav",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Brno for You",
+    "partner_country": "CZ",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymn-dacice.cz/cz/erasmus",
+    "evidence_quote": "Brno for You",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ICM Jindřichův Hradec",
+    "partner_country": "CZ",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymn-dacice.cz/cz/erasmus",
+    "evidence_quote": "ICM Jindřichův Hradec",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Vysoká škola polytechnická Jihlava",
+    "partner_country": "CZ",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymn-dacice.cz/detail/cz/spoluprace-s-vspj",
+    "evidence_quote": "V září letošního školního roku se naše škola zapojila do projektu Vysoké školy polytechnické Jihlava s názvem „Síť škol podporující technicky a přírodovědně nadané studenty na Vysočině a okolí“, který vznikl za podpory dotačního programu MŠMT.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnázium Dačice",
+    "city": "Dačice",
+    "country": "CZ",
+    "role": "main",
+    "source_url": "https://www.gymn-dacice.cz/cz/kontakty",
+    "evidence_quote": "B. Němcové 213/V"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 8,
+  "coverage_note": "The institution lists some project partners and local organizations, but does not provide a comprehensive list of Erasmus+ partner universities.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.1,
+  "crawl_s": 14.0,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.5,
+  "mode": "gemini",
+  "email_search_s": 1.0,
+  "total_seconds": 18.6
+ }
+}
