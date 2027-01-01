@@ -1,0 +1,85 @@
+{
+ "row_id": "r004",
+ "scraped_at": "2026-11-01T10:56:22Z",
+ "contacts": {
+  "row_id": "r004",
+  "institution_name": "University",
+  "institution_type": "university",
+  "official_website": "https://www.virginia.edu/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "studyabroad@virginia.edu",
+  "generic_email_url": "https://iso.virginia.edu/",
+  "contact": {
+   "name": "Education Abroad",
+   "designation": "International Studies Office",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "434-982-3010",
+   "source_url": "https://www.virginia.edu/contact-us/",
+   "evidence_quote": "Education Abroad ... (International Studies Office)"
+  },
+  "alternates": [],
+  "rung": "Mobility coordinator. The International Studies Office is the primary unit responsible for education abroad and international mobility at the university.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "Reused from batch website-recheck-education-p2 (scraped 2026-11-01). site found via: web search (Google via Gemini), named 'The University of Virginia' on the site. mode: gemini (read by the paid reader gemini-3.1-flash-lite (paid key): free Gemini was unavailable). 3 page(s) could not be read.",
+  "boost_round": 1,
+  "boost_checked": "2026-11-04",
+  "local_fill": "2026-11-07"
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "College at Wise",
+    "partner_country": "unknown",
+    "partner_type": "college",
+    "mobility_type": "unknown",
+    "source_url": "https://news.virginia.edu/content/president-scott-beardsley-strategic-plan-his-vision-uva-and-other-key-questions?utm_source=Virginia-News&utm_medium=referral&utm_campaign=news",
+    "evidence_quote": "UVA Health doctor earns top award from College at Wise",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "University of Virginia",
+    "city": "Charlottesville",
+    "country": "United States",
+    "role": "main",
+    "source_url": "https://conversation.virginia.edu/strategic-planning-committee",
+    "evidence_quote": "Charlottesville, VA 22904-4224"
+   },
+   {
+    "campus_name": "UVA Wise",
+    "city": "Wise",
+    "country": "United States",
+    "role": "branch",
+    "source_url": "https://conversation.virginia.edu/strategic-planning-committee",
+    "evidence_quote": "Donna Henry, chancellor, UVA Wise."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 10,
+  "coverage_note": "The evidence does not provide a list of international partners or Erasmus+ agreements. Contact information for specific international mobility officers is limited to the general office contact. 3 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "total_seconds": 0,
+  "cost_usd_estimate": 0,
+  "ai_calls": 0,
+  "mode": "reused"
+ },
+ "reused_from": {
+  "batch": "website-recheck-education-p2",
+  "row_id": "r430"
+ }
+}
