@@ -8480,7 +8480,7 @@
    "source": "Mailchimp - ETS - Business English (1500)",
    "file_id": "11Y20YBlj0AE-CWJBZPofU_6-Ou2uUeT3b3wbgyn-xH8",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 499,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -8488,17 +8488,30 @@
    "last_start": "2027-01-01T13:15:31Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 23,
+   "no_number": 488,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1L6kDoFZpNhQVLos3z2LEgOL5lye7PfEE/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 230,
+   "finished": "2027-01-01T13:31:08Z",
+   "reason": "236 institutes, 175 with a contact"
   },
   {
    "batch": "ghl-pgt-sales-rep-training-1500-p1-2",
    "source": "GHL - PGT - Sales Rep Training (1500)",
    "file_id": "1LOcNd6exAK5zg9x_blBubNxHtA6ZmPqi_1cDISX54dM",
    "added": "2026-12-16T15:44:13Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1000,
    "part": "1/2",
-   "note": "Read the sheet 'GHL - PGT - Sales Rep Training '."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2027-01-01T13:31:08Z",
+   "last_start": "2027-01-01T13:31:08Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "ghl-pgt-sales-rep-training-1500-p2-2",
@@ -8570,7 +8583,7 @@
   }
  ],
  "paused": null,
- "updated": "2027-01-01T13:15:31Z",
+ "updated": "2027-01-01T13:31:08Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
