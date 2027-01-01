@@ -8526,7 +8526,7 @@
    "source": "GHL - PGT - Sales Rep Training (1500)",
    "file_id": "1LOcNd6exAK5zg9x_blBubNxHtA6ZmPqi_1cDISX54dM",
    "added": "2026-12-16T15:44:13Z",
-   "state": "running",
+   "state": "done",
    "rows": 500,
    "part": "2/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -8534,16 +8534,29 @@
    "last_start": "2027-01-01T13:45:16Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 56,
+   "no_number": 478,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1LZCd7xt4koxzz6IqyBRmcI9Ei2yjFl0P/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 342,
+   "finished": "2027-01-01T13:57:58Z",
+   "reason": "347 institutes, 263 with a contact"
   },
   {
    "batch": "erasmus-2026-database-organised-2225",
    "source": "Erasmus 2026 database organised - 22255 institutions 17-12-2026",
    "file_id": "1SkS_eJ1FNTpQdZ_KKgsolWGTZ4T29OpGzcR_dRwGKb0",
    "added": "2026-12-17T09:13:57Z",
-   "state": "queued",
+   "state": "running",
    "rows": 9,
-   "note": "Read the sheet 'Summary'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2027-01-01T13:57:58Z",
+   "last_start": "2027-01-01T13:57:58Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "calling-batches-3500-erasmus-2026-to-p1",
@@ -8596,7 +8609,7 @@
   }
  ],
  "paused": null,
- "updated": "2027-01-01T13:45:16Z",
+ "updated": "2027-01-01T13:57:58Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
@@ -9011,6 +9024,7 @@
   "1GhJCJ2sLxFIateo4j43Dy0VZize8p8NsmBU7AADHaBA",
   "1viVTULdFumKRQJ8UJJfz_AUYjyNOjRfW7AS7z80PC_I",
   "1CWViB2fBTRlmN9xM-f5FTOQrS66qWGi5SrOPeIOEj-I",
-  "1cyVZWFXaYfurkKlxF0BEPGQTShKZzoNBsnK-9pOV8wU"
+  "1cyVZWFXaYfurkKlxF0BEPGQTShKZzoNBsnK-9pOV8wU",
+  "1chdwwu0bvifvbV5fIcEPuLe145AjNm7XNZ_zMycxlIY"
  ]
 }
