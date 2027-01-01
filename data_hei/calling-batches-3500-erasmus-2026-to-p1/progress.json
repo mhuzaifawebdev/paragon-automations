@@ -1,13 +1,13 @@
 {
  "batch": "calling-batches-3500-erasmus-2026-to-p1",
- "status": "running",
- "generated_at": "2027-01-01T14:18:12.861227+00:00",
+ "status": "waiting",
+ "generated_at": "2027-01-01T14:19:09.750966+00:00",
  "chunk": 4,
  "total_chunks": 40,
  "total_rows": 1000,
  "done": 50,
  "pending": 950,
- "elapsed_seconds": 943,
+ "elapsed_seconds": 1000,
  "eta_seconds": 610,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
@@ -66,5 +66,8 @@
   "r048",
   "r052",
   "r071"
- ]
+ ],
+ "waiting_kind": "daily",
+ "resume_at": "2027-01-02T08:05:00+00:00",
+ "waiting_reason": "Today's free AI allowance is used up."
 }
