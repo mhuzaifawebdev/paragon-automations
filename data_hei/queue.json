@@ -8549,24 +8549,37 @@
    "source": "Erasmus 2026 database organised - 22255 institutions 17-12-2026",
    "file_id": "1SkS_eJ1FNTpQdZ_KKgsolWGTZ4T29OpGzcR_dRwGKb0",
    "added": "2026-12-17T09:13:57Z",
-   "state": "running",
+   "state": "done",
    "rows": 9,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2027-01-01T13:57:58Z",
    "last_start": "2027-01-01T13:57:58Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 5,
+   "no_number": 4,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1FG5gJnEDj_d9b2NPxnENoeSSIkN86wzj/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 5,
+   "finished": "2027-01-01T13:59:54Z",
+   "reason": "9 institutes, 5 with a contact"
   },
   {
    "batch": "calling-batches-3500-erasmus-2026-to-p1",
    "source": "Calling batches 3500 - Erasmus 2026 - top of organised database 17-12-2026",
    "file_id": "1nPBqef3WuqSkVY6lG7cV4NZrDefBj-bxkq5lUFaPyLY",
    "added": "2026-12-17T09:13:57Z",
-   "state": "queued",
+   "state": "running",
    "rows": 1000,
    "part": "1/4",
-   "note": "Read the sheet 'All'. Sheets without institute rows were skipped: Summary."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2027-01-01T13:59:54Z",
+   "last_start": "2027-01-01T13:59:54Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "calling-batches-3500-erasmus-2026-to-p2",
@@ -8609,7 +8622,7 @@
   }
  ],
  "paused": null,
- "updated": "2027-01-01T13:57:58Z",
+ "updated": "2027-01-01T13:59:54Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
