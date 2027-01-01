@@ -1,0 +1,141 @@
+{
+ "row_id": "r1052",
+ "scraped_at": "2027-01-01T11:49:32Z",
+ "contacts": {
+  "row_id": "r1052",
+  "institution_name": "Bundesrealgymnasium Landwiedstraße",
+  "institution_type": "school",
+  "official_website": "https://www.brglandwied.at/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "hinterhoelzl.martha@brglandwied.at",
+  "generic_email_url": "https://www.brglandwied.at/lehrerinnen/",
+  "contact": {
+   "name": "Mag. Lucia VALERO",
+   "designation": "Erasmus+ Coordinator",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.brglandwied.at/lehrerinnen/",
+   "evidence_quote": "Mag. Lucia VALERO (VAL) ... Koordinatorin Erasmus+"
+  },
+  "alternates": [
+   {
+    "name": "Birgit Malaschitz",
+    "designation": "Secretary",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "+43 732 38 38 32",
+    "source_url": "https://www.brglandwied.at/schulleitung/",
+    "evidence_quote": "Fachoberinspektorin Birgit Malaschitz ... Sekretariat",
+    "why_chosen": "Secretary / administration (last resort). She is a member of the administrative staff responsible for the secretariat."
+   }
+  ],
+  "rung": "Mobility coordinator. She is explicitly listed as the Erasmus+ coordinator for the institution.",
+  "source": "web",
+  "confidence": 0.7,
+  "needs_human_check": true,
+  "pages_read": 8,
+  "notes": "site found via: email domain. mode: gemini. 2 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "J.V.Jirsik-Gymnasium",
+    "partner_country": "Czech Republic",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.brglandwied.at/partnervertrag-mit-dem-j-v-jirsik-gymnasium/",
+    "evidence_quote": "Am 27. April 2023 wurde der Partnerschaftsvertrag mit dem J.V.Jirsik-Gymnasium in Budweis/CZE unterzeichnet.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "FH-Campus",
+    "partner_country": "Austria",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.brglandwied.at/",
+    "evidence_quote": "MIN3T-8-Gruppe am FH-Campus",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "World4You Internet Services GmbH",
+    "partner_country": "Austria",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.brglandwied.at/kontakt/",
+    "evidence_quote": "World4You Internet Services GmbH",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "FH in Linz",
+    "partner_country": "Austria",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://www.brglandwied.at/erasmus-reise-der-8ab-nach-mallorca/",
+    "evidence_quote": "Am Freitag 18.12.26 besuchte die MIN3T Gruppe der 8B den Workshop zu „Bildgebende Verfahren in der Medizin“ an der FH in Linz. Ein theoretischer Vortrag",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Koh-i-Noor",
+    "partner_country": "Czech Republic",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.brglandwied.at/besuch-bei-unserer-partnerschule-in-budweis/",
+    "evidence_quote": "Im Anschluss fand eine kurze Führung durch das Schulgebäude statt, wodurch man auch einen Einblick in das dortige Schulleben bekam. Danach besichtigten wir als erste Besuchergruppe das neu eröffnete Bleistiftmuseum des Unternehmens Koh-i-Noor.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Bundesrealgymnasium Landwiedstraße",
+    "city": "Linz",
+    "country": "Austria",
+    "role": "main",
+    "source_url": "https://www.brglandwied.at/",
+    "evidence_quote": "Landwiedstraße 82 / 4020 Linz"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 8,
+  "coverage_note": "The institution lists one specific partner school in the Czech Republic, but does not provide a comprehensive list of all international partners or Erasmus+ agreements. 2 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 4.7,
+  "crawl_s": 21.9,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.5,
+  "mode": "gemini",
+  "email_search_s": 1.2,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 2,
+    "accepted": 2
+   },
+   {
+    "lines": [
+     281,
+     378
+    ],
+    "returned": 3,
+    "accepted": 3
+   }
+  ],
+  "total_seconds": 30.4
+ }
+}
