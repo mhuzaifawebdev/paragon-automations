@@ -1,0 +1,117 @@
+{
+ "row_id": "r822",
+ "scraped_at": "2027-01-01T11:26:40Z",
+ "contacts": {
+  "row_id": "r822",
+  "institution_name": "Gymnazium Blansko, prispevkova organizace",
+  "institution_type": "school",
+  "official_website": "https://www.gymbk.cz/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "kancelar@gymbk.cz",
+  "generic_email_url": "https://www.gymbk.cz/",
+  "contact": {
+   "name": "Mgr. Ivo Grim",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "reditel@gymbk.cz",
+   "office_email": "",
+   "phone": "516 411 189",
+   "source_url": "https://www.gymbk.cz/studenti/zamestnanci.html",
+   "evidence_quote": "Ředitel školy: Mgr. Ivo Grim"
+  },
+  "alternates": [
+   {
+    "name": "Mgr. Dana Dražilová Fialová",
+    "designation": "Teacher and Erasmus project participant",
+    "designation_local": "",
+    "email": "drazilova-fialova@gymbk.cz",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.gymbk.cz/studenti/zamestnanci.html",
+    "evidence_quote": "Mgr. Dana Dražilová Fialová (DR) | učitelka, metodik prevence | AJ, ZSV | drazilova-fialova@gymbk.cz <drazilova-fialova@gymbk.cz> |",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is a teacher involved in the Erasmus+ project."
+   },
+   {
+    "name": "Mgr. Gabriela Žárská",
+    "designation": "Teacher and Erasmus project participant",
+    "designation_local": "",
+    "email": "zarska@gymbk.cz",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.gymbk.cz/studenti/zamestnanci.html",
+    "evidence_quote": "Mgr. Gabriela Žárská (ŽG) | učitelka | M, Bi | zarska@gymbk.cz <zarska@gymbk.cz> |",
+    "why_chosen": "English / language or EU-project teacher (no Erasmus contact found). She is a teacher involved in the Erasmus+ project."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the principal of the school.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "IES Sierra Almijara",
+    "partner_country": "Spain",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.gymbk.cz/",
+    "evidence_quote": "Gymnázium Blansko navázalo v rámci programu Erasmus+ spolupráci se španělskou střední školou IES Sierra Almijara z města Nerja. Během podzimu proběhly dvě vzájemné pracovní návštěvy pedagogů, které položily základy budoucích studentských mobilit a dalších společných aktivit...",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Gymnázium Ľudovíta Jaroslava Šuleka",
+    "partner_country": "Slovakia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymbk.cz/",
+    "evidence_quote": "Ve dnech 16. a 17. listopadu 2026 se vybraní žáci Gymnázia Blansko zúčastnili mezinárodního basketbalového turnaje středních škol v Komárně. Turnaj pořádalo naše partnerské Gymnázium Ľudovíta Jaroslava Šuleka u příležitosti oslav Dne studentstva...",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "IGS Oyten",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://www.gymbk.cz/",
+    "evidence_quote": "Jak vidí dnešní mladí lidé svoji budoucnost? Čeho se obávají, v co doufají a jakou roli mohou sehrát přátelství, spolupráce a vzájemné porozumění? Právě na tyto otázky hledal odpovědi mezinárodní studentský výměnný projekt Gymnázia Blansko a partnerské školy IGS Oyten z Německa od 26. září do 3.října 2026...",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnázium Blansko",
+    "city": "Blansko",
+    "country": "CZ",
+    "role": "main",
+    "source_url": "https://www.gymbk.cz/",
+    "evidence_quote": "Gymnázium Blansko,"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 5,
+  "coverage_note": "The institution lists specific Erasmus+ and international project partners in news articles, but does not provide a comprehensive list of all institutional agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.7,
+  "crawl_s": 6.2,
+  "ai_calls": 2,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.8,
+  "mode": "gemini",
+  "contact_pass": 5,
+  "email_search_s": 2.0,
+  "total_seconds": 13.1
+ }
+}
