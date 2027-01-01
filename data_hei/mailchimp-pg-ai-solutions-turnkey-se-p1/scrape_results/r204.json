@@ -1,0 +1,92 @@
+{
+ "row_id": "r204",
+ "scraped_at": "2027-01-01T12:12:08Z",
+ "contacts": {
+  "row_id": "r204",
+  "institution_name": "Wildix",
+  "institution_type": "unknown",
+  "official_website": "https://www.wildix.com/",
+  "country": {
+   "value": "Italy",
+   "source_url": "https://www.wildix.com/contacts/",
+   "evidence_quote": "20124 Milano (MI) Italy"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "info@wildix.com",
+  "generic_email_url": "https://www.wildix.com/contacts/",
+  "contact": {
+   "name": "Diego Curto",
+   "designation": "Chief Information Officer",
+   "designation_local": "",
+   "email": "diego.curto@wildix.com",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.wildix.com/contacts/",
+   "evidence_quote": "Diego Curto ... Chief Information Officer"
+  },
+  "alternates": [
+   {
+    "name": "Steve Osler",
+    "designation": "CEO",
+    "designation_local": "",
+    "email": "steve.osler@wildix.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.wildix.com/contacts/",
+    "evidence_quote": "Steve Osler ... CEO",
+    "why_chosen": "Principal / director (no Erasmus contact found). Steve Osler is the CEO of the company."
+   },
+   {
+    "name": "Gianluca Verlezza",
+    "designation": "VP of Sales",
+    "designation_local": "",
+    "email": "gianluca.verlezza@wildix.com",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.wildix.com/contacts/",
+    "evidence_quote": "Gianluca Verlezza ... VP of Sales",
+    "why_chosen": "Other role. Gianluca Verlezza is the VP of Sales and a member of the global team."
+   }
+  ],
+  "rung": "Matches the contact your operators already spoke to. Other role. Diego Curto is the Chief Information Officer and is listed as a contact on file.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [],
+  "internal_collaboration": [
+   {
+    "campus_name": "Wildix srl",
+    "city": "Milano",
+    "country": "Italy",
+    "role": "main",
+    "source_url": "https://www.wildix.com/contacts/",
+    "evidence_quote": "20124 Milano (MI) Italy"
+   }
+  ],
+  "stated_total": 800,
+  "stated_total_quote": "800+ certified partners",
+  "stated_total_url": "https://www.wildix.com/partners/",
+  "truncated": true,
+  "total_seen": 800,
+  "pages_read": 10,
+  "coverage_note": "Wildix is a company, not an educational institution, and does not have Erasmus+ partners. The evidence provides a list of certified partners but does not list specific institutional agreements.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.9,
+  "crawl_s": 18.3,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 1.7,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "total_seconds": 21.9
+ }
+}
