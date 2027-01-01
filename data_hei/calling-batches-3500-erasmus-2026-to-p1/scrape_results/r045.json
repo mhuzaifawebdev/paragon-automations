@@ -1,0 +1,101 @@
+{
+ "row_id": "r045",
+ "scraped_at": "2027-01-01T14:16:58Z",
+ "contacts": {
+  "row_id": "r045",
+  "institution_name": "ALLATORVOSTUDOMANYI EGYETEM",
+  "institution_type": "university",
+  "official_website": "https://univet.hu/hu/",
+  "country": {
+   "value": "Hungary",
+   "source_url": "https://univet.hu/hu/",
+   "evidence_quote": "Hungary"
+  },
+  "phone": {
+   "value": "+36 1 478 4163",
+   "source_url": "https://univet.hu/kat/munkatarsak/",
+   "evidence_quote": "+36 1 478 4163"
+  },
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Dr. Sótonyi Péter",
+   "designation": "Rector",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "1) 478 4104",
+   "source_url": "https://univet.hu/hu/egyetem/vezetoseg/",
+   "evidence_quote": "Dr. Sótonyi Péter ... Rektor"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). Dr. Sótonyi Péter is the Rector and head of the institution.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "European Association of Establishments for Veterinary Education",
+    "partner_country": "Europe",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://univet.hu/hu/egyetem/nemzetkozi-kapcsolatok/",
+    "evidence_quote": "Egyetemünk számos európai és amerikai egyetemmel van oktatási és kutatási kapcsolatban. Nemzetközi kapcsolataink szempontjából kiemelkedően fontos, hogy egyetemünk két nemzetközi állatorvosi egyetemi szervezet, így az Európai Állatorvos-képző Intézmények Szövetségének (European Association of Establishments for Veterinary Education, EAEVE) és a közép-európai állatorvos-tudományi egyetemek/karok szervezetének (Veterinary Network for Student and Staff Transfer, VetNEST) tagja.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Veterinary Network for Student and Staff Transfer",
+    "partner_country": "Europe",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://univet.hu/hu/egyetem/nemzetkozi-kapcsolatok/",
+    "evidence_quote": "Egyetemünk számos európai és amerikai egyetemmel van oktatási és kutatási kapcsolatban. Nemzetközi kapcsolataink szempontjából kiemelkedően fontos, hogy egyetemünk két nemzetközi állatorvosi egyetemi szervezet, így az Európai Állatorvos-képző Intézmények Szövetségének (European Association of Establishments for Veterinary Education, EAEVE) és a közép-európai állatorvos-tudományi egyetemek/karok szervezetének (Veterinary Network for Student and Staff Transfer, VetNEST) tagja.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Széchenyi István Egyetem Mezőgazdaság- és Élelmiszertudományi Kara",
+    "partner_country": "Hungary",
+    "partner_type": "university",
+    "mobility_type": "unknown",
+    "source_url": "https://univet.hu/kat/temak/intelligens-szakosodast-szolgalo-fejlesztesek-az-allatorvostudomanyi-egyetem-es-a-szechenyi-istvan-egyetem-mezogazdasag-es-elelmiszertudomanyi-karanak-egyuttmukodeseben/",
+    "evidence_quote": "Témák Intelligens szakosodást szolgáló fejlesztések az Állatorvostudományi Egyetem és a Széchenyi István Egyetem Mezőgazdaság- és Élelmiszertudományi Karának együttműködésében EFOP-3.6.1-16-2016-00024",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Állatorvostudományi Egyetem Budapest",
+    "city": "Budapest",
+    "country": "Hungary",
+    "role": "main",
+    "source_url": "https://univet.hu/hu/",
+    "evidence_quote": "H-1078 Budapest,"
+   }
+  ],
+  "stated_total": 40,
+  "stated_total_quote": "Egyetemünk több mint 40 európai állatorvos-képző intézménnyel fenntartott kapcsolatának különböző mobilitási programok (ERASMUS+, Pannónia, CEEPUS program) biztosítanak keretet, melyeknek folytán oktatóink 1-4 hétig, hallgatóink 3-12 hónapig terjedő időszakot tölthetnek el külföldön, vehetnek részt részképzésen. Egyetemünknek szintén számos egyetemmel van jelenleg kétoldalú szerződése. Ezek évente több magyar diák számára biztosítanak lehetőséget a partner intézményekben eltölthető klinikai gyak",
+  "stated_total_url": "https://univet.hu/hu/egyetem/nemzetkozi-kapcsolatok/",
+  "truncated": true,
+  "total_seen": 40,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions that the university has partnerships with more than 40 European veterinary training institutions and several bilateral university agreements, but individual partner names from those agreements are not listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 53.0,
+  "crawl_s": 16.9,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 80.9,
+  "mode": "gemini",
+  "email_search_s": 2.0,
+  "total_seconds": 152.8
+ }
+}
