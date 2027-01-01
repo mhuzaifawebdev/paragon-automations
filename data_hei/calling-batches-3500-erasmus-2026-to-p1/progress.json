@@ -1,14 +1,14 @@
 {
  "batch": "calling-batches-3500-erasmus-2026-to-p1",
  "status": "running",
- "generated_at": "2027-01-01T14:09:11.355950+00:00",
+ "generated_at": "2027-01-01T14:09:52.765837+00:00",
  "chunk": 2,
  "total_chunks": 40,
  "total_rows": 1000,
- "done": 21,
- "pending": 979,
- "elapsed_seconds": 463,
- "eta_seconds": 14871,
+ "done": 23,
+ "pending": 977,
+ "elapsed_seconds": 504,
+ "eta_seconds": 16990,
  "cost_usd_so_far": 0.0,
  "paid_search_usd": 0.0,
  "paid_search_limit_usd": 0.0,
@@ -17,7 +17,7 @@
  "search_failures": 6,
  "haiku_fallback_calls": 0,
  "cost_usd_projected_total": 0.0,
- "ai_calls": 67,
+ "ai_calls": 77,
  "reader_mode": "free",
  "fast_limit_usd": 15.0,
  "provider": "gemini",
@@ -38,16 +38,14 @@
   }
  ],
  "confidence": {
-  "high": 8,
+  "high": 10,
   "medium": 5,
   "low": 4,
   "none": 4
  },
- "partners_found": 438,
- "campuses_found": 47,
+ "partners_found": 564,
+ "campuses_found": 50,
  "recent": [
-  "r003",
-  "r004",
   "r005",
   "r006",
   "r007",
@@ -62,9 +60,11 @@
   "r016",
   "r017",
   "r018",
+  "r019",
   "r020",
   "r021",
   "r022",
-  "r024"
+  "r024",
+  "r025"
  ]
 }
