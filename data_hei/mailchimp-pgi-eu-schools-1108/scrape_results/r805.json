@@ -1,0 +1,109 @@
+{
+ "row_id": "r805",
+ "scraped_at": "2027-01-01T11:25:30Z",
+ "contacts": {
+  "row_id": "r805",
+  "institution_name": "Gymnázium, Uničov, Gymnazijní 257",
+  "institution_type": "school",
+  "official_website": "https://www.gymun.cz/",
+  "country": {
+   "value": "CZ",
+   "source_url": "https://www.gymun.cz/",
+   "evidence_quote": "Kurzy jsou určeny pro žáky z 5. a 9. tříd ZŠ a budou probíhat od ledna 2027 do března 2027 v budově Gymnázia, Uničov, Gymnazijní 257, a to vždy v úterý (dva vyučovací celky – matematika nebo český jazyk, střídají se)."
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "gym.unicov@gymun.cz",
+  "generic_email_url": "https://www.gymun.cz/",
+  "contact": {
+   "name": "Mgr. Lubomír Balcárek",
+   "designation": "Deputy Head / Contact Person",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "585 081 113",
+   "source_url": "https://www.gymun.cz/kontakt/vedeni-skoly",
+   "evidence_quote": "Mgr. Lubomír Balcárek ... zástupce ředitele"
+  },
+  "alternates": [
+   {
+    "name": "Mgr. Roman Riedl",
+    "designation": "Head of School",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.gymun.cz/kontakt/skola",
+    "evidence_quote": "Ředitel školy: Mgr. Roman Riedl",
+    "why_chosen": "Principal / director (no Erasmus contact found). Mgr. Roman Riedl is the head of the school and the primary administrative contact."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Mgr. Lubomír Balcárek is listed as the deputy head and handles inquiries and project applications.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Evangelická spojená škola v Martině",
+    "partner_country": "Slovakia",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymun.cz/projekty/akreditace-erasmus/1036-erasmus-slovensko-u-nas",
+    "evidence_quote": "V rámci zahraniční mobility programu Erasmus+ naši žáci kvarty hostili 14.-18. 9. 2026 studenty Evangelické spojené školy v Martině. Spolupráce na mezinárodním projektu s názvem Hlas vody pokračovala i u nás v Uničově. Projekt byl zaměřen na vodu z hlediska různých využití.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Stadtteilschule Fischbek-Falkenberg",
+    "partner_country": "Germany",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymun.cz/projekty/erasmus/partnerstvi-skol",
+    "evidence_quote": "Projekt „Smart City“ je mezinárodní projekt, kterého se účastní naše škola spolu se školami Stadtteilschule Fischbek-Falkenberg z Hamburku v Německu a Istituto Superiore Statale Luca Pacioli ze Sant Anastasia, Neapol v Itálii.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Istituto Superiore Statale Luca Pacioli",
+    "partner_country": "Italy",
+    "partner_type": "school",
+    "mobility_type": "unknown",
+    "source_url": "https://www.gymun.cz/projekty/erasmus/partnerstvi-skol",
+    "evidence_quote": "Projekt „Smart City“ je mezinárodní projekt, kterého se účastní naše škola spolu se školami Stadtteilschule Fischbek-Falkenberg z Hamburku v Německu a Istituto Superiore Statale Luca Pacioli ze Sant Anastasia, Neapol v Itálii.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Gymnázium, Uničov",
+    "city": "Uničov",
+    "country": "CZ",
+    "role": "main",
+    "source_url": "https://www.gymun.cz/",
+    "evidence_quote": "Kurzy jsou určeny pro žáky z 5. a 9. tříd ZŠ a budou probíhat od ledna 2027 do března 2027 v budově Gymnázia, Uničov, Gymnazijní 257, a to vždy v úterý (dva vyučovací celky – matematika nebo český jazyk, střídají se)."
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 3,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides information on specific Erasmus project partners and school leadership, but does not contain a comprehensive, standalone partner list.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.8,
+  "crawl_s": 14.2,
+  "ai_calls": 1,
+  "partner_calls": 0,
+  "cost_usd_estimate": 0.0,
+  "model_s": 5.2,
+  "mode": "gemini",
+  "email_search_s": 2.6,
+  "total_seconds": 24.8
+ }
+}
