@@ -1,0 +1,139 @@
+{
+ "row_id": "r042",
+ "scraped_at": "2027-01-01T12:06:02Z",
+ "contacts": {
+  "row_id": "r042",
+  "institution_name": "Thrift Books",
+  "institution_type": "unknown",
+  "official_website": "https://www.thriftbooks.com/",
+  "country": {
+   "value": "United States",
+   "source_url": "https://www.thriftbooks.com/",
+   "evidence_quote": "United States Biographies"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "",
+  "generic_email_url": "",
+  "contact": {
+   "name": "Ken Goldstein",
+   "designation": "Chairman and Chief Executive Officer",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.thriftbooks.com/about-thriftbooks/our-team/",
+   "evidence_quote": "[Ken Goldstein's Profile Picture]Ken GoldsteinChairman and Chief Executive Officer"
+  },
+  "alternates": [
+   {
+    "name": "Trevor Higbee",
+    "designation": "Chief Technology Officer",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.thriftbooks.com/about-thriftbooks/our-team/",
+    "evidence_quote": "[Trevor Higbee's Profile Picture]Trevor HigbeeChief Technology Officer",
+    "why_chosen": "Other role. Trevor Higbee is the Chief Technology Officer of the company."
+   },
+   {
+    "name": "Carla Anderson Skogland",
+    "designation": "Chief Financial Officer",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.thriftbooks.com/about-thriftbooks/our-team/",
+    "evidence_quote": "[Carla Anderson Skogland's Profile Picture]Carla Anderson SkoglandChief Financial Officer",
+    "why_chosen": "Other role. Carla Anderson Skogland is the Chief Financial Officer of the company."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). Ken Goldstein is the Chairman and Chief Executive Officer of the company.",
+  "source": "web",
+  "confidence": 0.45,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Project Management Institute",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.thriftbooks.com/b/management-and-leadership/",
+    "evidence_quote": "Project Management Institute",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "libraries",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.thriftbooks.com/partners/buy/",
+    "evidence_quote": "Thanks to our great partnerships with libraries and thrift stores, we have a huge selection of surplus books that are ready for second life!",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "thrift stores",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.thriftbooks.com/partners/buy/",
+    "evidence_quote": "Thanks to our great partnerships with libraries and thrift stores, we have a huge selection of surplus books that are ready for second life!",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Friends of the Library - St Charles City-County Library District",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.thriftbooks.com/partners/buy/",
+    "evidence_quote": "After a not so good experience in 2013 with an organization with which we (the Friends of the Library - St Charles City-County Library District) had been dealing to pick up the remnants of our annual Book Fair, we contacted Thrift Books/Silver Arch Books. From the earliest contact we have been impressed with the cooperative attitude and response that we have received. As an example, when we requested a variance in the date of pickup in order to accommodate the facility in which our Fair was held",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Silver Arch Books",
+    "partner_country": "unknown",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.thriftbooks.com/partners/buy/",
+    "evidence_quote": "After a not so good experience in 2013 with an organization with which we (the Friends of the Library - St Charles City-County Library District) had been dealing to pick up the remnants of our annual Book Fair, we contacted Thrift Books/Silver Arch Books. From the earliest contact we have been impressed with the cooperative attitude and response that we have received. As an example, when we requested a variance in the date of pickup in order to accommodate the facility in which our Fair was held",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "Thrift Books is a commercial company, not an educational institution, and does not have Erasmus+ partnerships or campuses. No specific partner list or contact email/phone for international mobility is provided in the evidence. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 0.4,
+  "crawl_s": 14.6,
+  "ai_calls": 2,
+  "partner_calls": 1,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.7,
+  "mode": "gemini",
+  "email_search_s": 1.7,
+  "slices": [
+   {
+    "lines": [
+     1681,
+     1820
+    ],
+    "returned": 5,
+    "accepted": 5
+   }
+  ],
+  "total_seconds": 19.4
+ }
+}
