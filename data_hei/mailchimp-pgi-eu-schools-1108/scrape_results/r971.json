@@ -1,0 +1,120 @@
+{
+ "row_id": "r971",
+ "scraped_at": "2027-01-01T11:40:42Z",
+ "contacts": {
+  "row_id": "r971",
+  "institution_name": "Lycée Général et Technologique Jules Ferry",
+  "institution_type": "school",
+  "official_website": "https://julesferry-cannes.fr/",
+  "country": null,
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "ce.0060014h@ac-nice.fr",
+  "generic_email_url": "https://julesferry-cannes.fr/",
+  "contact": {
+   "name": "M FOURNIER",
+   "designation": "Principal",
+   "designation_local": "",
+   "email": "ce.0060014h@ac-nice.fr",
+   "office_email": "",
+   "phone": "04 93 06 52 00",
+   "source_url": "https://julesferry-cannes.fr/",
+   "evidence_quote": "Le mot de M FOURNIER, proviseur du lycée Jules Ferry"
+  },
+  "alternates": [],
+  "rung": "Principal / director (no Erasmus contact found). M FOURNIER is the principal of the institution and oversees its international projects.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: Wikidata. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Schneider Electric",
+    "partner_country": "Poland",
+    "partner_type": "company",
+    "mobility_type": "traineeship",
+    "source_url": "https://julesferry-cannes.fr/?p=2664",
+    "evidence_quote": "Notre partenariat avec le dispositif « Ingénieurs Pour l’Ecole » a permis à nos étudiants de première année de BTS Maintenance des Systèmes de Production de participer au recrutement organisé par Schneider Electric pour accueillir 2 étudiants en mobilité Erasmus pour une durée de 11 semaines dans son usine de Szczecine (40.000 habitants) en Pologne. Il s’agit d’une usine importante de production d’équipements électriques basse tension.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "BG/BRG Fürstenfeld",
+    "partner_country": "Austria",
+    "partner_type": "school",
+    "mobility_type": "study",
+    "source_url": "https://julesferry-cannes.fr/?page_id=1965",
+    "evidence_quote": "En octobre dernier, huit élèves de Terminales se sont rendus au lycée BG/BRG Fürstenfeld en Autriche avec leur professeure d’anglais, Mme Brouillard. Il s’agissait pour eux de retrouver leurs correspondants qu’ils avaient reçus à Cannes en avril 2024. Après deux… Read More",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Ingénieurs Pour l’Ecole",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://julesferry-cannes.fr/?p=2664",
+    "evidence_quote": "Notre partenariat avec le dispositif « Ingénieurs Pour l’Ecole » a permis à nos étudiants de première année de BTS Maintenance des Systèmes de Production de participer au recrutement organisé par Schneider Electric pour accueillir 2 étudiants en mobilité Erasmus pour une durée de 11 semaines dans son usine de Szczecine (40.000 habitants) en Pologne. Il s’agit d’une usine importante de production d’équipements électriques basse tension.",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Centre de formation professionnelle de Kaunas",
+    "partner_country": "Lithuania",
+    "partner_type": "college",
+    "mobility_type": "staff",
+    "source_url": "https://julesferry-cannes.fr/wp-content/uploads/2022/03/2021-10-LT-Rapport-final-Mobilite-Bis.pdf",
+    "evidence_quote": "Centre de formation professionnelle deKaunas",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Lycée Jules Ferry Cannes",
+    "city": "Cannes",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://julesferry-cannes.fr/",
+    "evidence_quote": "Situé en plein cœur de l’agglomération cannoise depuis 1916, au sein du quartier République, quartier bénéficiant ces dernières années d’une politique de rénovation urbaine, le lycée Jules Ferry accueille 1200 élèves, étudiants et apprentis. Notre établissement constitue un pôle d’enseignement…"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 4,
+  "pages_read": 10,
+  "coverage_note": "The institution does not provide a comprehensive list of all Erasmus+ partners, only specific examples related to recent student mobility projects.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 53.4,
+  "crawl_s": 13.2,
+  "ai_calls": 3,
+  "partner_calls": 2,
+  "cost_usd_estimate": 0.0,
+  "model_s": 2.4,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 69.1
+ }
+}
