@@ -8389,24 +8389,37 @@
    "source": "Mailchimp - PG Real Estate (167)",
    "file_id": "1Jb8Bai31OR7HW7QnwBMzMnlpiIaTyS_FQHChckPkc20",
    "added": "2026-12-16T04:50:00Z",
-   "state": "running",
+   "state": "done",
    "rows": 167,
    "note": "Free reader only (paid switched off in config.yaml): $0.",
    "started": "2027-01-01T11:53:21Z",
    "last_start": "2027-01-01T11:53:21Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 31,
+   "no_number": 152,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/1FbvGEjNZkfxEbntDrlmH3wkvCXFKSV0p/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 108,
+   "finished": "2027-01-01T12:03:30Z",
+   "reason": "128 institutes, 81 with a contact"
   },
   {
    "batch": "mailchimp-pg-ai-solutions-turnkey-se-p1",
    "source": "Mailchimp - PG AI Solutions - Turnkey Services (1500)",
    "file_id": "1AtqwyQ09lZu7Ieq6UmjOreHVJQ0f0XCFD-Mz6Bd6xZ0",
    "added": "2026-12-16T04:50:00Z",
-   "state": "queued",
+   "state": "running",
    "rows": 999,
    "part": "1/2",
-   "note": "Read the sheet 'Mailchimp - PG AI Solutions - T'."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2027-01-01T12:03:30Z",
+   "last_start": "2027-01-01T12:03:30Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "mailchimp-pg-ai-solutions-turnkey-se-p2",
@@ -8518,7 +8531,7 @@
   }
  ],
  "paused": null,
- "updated": "2027-01-01T11:53:21Z",
+ "updated": "2027-01-01T12:03:30Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
