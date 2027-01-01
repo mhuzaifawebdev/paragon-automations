@@ -8503,7 +8503,7 @@
    "source": "GHL - PGT - Sales Rep Training (1500)",
    "file_id": "1LOcNd6exAK5zg9x_blBubNxHtA6ZmPqi_1cDISX54dM",
    "added": "2026-12-16T15:44:13Z",
-   "state": "running",
+   "state": "done",
    "rows": 1000,
    "part": "1/2",
    "note": "Free reader only (paid switched off in config.yaml): $0.",
@@ -8511,17 +8511,30 @@
    "last_start": "2027-01-01T13:31:08Z",
    "restarts": 0,
    "cap_usd": 0.0,
-   "reader": "free"
+   "reader": "free",
+   "crm_rows": 35,
+   "no_number": 986,
+   "spend_recorded": true,
+   "cost_usd": 0.0,
+   "drive_link": "https://docs.google.com/spreadsheets/d/10ZgVdM3ImCIrx3Ntniml-Wq_5lUTtIuD/edit?usp=drivesdk&ouid=117939194985845366995&rtpof=true&sd=true",
+   "indexed": 252,
+   "finished": "2027-01-01T13:45:16Z",
+   "reason": "267 institutes, 202 with a contact"
   },
   {
    "batch": "ghl-pgt-sales-rep-training-1500-p2-2",
    "source": "GHL - PGT - Sales Rep Training (1500)",
    "file_id": "1LOcNd6exAK5zg9x_blBubNxHtA6ZmPqi_1cDISX54dM",
    "added": "2026-12-16T15:44:13Z",
-   "state": "queued",
+   "state": "running",
    "rows": 500,
    "part": "2/2",
-   "note": "Read the sheet 'GHL - PGT - Sales Rep Training '."
+   "note": "Free reader only (paid switched off in config.yaml): $0.",
+   "started": "2027-01-01T13:45:16Z",
+   "last_start": "2027-01-01T13:45:16Z",
+   "restarts": 0,
+   "cap_usd": 0.0,
+   "reader": "free"
   },
   {
    "batch": "erasmus-2026-database-organised-2225",
@@ -8583,7 +8596,7 @@
   }
  ],
  "paused": null,
- "updated": "2027-01-01T13:31:08Z",
+ "updated": "2027-01-01T13:45:16Z",
  "auto_queued_ids": [
   "1vvFI19xzskbiuPsWVNz9x3zvil0gLZlQAgHgdHpwvE0",
   "197qpsSa9Ipf16CWSvi53e5xNNng6xOHUOV1GsvImtYY",
