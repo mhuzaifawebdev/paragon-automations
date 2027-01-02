@@ -1,0 +1,141 @@
+{
+ "row_id": "r235",
+ "scraped_at": "2027-01-02T14:34:34Z",
+ "contacts": {
+  "row_id": "r235",
+  "institution_name": "UNIWERSYTET POMORSKI W SLUPSKU",
+  "institution_type": "university",
+  "official_website": "https://www.upsl.edu.pl/",
+  "country": {
+   "value": "Polska",
+   "source_url": "https://www.upsl.edu.pl/international/erasmus/outgoing-staff-wyjezdzajacy-pracownicy/nauczyciele-akademiccy",
+   "evidence_quote": "Państwa UE: Austria, Belgia, Bułgaria, Chorwacja, Cypr, Czechy, Dania, Estonia, Finlandia, Francja, Grecja, Hiszpania, Irlandia, Litwa, Luksemburg, Łotwa, Malta, Niderlandy, Niemcy, Polska, Portugalia, Rumunia, Słowacja, Słowenia, Szwecja, Węgry i Włochy."
+  },
+  "phone": {
+   "value": "+48 59 84 05 930",
+   "source_url": "https://www.upsl.edu.pl/kontakt/kontakt",
+   "evidence_quote": "telefon: +48 59 84 05 930"
+  },
+  "phone_alt": [],
+  "generic_email": "international@upsl.edu.pl",
+  "generic_email_url": "https://www.upsl.edu.pl/international/erasmus",
+  "contact": {
+   "name": "Małgorzata Ekiert",
+   "designation": "Erasmus Institutional Coordinator",
+   "designation_local": "",
+   "email": "malgorzata.ekiert@upsl.edu.pl",
+   "office_email": "",
+   "phone": "",
+   "source_url": "https://www.upsl.edu.pl/international/erasmus",
+   "evidence_quote": "ERASMUS INSTITUTIONAL COORDINATOR ... Małgorzata Ekiert, PhD"
+  },
+  "alternates": [
+   {
+    "name": "Ilona Gapys",
+    "designation": "Erasmus Administrative Coordinator",
+    "designation_local": "",
+    "email": "ilona.gapys@upsl.edu.pl",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.upsl.edu.pl/international/erasmus",
+    "evidence_quote": "Outgoing students and staff ... Ilona Gapys",
+    "why_chosen": "Mobility coordinator. Ilona Gapys handles outgoing students and staff as an administrative coordinator for the Erasmus program."
+   },
+   {
+    "name": "Siarhei Salamatau",
+    "designation": "Erasmus Administrative Coordinator",
+    "designation_local": "",
+    "email": "siarhei.salamatau@upsl.edu.pl",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.upsl.edu.pl/international/erasmus",
+    "evidence_quote": "Incoming students and staff ... Siarhei Salamatau",
+    "why_chosen": "Mobility coordinator. Siarhei Salamatau handles incoming students and staff as an administrative coordinator for the Erasmus program."
+   }
+  ],
+  "rung": "Institutional Erasmus+ coordinator. Małgorzata Ekiert is the Erasmus Institutional Coordinator, making her the primary contact for institutional-level Erasmus partnerships and mobility.",
+  "source": "web",
+  "confidence": 0.95,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "IMOTION",
+    "partner_country": "",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.upsl.edu.pl/international/erasmus/outgoing-staff-wyjezdzajacy-pracownicy/pracownicy-administracyjni",
+    "evidence_quote": "· wyszukiwanie ofert szkoleń na platformach, np. IMOTION lub SHIPCON;",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "SHIPCON",
+    "partner_country": "",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.upsl.edu.pl/international/erasmus/outgoing-staff-wyjezdzajacy-pracownicy/pracownicy-administracyjni",
+    "evidence_quote": "· wyszukiwanie ofert szkoleń na platformach, np. IMOTION lub SHIPCON;",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Uniwersytet Pomorski w Słupsku",
+    "city": "Słupsk",
+    "country": "Poland",
+    "role": "main",
+    "source_url": "https://www.upsl.edu.pl/",
+    "evidence_quote": "UL. ARCISZEWSKIEGO 22A, 76-200 SŁUPSK"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 2,
+  "pages_read": 10,
+  "coverage_note": "The evidence lists specific department coordinators and administrative staff for the Erasmus program, but the partner universities list is provided externally via a Google Sheets link rather than inline text.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 3.1,
+  "crawl_s": 13.8,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 15.8,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 32.8
+ }
+}
