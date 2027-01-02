@@ -1,0 +1,165 @@
+{
+ "row_id": "r111",
+ "scraped_at": "2027-01-02T13:54:53Z",
+ "contacts": {
+  "row_id": "r111",
+  "institution_name": "UNIVERSITATEA POLITEHNICA TIMISOARA",
+  "institution_type": "university",
+  "official_website": "https://www.upt.ro/",
+  "country": {
+   "value": "România",
+   "source_url": "https://arhiva.upt.ro/Informatii_contact-upt_122_ro.html",
+   "evidence_quote": "300006 Timişoara, jud. Timiş, România"
+  },
+  "phone": {
+   "value": "+40 (256) 403 011",
+   "source_url": "https://www.upt.ro/protectia-datelor-personale-gdpr",
+   "evidence_quote": "+40 (256) 403 011 <tel +40 (256) 403 011>"
+  },
+  "phone_alt": [],
+  "generic_email": "erasmus.outgoing@upt.ro",
+  "generic_email_url": "https://www.upt.ro/despre/cooperare-internationala/mobilitati-internationale-pentru-studentii-upt",
+  "contact": {
+   "name": "Matei Tămășilă",
+   "designation": "Dean",
+   "designation_local": "",
+   "email": "matei.tamasila@upt.ro",
+   "office_email": "",
+   "phone": "+40 (256) 404 033",
+   "source_url": "https://www.upt.ro/structura/facultatea-de-management-in-productie-si-transporturi",
+   "evidence_quote": "Matei Tămășilă ... Decan"
+  },
+  "alternates": [
+   {
+    "name": "Florin DRĂGAN",
+    "designation": "Rector",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "",
+    "source_url": "https://www.upt.ro/",
+    "evidence_quote": "Florin DRĂGAN ... Rectorul UPT",
+    "why_chosen": "Principal / director (no Erasmus contact found). As the Rector of the university, he holds the highest leadership position and oversees institutional strategy."
+   }
+  ],
+  "rung": "Principal / director (no Erasmus contact found). He is the Dean of the Faculty of Management in Production and Transportation, which manages international mobility programs for its students.",
+  "source": "web",
+  "confidence": 0.6,
+  "needs_human_check": false,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "E³UDRES²",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.upt.ro/",
+    "evidence_quote": "Invitați E³UDRES² la cursurile de UPT: exemple practice și perspective europene pentru studenți",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AUF",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://international.upt.ro/mobilitati-studenti/",
+    "evidence_quote": "Proiecte AUF",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CEEPUS",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://international.upt.ro/mobilitati-studenti/",
+    "evidence_quote": "Rețele CEEPUS",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ARUT",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://arhiva.upt.ro/Informatii_contact-upt_122_ro.html",
+    "evidence_quote": "[ARUT]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Eudres",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://arhiva.upt.ro/Informatii_contact-upt_122_ro.html",
+    "evidence_quote": "[Eudres]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Universitatea Politehnica Timișoara",
+    "city": "Timișoara",
+    "country": "România",
+    "role": "main",
+    "source_url": "https://www.upt.ro/contact",
+    "evidence_quote": "Rectoratul UPTPiața Victoriei, nr. 2, 300006 Timișoara"
+   },
+   {
+    "campus_name": "Facultatea de Inginerie din Hunedoara",
+    "city": "Hunedoara",
+    "country": "România",
+    "role": "branch",
+    "source_url": "https://www.upt.ro/",
+    "evidence_quote": "Facultatea de Inginerie din Hunedoara"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 5,
+  "pages_read": 10,
+  "coverage_note": "The evidence mentions participation in the E³UDRES² alliance and general references to international partnerships, but does not provide a specific list of partner institutions. Contact details for the central International Relations Department are provided, but no specific named staff member for that department is listed.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.0,
+  "crawl_s": 12.0,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 124.5,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 4,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 2,
+    "accepted": 2
+   }
+  ],
+  "total_seconds": 137.6
+ }
+}
