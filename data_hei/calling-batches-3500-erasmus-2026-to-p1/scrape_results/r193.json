@@ -1,0 +1,129 @@
+{
+ "row_id": "r193",
+ "scraped_at": "2027-01-02T14:16:48Z",
+ "contacts": {
+  "row_id": "r193",
+  "institution_name": "UNIVERSIDADE DOS ACORES",
+  "institution_type": "university",
+  "official_website": "https://www.uac.pt/",
+  "country": {
+   "value": "Portugal",
+   "source_url": "https://uac.pt/gestao-academica",
+   "evidence_quote": "9700-042 Angra do Heroísmo Açores, Portugal"
+  },
+  "phone": {
+   "value": "296 650 000",
+   "source_url": "https://uac.pt/contactos",
+   "evidence_quote": "Tel: 296 650 000"
+  },
+  "phone_alt": [],
+  "generic_email": "study@uac.pt",
+  "generic_email_url": "https://uac.pt/contactos",
+  "contact": {
+   "name": "Gabinete de Relações Externas",
+   "designation": "External Relations Office",
+   "designation_local": "",
+   "email": "reitoria.gre@uac.pt",
+   "office_email": "",
+   "phone": "+351 296 650 406",
+   "source_url": "https://uac.pt/contactos",
+   "evidence_quote": "Gabinete de Relações Externas ... External Relations Office"
+  },
+  "alternates": [
+   {
+    "name": "Maria E. O. Pereira",
+    "designation": "Protocolos / MOU",
+    "designation_local": "",
+    "email": "maria.eo.pereira@uac.pt",
+    "office_email": "",
+    "phone": "+351 296 650 800",
+    "source_url": "https://uac.pt/contactos",
+    "evidence_quote": "Protocolos ... Email: maria.eo.pereira@uac.pt <maria.eo.pereira@uac.pt>",
+    "why_chosen": "International relations officer. She is the contact person for protocols and memoranda of understanding."
+   }
+  ],
+  "rung": "Head of international relations. This office is responsible for mobility, internships, and international students.",
+  "source": "web",
+  "confidence": 0.9,
+  "needs_human_check": false,
+  "pages_read": 5,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "Eunicoast",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.uac.pt/",
+    "evidence_quote": "[https://eunicoast.eu/]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Campus de Ponta Delgada",
+    "city": "Ponta Delgada",
+    "country": "Portugal",
+    "role": "main",
+    "source_url": "https://uac.pt/contactos",
+    "evidence_quote": "Campus de Ponta Delgada"
+   },
+   {
+    "campus_name": "Campus de Angra do Heroísmo",
+    "city": "Angra do Heroísmo",
+    "country": "Portugal",
+    "role": "branch",
+    "source_url": "https://uac.pt/contactos",
+    "evidence_quote": "Campus de Angra do Heroísmo"
+   },
+   {
+    "campus_name": "Campus da Horta",
+    "city": "Horta",
+    "country": "Portugal",
+    "role": "branch",
+    "source_url": "https://uac.pt/contactos",
+    "evidence_quote": "Campus da Horta"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 1,
+  "pages_read": 5,
+  "coverage_note": "The evidence does not provide a comprehensive list of Erasmus+ or international partners. Only the Eunicoast network is explicitly mentioned as a partner. 1 page(s) could not be read. 1 list slice(s) could not be read (model busy); the partner list may be incomplete.",
+  "needs_human_check": true,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.5,
+  "crawl_s": 8.8,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 33.1,
+  "mode": "gemini",
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 0,
+    "accepted": 0
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 43.4
+ }
+}
