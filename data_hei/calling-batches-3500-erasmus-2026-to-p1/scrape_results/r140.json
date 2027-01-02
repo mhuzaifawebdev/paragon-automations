@@ -1,0 +1,175 @@
+{
+ "row_id": "r140",
+ "scraped_at": "2027-01-02T14:05:58Z",
+ "contacts": {
+  "row_id": "r140",
+  "institution_name": "UNIVERSITE D'ORLEANS",
+  "institution_type": "university",
+  "official_website": "https://www.univ-orleans.fr/",
+  "country": {
+   "value": "France",
+   "source_url": "https://www.univ-orleans.fr/",
+   "evidence_quote": "45067 Orléans Cedex 2 - France"
+  },
+  "phone": null,
+  "phone_alt": [],
+  "generic_email": "pve.citoyennete@univ-orleans.fr",
+  "generic_email_url": "https://www.univ-orleans.fr/fr/contact",
+  "contact": {
+   "name": "IAE Orléans",
+   "designation": "Contact person",
+   "designation_local": "",
+   "email": "iae@univ-orleans.fr",
+   "office_email": "",
+   "phone": "02 38 41 70 28",
+   "source_url": "https://www.univ-orleans.fr/iaeorleans",
+   "evidence_quote": "IAE Orléans - École Universitaire de Management"
+  },
+  "alternates": [],
+  "rung": "Other role. The IAE Orléans is listed as a school of management with a dedicated contact email and phone number for inquiries.",
+  "source": "web",
+  "confidence": 0.35,
+  "needs_human_check": false,
+  "pages_read": 7,
+  "notes": "site found via: email domain. mode: gemini. 12 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "CoARA",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "[We support CoARA]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "AUREF",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "[Logo AUREF]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "CFA des Universités Centre-Val de Loire",
+    "partner_country": "France",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "[CFA des Universités Centre-Val de Loire]",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "ATHENA",
+    "partner_country": "unknown",
+    "partner_type": "network",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/fr/contact",
+    "evidence_quote": "ATHENA - Université européenne",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Crous Orléans-Tours",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/fr/contact",
+    "evidence_quote": "Crous Orléans-Tours",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "Radio Campus Orléans",
+    "partner_country": "France",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.univ-orleans.fr/fr/univ/vie-des-campus",
+    "evidence_quote": "[Une émission dans le studio de Radio Campus Orléans]",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Château de la Source",
+    "city": "Orléans",
+    "country": "France",
+    "role": "main",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "Château de la Source"
+   },
+   {
+    "campus_name": "IUT de Bourges",
+    "city": "Bourges",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "IUT de Bourges"
+   },
+   {
+    "campus_name": "IUT de l'Indre",
+    "city": "Châteauroux",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "IUT de l'Indre"
+   },
+   {
+    "campus_name": "IUT de Chartres",
+    "city": "Chartres",
+    "country": "France",
+    "role": "branch",
+    "source_url": "https://www.univ-orleans.fr/",
+    "evidence_quote": "IUT de Chartres"
+   }
+  ],
+  "stated_total": null,
+  "stated_total_quote": "",
+  "stated_total_url": "",
+  "truncated": false,
+  "total_seen": 6,
+  "pages_read": 7,
+  "coverage_note": "The website provides general information about the university and its departments, but does not list specific Erasmus+ or international partners. 12 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 2.2,
+  "crawl_s": 112.2,
+  "ai_calls": 5,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 204.4,
+  "mode": "gemini",
+  "contact_pass": 1,
+  "email_search_s": 0.0,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     141,
+     280
+    ],
+    "returned": 3,
+    "accepted": 3
+   },
+   {
+    "lines": [
+     281,
+     309
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 357.2
+ }
+}
