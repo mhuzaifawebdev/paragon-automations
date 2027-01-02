@@ -1,0 +1,130 @@
+{
+ "row_id": "r103",
+ "scraped_at": "2027-01-02T13:52:24Z",
+ "contacts": {
+  "row_id": "r103",
+  "institution_name": "PHILIPPS UNIVERSITAET MARBURG",
+  "institution_type": "university",
+  "official_website": "https://www.uni-marburg.de/de",
+  "country": {
+   "value": "Deutschland",
+   "source_url": "https://www.service4mobility.com/europe/PortalServlet?identifier=MARBURG01&showAll=0&showPartner=0&showAgreements=1&showCooperations=0&showMultiCooperations=0&showQuestions=0&preselectTab=ver_nav_button&toggle_designer=false&sprache=de",
+   "evidence_quote": "ÄgyptenArgentinienAserbaidschanÄthiopienAustralienBelgienBosnien und HerzegowinaBotsuanaBrasilienBulgarienChileChina, VolksrepublikCosta RicaDänemarkDeutschlandEcuadorEstlandFinnlandFrankreichGeorgienGriechenlandIndienIndonesienIrakIranIrlandIsraelItalienJamaikaJapanJordanienKambodschaKanadaKasachstanKatarKeniaKirgisistanKolumbienKosovoKroatienLettlandLitauenMaltaMarokkoMazedonienMexikoMosambikNeuseelandNiederlandeNorwegenÖsterreichOsttimorPalästinaPeruPhilippinenPolenPortugalRumänienRussische F"
+  },
+  "phone": {
+   "value": "+49 6421 28-22222",
+   "source_url": "https://www.uni-marburg.de/de",
+   "evidence_quote": "Stud-i-fon +49 6421 28-22222"
+  },
+  "phone_alt": [],
+  "generic_email": "info@uni-marburg.de",
+  "generic_email_url": "https://www.uni-marburg.de/de",
+  "contact": {
+   "name": "Corinna Felsch",
+   "designation": "Head of Department (Research)",
+   "designation_local": "",
+   "email": "",
+   "office_email": "",
+   "phone": "+49 6421 28-26403",
+   "source_url": "https://www.uni-marburg.de/de/forschung/kontakt",
+   "evidence_quote": "Abteilungsleiterin, Leitung der Abteilung im Tandem ... Corinna Felsch"
+  },
+  "alternates": [
+   {
+    "name": "Vanessa Kuhl",
+    "designation": "Head of Department (Transfer)",
+    "designation_local": "",
+    "email": "",
+    "office_email": "",
+    "phone": "+49 6421 28-26461",
+    "source_url": "https://www.uni-marburg.de/de/transfer/zukunft-gestalten/transferabteilung/kooperationen-externe-partner/kontakte",
+    "evidence_quote": "Abteilungsleiterin, einschließlich dessen Grundsatz- und Organisationsangelegenheiten ... Vanessa Kuhl",
+    "why_chosen": "International relations officer. She leads the transfer department which manages external partnerships and cooperation."
+   }
+  ],
+  "rung": "Head of international relations. She is the head of the department responsible for EU programs and research, which is a key contact point for international cooperation.",
+  "source": "web",
+  "confidence": 0.75,
+  "needs_human_check": true,
+  "pages_read": 10,
+  "notes": "site found via: email domain. mode: gemini. 1 page(s) could not be read."
+ },
+ "network": {
+  "external_collaboration": [
+   {
+    "partner_name": "externe Partner",
+    "partner_country": "unknown",
+    "partner_type": "other",
+    "mobility_type": "unknown",
+    "source_url": "https://www.uni-marburg.de/de",
+    "evidence_quote": "Kooperationen mit externen Partnern",
+    "confidence": 0.9
+   },
+   {
+    "partner_name": "nextbike",
+    "partner_country": "Germany",
+    "partner_type": "company",
+    "mobility_type": "unknown",
+    "source_url": "https://www.uni-marburg.de/de/studium/im-studium/campusleben/mobilitaet",
+    "evidence_quote": "Das Semesterticket ist ein über den Semesterbeitrag solidarisch finanziertes Ticket zur Nutzung öffentlicher Verkehrsmittel. Damit kannst du mit dem Nahverkehr in ganz Deutschland unterwegs sein und mit Rädern des Fahrradverleihsystems nextbike bundesweit durch viele Städte radeln.",
+    "confidence": 0.9
+   }
+  ],
+  "internal_collaboration": [
+   {
+    "campus_name": "Philipps-Universität Marburg",
+    "city": "Marburg",
+    "country": "Deutschland",
+    "role": "main",
+    "source_url": "https://www.uni-marburg.de/de",
+    "evidence_quote": "Philipps-Universität Marburg"
+   }
+  ],
+  "stated_total": 392,
+  "stated_total_quote": "392 Partner in 68 Ländern",
+  "stated_total_url": "https://www.service4mobility.com/europe/PortalServlet?identifier=MARBURG01&showAll=0&showPartner=0&showAgreements=1&showCooperations=0&showMultiCooperations=0&showQuestions=0&preselectTab=ver_nav_button&toggle_designer=false&sprache=de",
+  "truncated": true,
+  "total_seen": 392,
+  "pages_read": 10,
+  "coverage_note": "The evidence provides a total number of partners but does not list individual partner institutions by name. Contact information for specific Erasmus+ mobility coordinators is not explicitly provided, so department heads for research and transfer were selected. 1 page(s) could not be read.",
+  "needs_human_check": false,
+  "multiplier_hook": ""
+ },
+ "timing": {
+  "discover_s": 1.7,
+  "crawl_s": 17.6,
+  "ai_calls": 4,
+  "partner_calls": 3,
+  "cost_usd_estimate": 0.0,
+  "model_s": 11.7,
+  "mode": "gemini",
+  "email_search_s": 1.1,
+  "slices": [
+   {
+    "lines": [
+     1,
+     140
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     281,
+     420
+    ],
+    "returned": 1,
+    "accepted": 1
+   },
+   {
+    "lines": [
+     421,
+     520
+    ],
+    "returned": 0,
+    "accepted": 0
+   }
+  ],
+  "total_seconds": 32.2
+ }
+}
